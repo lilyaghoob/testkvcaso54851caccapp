@@ -1650,17 +1650,6 @@ src :@IranintlTV
 
 
 
-src :@ClashReport
-[عکس]
-‏Eastern Libya Government Seeks Ukraine Pay for Benghazi Strike
-‏
-‏READ MORE
-19:40
-1405/09/07
-
-
-
-
 src :@jangaavaran1390
 ‏افزایش نگرانی‌ها از تلاش برای جاسوسی از کارکنان کارخانه مهمات‌سازی نروژ با استفاده از تله عشقی
 ‏
@@ -1817,19 +1806,6 @@ src :@tglobaleye
 ‏#BREAKING | 🇦🇷 🇬🇧 — The International Tribunal for the Law of the Sea has denied Argentina’s application to suspend the Sea Lion oil project in the waters surrounding the Falkland Islands/Malvinas, with the decision recorded by a vote of 18 to 3. The tribunal’s judges determined that the underlying claims pertain to sovereignty, a matter outside the scope of their jurisdiction.
 ‏
 ‏The Global Eye | Subscribe
-19:25
-1405/09/07
-
-
-
-
-src :@ClashReport
-[عکس]
-‏The Netherlands is pressing the United States to drop the MATCH Act from its defense bill, warning the measure could block or severely limit ASML’s chip-tool sales and servicing in China.
-‏
-‏The bill would press allies, including the Netherlands and Japan, to tighten chip-tool controls or face unilateral U.S. restrictions, including on ASML’s immersion DUV lithography systems.
-‏
-‏READ MORE
 19:25
 1405/09/07
 
@@ -5484,17 +5460,6 @@ src :@samueltarikh
 
 
 
-src :@defence_news
-[عکس]
-‏لیتوانی در قراردادی به ارزش 1 میلیارد و 420 میلیون دلار با شرکت BAE سیستمز به دنبال خرید 100 دستگاه خودروی جنگی پیاده نظام مدل CV90 MkIV است.
-‏
-‏🇮🇷📝 @defence_news 📝🇮🇷
-22:07
-1405/09/06
-
-
-
-
 src :@GeoPWatch
 [عکس]
 ‏🇮🇷🇺🇦⚡️ — Iran has accused Ukraine of launching a drone attack on Kuwait, resulting in the deaths of two Italian military specialists from Rheinmetall Italia and injuries to two others, according to the New York Post.
@@ -5542,27 +5507,6 @@ src :@samueltarikh
 ‏
 ‏🔗 خرید مینی دوره فرندز فقط با ۸۵ هزارتومان
 22:04
-1405/09/06
-
-
-
-
-src :@defence_news
-[عکس]
-‏🇸🇾 یک سال پیش در چنین روزی، عملیات تهاجمی مخالفان سوری آغاز شد.
-‏
-‏• در 27 نوامبر 2024، عملیات تهاجمی نیروهای مخالف حکومت سوریه آغاز شد؛ عملیاتی که طی تنها چند روز با پیشروی سریع مخالفان و سقوط حکومت بشار اسد در 8 دسامبر 2024 به پایان رسید و به بیش از 5 دهه حکومت خاندان اسد در سوریه پایان داد.
-‏
-‏#Syria
-‏#HTS
-‏#SyrianCivilWar
-‏#Assad
-‏#MiddleEast
-‏#History
-‏
-‏
-‏✯ @katapeltikon (کاتاپلتیکاْن) 🎖
-22:03
 1405/09/06
 
 
@@ -5649,14 +5593,4 @@ src :@tglobaleye
 ‏
 ‏🌐 — The Global Eye | Subscribe ✈️
 21:31
-1405/09/06
-
-
-
-
-src :@bricsnews
-‏JUST IN: 🇫🇷🇺🇸 France opposes proposed US export restrictions on ASML over chip sales to China.
-‏
-‏@BRICSNews
-21:22
 1405/09/06
