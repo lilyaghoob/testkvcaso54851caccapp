@@ -1,3 +1,81 @@
+src :@BellumActaNews
+[عکس]
+‏#NEWS | 🇺🇸 — Gas prices plummet below $3 a gallon in Colorado Springs
+‏
+‏The Global Eye | Subscribe
+19:21
+1405/09/07
+
+
+
+
+src :@GeoPWatch
+‏🇺🇸❌🇮🇷 - Reports of Active Air Defense in Jask.
+19:20
+1405/09/07
+
+
+
+
+src :@Shin_Persian
+‏Shin ✓ @hey_itsmyturn
+‏
+‏Air defenses firing in Jask.
+‏
+‏19:17 Local time / 1547Z
+‏Hormozgan Province, Iran
+‏
+‏[Delayed Post via FromIran · 120-second delay]
+‏https://fromiran.sh1n.org/incidents/6W7Rgn5kM9y9QGVKDTDZ7lEK
+‏
+‏ترجمه خودکار فارسی
+‏
+‏پدافند هوایی در جاسک در حال شلیک است.
+‏
+‏۱۹:۱۷ به وقت محلی / 1547Z (۱۹:۱۷ به وقت تهران)
+‏استان هرمزگان، ایران
+‏
+‏[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
+‏https://fromiran.sh1n.org/incidents/6W7Rgn5kM9y9QGVKDTDZ7lEK
+‏
+‏𝕏  ·  @shin_persian
+19:20
+1405/09/07
+
+
+
+
+src :@MilitarryWorld
+‏🔴ارتش آمریکا در حال خارج کردن اضطراری نیرو ها و تجهیزات نظامی خود از بحرین به سمت اسرائیل می‌باشد.
+‏
+‏@MilitarryWorld | Parsa
+19:19
+1405/09/07
+
+
+
+
+src :@IranintlTV
+[فایل]
+‏🎧نسخه صوتی اخبار عصرگاهی | شنبه ۷ آذر
+‏@iranintlTV
+19:18
+1405/09/07
+
+
+
+
+src :@tglobaleye
+[عکس]
+‏#NEWS | 🇺🇸 — Gas prices plummet below $3 a gallon in Colorado Springs
+‏
+‏The Global Eye | Subscribe
+19:18
+1405/09/07
+
+
+
+
 src :@wfwitness
 [عکس]
 ‏⚡️🇪🇺🇺🇸🇷🇺 Bloomberg:⁠ The EU is preparing tens of billions of euros in new loans and grants to replace critical US military capabilities in Europe as Washington reduces its military presence on the continent.
@@ -3041,16 +3119,6 @@ src :@rnintel
 
 
 
-src :@MilitarryWorld
-‏🔴لحظاتی پیش دلار در تهران از 299 هزار تومان نیز عبور کرد.
-‏
-‏@MilitarryWorld | Parsa
-14:07
-1405/09/07
-
-
-
-
 src :@Indypersian
 [عکس]
 ‏♦️پس از بیش از نیم‌قرن انتظار، کاوش‌های باستان‌شناسی در تپه تاریخی حسنلو، محوطه‌ای که یکی از مشهورترین آثار زرین تاریخ ایران از دل خاک آن بیرون آمد، از سر گرفته می‌شود. آغاز دوباره کاوش‌ها در این محوطه باستانی، این پرسش را پیش روی علاقه‌مندان به تاریخ ایران قرار می‌دهد که چه آثار دیگری از تمدن‌های چند هزار سال پیش هنوز در دل این تپه نهفته‌اند.
@@ -5296,14 +5364,4 @@ src :@defence_news
 src :@GeoPWatch
 ‏🇮🇷❌🇺🇸 - Locals in Jask report heavy Air Defense Activity.
 19:27
-1405/09/06
-
-
-
-
-src :@bricsnews
-‏JUST IN: 🇮🇷 Iran's Supreme Leader adviser says the Strait of Hormuz will remain closed and Iran will not allow the blockade to continue.
-‏
-‏@BRICSNews
-19:17
 1405/09/06
