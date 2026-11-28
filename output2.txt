@@ -1,3 +1,46 @@
+src :@ClashReport
+[عکس]
+‏NEW: Iran used Elon Musk’s Starlink to help wage attacks against U.S. forces early in the war, The Washington Post reports.
+‏
+‏Musk was also furious that the Pentagon flew one-way drones on a cheaper Starshield plan meant only for ground operations.
+‏
+‏READ MORE
+00:55
+1405/09/08
+
+
+
+
+src :@thewarreporter
+[عکس]
+‏🚀🇺🇸🇮🇷 — Iran used SpaceX CEO Elon Musk's Starlink satellite internet service to help coordinate and conduct attacks against U.S. military bases during the early stages of the U.S.-Iran conflict.
+‏
+‏Musk was 'furious' and 'enraged' after learning that his satellite network was being used without authorization by both Tehran and the Pentagon.
+‏
+‏Earlier in January 2026, Starlink had made its satellite internet service available free of charge in Iran to help civilians and dissidents bypass a government-imposed communications blackout during domestic protests.
+‏
+‏Although SpaceX has the technical capability to restrict Starlink service geographically or through 'whitelists', analysts said the company likely refrained from shutting down the service across Iran to avoid cutting off civilians and dissidents relying on Starlink to circumvent state censorship.
+‏
+‏— The Washington Post | @TheWarReporter
+00:54
+1405/09/08
+
+
+
+
+src :@tabzlive
+[عکس]
+‏🇮🇷🇺🇸⚡️ — Sources familiar with the matter tell The Washington Post that both Iran and the United States used Starlink for unauthorized purposes during the early stages of the Iran war. The sources stayed anonymous out of fear of retaliation from Elon Musk specifically, meaning it is likely the sources are SpaceX employees.
+‏
+‏U.S. Central Command used a cheaper version of Starshield intended for ground operations to guide LUCAS one-way attack UAVs instead of the far more expensive version endorsed by SpaceX.
+‏
+‏Iran used Starlink to assist communications, and restrictions on Starlink in the region were increased following an Iranian one-way attack UAV strike against a U.S. military command center at Kuwait's Port Shuaiba on March 1, meaning it is possible Iran equipped some of its UAVs with Starlink terminals.
+00:51
+1405/09/08
+
+
+
+
 src :@DEJradio
 [عکس]
 ‏🟡طالبان در ادامه سرکوب حقوق زنان، استفاده از نام آن‌ها را محدود کرده و عناوینی مانند همسر یا بی بی را جایگزین نام زنان کرده‌اند.
@@ -5942,15 +5985,4 @@ src :@bricsnews
 src :@rnintel
 ‏🇫🇷🇩🇪🇪🇺⚡️- France entered a recession last quarter according to the INSEE. It is the third EU country to enter a recession this year after Austria and Lithuania. German Q3 growth was downgraded to just +0.1% earlier this week.
 00:59
-1405/09/07
-
-
-
-
-src :@bricsnews
-[عکس]
-‏JUST IN: 🇨🇳 Chinese black markets are selling banned $550k Nvidia $NVDA servers for $3,000,000
-‏
-‏@BRICSNews
-00:53
 1405/09/07
