@@ -1,3 +1,84 @@
+src :@WAR_ROOM_NEWS
+[عکس]
+‏یک سامانه پدافندی کوتاه برد پنتسیر-اس۱ روسیه جایی در جبهه شرق منهدم شده است
+17:16
+1405/09/08
+
+
+
+
+src :@bricsnews
+‏JUST IN: 🇺🇦🇷🇺 Ukrainian President Zelensky says he is making a major compromise with Russian President Putin.
+‏
+‏@BRICSNews
+17:15
+1405/09/08
+
+
+
+
+src :@intelslava
+[عکس]
+‏🇮🇷🇺🇸🇮🇱⚡️ — Iranian Atomic Energy Organization chief Mohammad Eslami said the IAEA cannot demand access to Iran's nuclear facilities without first condemning the U.S. and Israeli strikes against them.
+‏
+‏@IntelSlava
+17:15
+1405/09/08
+
+
+
+
+src :@Farsi_Iranwire
+[عکس]
+‏بر اساس اطلاعات رسیده به «ایران‌وایر»، نیروهای امنیتی روز یک‌شنبه ۸آذر۱۴۰۵ و پس از پایان تجمع موسوم به «یک‌شنبه‌های اعتراضی» که توسط گروه «مطالبه‌گران کف خیابان در گیلان» برگزار می‌شود، «امیر وقاری» را بازداشت کردند.
+‏
+‏بیشتر بخوانید: https://iranwire.com/fa/news-1/160905
+‏
+‏@Farsi_Iranwire
+17:15
+1405/09/08
+
+
+
+
+src :@tabzlive
+[عکس]
+‏🇮🇷⚡️ — Iran’s Supreme Leader Ayatollah Mojtaba Khamenei has ordered an overhaul of the country’s intelligence apparatus following major security and intelligence failures in recent years, parliamentary speaker Ghalibaf announced.
+‏
+‏Iran’s parliament approved the general framework of legislation on Sunday to restructure the Intelligence Ministry, including provisions to broaden eligibility for the intelligence minister’s position.
+‏
+‏Ghalibaf urged the government to appoint a permanent intelligence minister without delay once the legislation receives approval from the Guardian Council, noting that parliament had taken the initiative after government delays in submitting a bill.
+17:14
+1405/09/08
+
+
+
+
+src :@MilitarryWorld
+‏🔴هشدار وزیر خارجه لبنان به حزب‌الله:
+‏
+‏صبر دولت و مردم لبنان دیگر به سر آمده است.
+‏
+‏@MilitarryWorld | Parsa
+17:13
+1405/09/08
+
+
+
+
+src :@tabzlive
+[عکس]
+‏🇷🇺❌🇺🇦 — Russian attacks on Ukraine’s metallurgical industry have halted the country’s steel production for the first time in its post-Soviet history, FT reports.
+‏
+‏Since August, Russia has conducted a systematic bombing campaign against Ukraine’s four remaining major steel plants, killing 23 workers and forcing facilities operated by ArcelorMittal, Metinvest and Interpipe to suspend production.
+‏
+‏ArcelorMittal’s Kryvyi Rih steel plant has ceased operations after 92 years, initiating a "cold shutdown" and ruling out resuming production until hostilities end. The ArcelorMittal facility alone accounts for approximately 30% of Kryvyi Rih’s municipal budget.
+17:12
+1405/09/08
+
+
+
+
 src :@intelslava
 ‏🇺🇦🇷🇺⚡️ — In Russia's Belgorod region, one person was killed and another was injured as a result of Ukrainian Armed Forces strikes
 ‏
@@ -3203,16 +3284,6 @@ src :@didarnews1
 
 
 
-src :@MilitarryWorld
-‏🔴پادشاه بحرین: مردم بحرین ایران را دوست دارند و ما خواهان برقراری روابط خوب با تهران هستیم
-‏
-‏@MilitarryWorld | Parsa
-11:54
-1405/09/08
-
-
-
-
 src :@Indypersian
 ‏⭕️ عربستان سعودی از سال ۲۰۱۹ بیشترین رشد ورود گردشگر در جهان را داشته است
 ‏
@@ -3458,19 +3529,6 @@ src :@jangaavaran1390
 
 
 
-src :@Farsi_Iranwire
-[عکس]
-‏«ترانه رحیمی»، زندانی سیاسی ۲۱ساله و از بازداشت‌شدگان اعتراضات دی۱۴۰۴، در پی وخامت وضعیت جسمانی‌اش از زندان دولت‌آباد اصفهان به بیمارستان منتقل شد.
-‏
-‏بیشتر بخوانید: https://iranwire.com/fa/news-1/160886
-‏
-‏@Farsi_Iranwire
-10:27
-1405/09/08
-
-
-
-
 src :@Alibk3
 [عکس]
 ‏مجلس الشورى الإيراني الإيراني يوافق على الإطار العام لمشروع قانون تعديل قانون تأسيس وزارة الاستخبارات (حذف شرط الاجتهاد من شروط تعيين الوزير).
@@ -3539,17 +3597,6 @@ src :@jangaavaran1390
 
 
 
-src :@WAR_ROOM_NEWS
-[عکس]
-‏طبق گزارشات طی حمله پهپادی اوکراین به کارخانه شیمیایی تولیاتی‌کائوچوک در استان سامارا روسیه که فعال در حوزه دفاعی است  آتش‌سوزی رخ داده است. همچنین گزارش‌هایی از حمله به میدان آزمایش موشکی کاپوستین یار، محل آزمایش موشک اورشنیک روسیه، منتشر شده است.
-‏
-‏🆔@WAR_ROOM_NEWS
-10:15
-1405/09/08
-
-
-
-
 src :@guard_warriors
 [عکس]
 ‏✪ هواپیمای آموزشی-جنگی دریایی JL-15 ساخت چین، برای اولین بار در نمایشگاه ژوهای به نمایش درخواهد آمد. این نام جدید، برای اولین بار در اینترنت منتشر شد، در حالی که پیش از این، این هواپیما با نام JL-10J شناخته می‌شد. امسال، این هواپیمای آموزشی، پروازهایی را بر فراز دریای چین جنوبی انجام داده است.
@@ -3585,18 +3632,6 @@ src :@jangaavaran1390
 ‏
 ‏هنر خوار شد جادویی ارجمند
 ‏نهان راستی آشکارا گزند
-10:04
-1405/09/08
-
-
-
-
-src :@WAR_ROOM_NEWS
-‏ارتش اعلام کرد ساعت ۳:۳۰ بامداد امروز یک فروند پهپاد آمریکایی به یک قایق صیادی با سه سرنشین در محدوده سیریک اصابت کرده است. در پی این حادثه، دو نفر از سرنشینان به بیمارستان سیریک منتقل شده‌اند و عملیات جست‌وجو برای یافتن مالک قایق که از سرنوشت وی اطلاعی در دست نیست، ادامه دارد
-‏
-‏قایق صیادی!!!اها
-‏
-‏🆔@WAR_ROOM_NEWS
 10:04
 1405/09/08
 
@@ -4057,32 +4092,12 @@ src :@mwarmonitor
 
 
 
-src :@tabzlive
-‏🇾🇪❌🇸🇦 — Alerts in Abqaiq and Al-Ahsa governorates, northeastern KSA.
-05:00
-1405/09/08
-
-
-
-
 src :@bricsnews
 [عکس]
 ‏JUST IN: 🇨🇳🇹🇼 China says reunification with Taiwan is "unstoppable."
 ‏
 ‏@BRICSNews
 04:47
-1405/09/08
-
-
-
-
-src :@tabzlive
-‏🎆/🏴 — A lone IS-Y (Yemen Branch) fighter threatened the Houthis in a transmission that mentions Aden, stating:
-‏"𝗧𝗵𝗲𝘆 𝘁𝗵𝗶𝗻𝗸 𝗶𝘁'𝘀 𝗷𝘂𝘀𝘁 𝗮 𝗿𝗼𝗮𝗱 𝘁𝗼 𝘁𝗵𝗲 𝗰𝗶𝘁𝘆 𝗯𝘂𝘁 𝗱𝗼𝗻'𝘁 𝗸𝗻𝗼𝘄 𝘄𝗵𝗼'𝘀 𝗿𝗲𝗮𝗹𝗹𝘆 𝗼𝘂𝘁 𝘁𝗵𝗲𝗿𝗲. 𝗧𝗵𝗲𝘆'𝗿𝗲 𝗴𝗼𝗻𝗻𝗮 𝗳𝗶𝗻𝗱 𝗼𝘂𝘁 𝗲𝘃𝗲𝗻𝘁𝘂𝗮𝗹𝗹𝘆."
-‏Although, this is just one individual, it is not enough to treat it as evidence of an actual plan or ambush. The individual has also been downloading AQAP propaganda media from a random file (unsecure) server as well, showing the group ambushing the Houthis.
-‏
-‏📡 | @sigintt
-04:34
 1405/09/08
 
 
