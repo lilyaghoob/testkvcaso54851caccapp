@@ -1,3 +1,62 @@
+src :@ClashReport
+[عکس]
+‏Russian cargo ship Baltic Leader is presumed to have sunk off Egypt after a reported attack on Nov. 11.
+‏
+‏Two sources said small craft and drones likely hit the sanctioned vessel.
+‏
+‏READ MORE
+00:45
+1405/09/10
+
+
+
+
+src :@selena_updates
+[عکس]
+‏A Paris criminal court sentenced French-Arab MEP Rima Hassan, a member of the far-left La France Insoumise (LFI) party, to 6 months of suspended imprisonment for glorifying terrorism.
+‏
+‏The conviction concerns a March 26 post on X quoting Japanese Red Army terrorist Kozo Okamoto, who participated in the May 30, 1972, Lod Airport massacre in Israel, which killed 26 people. 
+‏
+‏The publication, justifying "palestinian" terorrism through Okamoto’s words, received over 250,000 views before Hassan deleted it. 
+‏
+‏Prosecutors had requested a ten-month suspended sentence and a two-year ban on holding public office, arguing that Hassan’s publication glorified a terrorist and trivialized the massacre. The court rejected the requested disqualification, allowing her to retain her European Parliament mandate.
+‏
+‏Her lawyer, Vincent Brengarth, contested the conviction and indicated that an appeal was likely.
+00:45
+1405/09/10
+
+
+
+
+src :@MilitarryWorld
+‏🔴خوش چشم:
+‏
+‏به نظرم تا عید جنگ خواهد شد
+‏
+‏@MilitarryWorld | Parsa
+00:44
+1405/09/10
+
+
+
+
+src :@Middle_East_Spectator
+[ویدئو]
+‏— 🇮🇷/☢️ NEW: Satellite imagery shows that Iran has almost fully rebuilt the Parchin military-industrial complex, which was entirely destroyed by U.S.-Israeli attacks during Operation Epic Fury
+‏
+‏Israeli arms expert Ben Tzion Macales estimates it will be back in operation by the beginning of 2027.
+‏
+‏The Parchin industrial complex, which totals about 30 square kilometers, handles a large portion of Iran’s solid fuel ballistic missile and AD missile production in tandem with the nearby Khojir facility.
+‏
+‏It also contains Taleqan-2, a fortified high-explosive testing chamber for the development and design of nuclear warheads.
+‏
+‏@Middle_East_Spectator
+00:44
+1405/09/10
+
+
+
+
 src :@IranintlTV
 [عکس]
 ‏🔻حسن یزدانی، کاپیتان تیم ملی کشتی آزاد ایران، خبر پیوستنش به لیگ کشتی هند با قراردادی ۱۵ میلیارد تومانی را تکذیب کرد و اعلام کرد که در حال حاضر تمرکزش بر درمان مصدومیت است.
@@ -3840,17 +3899,6 @@ src :@Farsi_Iranwire
 
 
 
-src :@MilitarryWorld
-[عکس]
-‏🔴سازمان تجارت دریایی انگلیس: یک نفتکش در ۶ مایلی شمال بندر الخصب عمان هدف یک پرتابه ناشناس قرار گرفت
-‏
-‏@MilitarryWorld | Parsa
-19:06
-1405/09/09
-
-
-
-
 src :@warmonitors
 ‏War Monitor pinned a photo
 18:52
@@ -5125,25 +5173,6 @@ src :@samueltarikh
 ‏نتانیاهو و نفتالی بنت، نخست وزیر پیشین اسرائیل که رهبر یکی از احزاب بزرگ در اردوگاه آیزنکوت است، با دور زدن آیزنکوت،
 ‏مذاکرات برای تشکیل دولت وحدت ملی و نخست وزیری چرخشی میان نتانیاهو و نفتالی بنت را آغاز کردند.
 15:33
-1405/09/09
-
-
-
-
-src :@selena_updates
-[عکس]
-‏Elon Musk has fueled speculation that a leading artificial intelligence laboratory may have cracked 2048-bit RSA encryption, a cryptographic standard widely used to secure banking systems, digital signatures, government communications and sensitive data.
-‏
-‏Developed in 1977, RSA is named after its inventors, Ron Rivest, Adi Shamir and Leonard Adleman. Its security rests on a mathematical asymmetry: while multiplying 2 extremely large prime numbers is relatively easy, reversing the operation is extraordinarily difficult.
-‏
-‏Responding on X to software developer Franz Bruckhoff on November 29, Musk stated: “I've heard this from a few people.” However, he did not identify the laboratory or provide supporting evidence. 
-‏
-‏Amid mounting speculation, 21 leading cryptographers established the independent Cryptography Incident Review Group (CIRG) on November 29 to coordinate the responsible disclosure of cryptographic vulnerabilities. 
-‏
-‏Computer scientist Scott Aaronson indicated that a major theoretical cryptanalysis breakthrough may soon be announced, but emphasized that it poses no imminent threat to existing cryptographic systems.
-‏
-‏If confirmed, a practical RSA-2048 breach could have severe global cybersecurity and national security implications, accelerating the transition to post-quantum cryptography, which the US National Institute of Standards and Technology (NIST) has already scheduled for completion across federal systems by 2035.
-15:31
 1405/09/09
 
 
@@ -6552,21 +6581,4 @@ src :@samueltarikh
 ‏پدرو سانچز، نخست وزیر چپ‌گرا و سوسیالیستی اسپانیا که بزرگ ترین مخالف جنگ با ایران در ناتو بود و رابطه اسپانیا با اسرائیل را نیز قطع کرده بود،
 ‏در انتخابات پارلمانی اسپانیا شکست خورد و پس از 6 سال قدرت را در اسپانیا به احزاب راست‌گرا واگذار کرد.
 00:49
-1405/09/09
-
-
-
-
-src :@rnintel
-‏🇪🇸🗳⚡️- At 70.4% of votes counted, the Spanish right-wing bloc has secured their victory with 184 seats.
-00:45
-1405/09/09
-
-
-
-
-src :@Navy_Iranian
-[عکس]
-‏پس از حملات حوثی ها به راس التنوره به نظر میرسه بارگیری نفت در این پایانه نفتی متوقف شده و در این مدت فقط یک تانکر برای دریافت نفت در پایانه های نفت این مجموعه دیده شده
-00:42
 1405/09/09
