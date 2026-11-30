@@ -1,7 +1,80 @@
 src :@Middle_East_Spectator
+[عکس]
+‏— 🇺🇸/🇮🇷 NEW: Openly gay U.S. Treasury Secretary Scott Bessent brags about destroying Iran’s foreign exchange rate, which primarily affects innocent civilians
+‏
+‏@Middle_East_Spectator
+01:02
+1405/09/10
+
+
+
+
+src :@intelslava
+[عکس]
+‏🇺🇸⚡️ — The American artificial intelligence company Anthropic is reportedly preparing to announce that it has found a way to break ML-KEM, a post-quantum cryptographic standard designed to protect encryption against attacks from quantum computers.
+‏
+‏ML-KEM is used by major companies and organizations, including Signal, Amazon, and the U.S. National Security Agency (NSA).
+‏
+‏The standard is integrated into Amazon's infrastructure and the Signal messaging app, among other services. It is also used by Google Chrome and Cloudflare for hybrid HTTPS encryption, Apple for iMessage, and OpenSSH to secure connections.
+‏
+‏@IntelSlava
+01:00
+1405/09/10
+
+
+
+
+src :@tabzlive
+‏🇾🇪❌🇸🇦 — Ansarallah announced targeting a gas facility in Khamis Mushait, southwestern KSA, claiming a large fire broke out. This strike was conducted in response to Saudi strikes against Yemeni gas infrastructure in Ansarallah-controlled Yemen.
+00:59
+1405/09/10
+
+
+
+
+src :@Shin_Persian
+‏Shin ✓ @hey_itsmyturn
+‏
+‏Another missile launch from Jask just now
+‏
+‏00:55 Local time / 2125Z
+‏Hormozgan Province, Iran
+‏
+‏[Delayed Post via FromIran · 120-second delay]
+‏https://fromiran.sh1n.org/incidents/FGO02hUN3BM9Kk6uusSxj_aO
+‏
+‏ترجمه خودکار فارسی
+‏
+‏یک پرتاب موشک دیگر همین حالا از جاسک
+‏
+‏۰۰:۵۵ به وقت محلی / 2125Z (۰۰:۵۵ به وقت تهران)
+‏استان هرمزگان، ایران
+‏
+‏[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
+‏https://fromiran.sh1n.org/incidents/FGO02hUN3BM9Kk6uusSxj_aO
+‏
+‏𝕏  ·  @shin_persian
+00:58
+1405/09/10
+
+
+
+
+src :@Mena_Live
+[عکس]
+‏❗️🇱🇾 Libya recieved it's first three  warships in over 20 years.
+‏
+‏@NAOSINT12
+00:57
+1405/09/10
+
+
+
+
+src :@Middle_East_Spectator
 ‏It’s been 535 days since the last IAEA inspection of a nuclear site in Iran.
 ‏
-‏With the exception of the Bushehr Nuclear Power Plant and Tehran Research Reactor (which are both irrelevant, from a military perspective).
+‏With the exception of the Bushehr Nuclear Power Plant and Tehran Research Reactor (which are both irrelevant from a military perspective).
 00:57
 1405/09/10
 
@@ -2576,34 +2649,6 @@ src :@Shin_Persian
 
 
 
-src :@Shin_Persian
-‏Shin ✓ @hey_itsmyturn
-‏
-‏Air-defense activity heard in Ramshir.
-‏
-‏21:22 Local time / 1752Z
-‏Khuzestan Province, Iran
-‏
-‏[Delayed Post via FromIran · 120-second delay]
-‏https://fromiran.sh1n.org/incidents/w0kCSohtqn4BqD9d03hoVyKE
-‏
-‏ترجمه خودکار فارسی
-‏
-‏صدای فعالیت پدافند هوایی در رامشیر شنیده شد.
-‏
-‏۲۱:۲۲ به وقت محلی / 1752Z (۲۱:۲۲ به وقت تهران)
-‏استان خوزستان، ایران
-‏
-‏[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
-‏https://fromiran.sh1n.org/incidents/w0kCSohtqn4BqD9d03hoVyKE
-‏
-‏𝕏  ·  @shin_persian
-21:31
-1405/09/09
-
-
-
-
 src :@GeoPWatch
 ‏🇺🇸❌🇮🇷- Locals in the Hormozgan Province report hearing 2 explosions between Kohestak and Sirik. 
 ‏
@@ -3798,18 +3843,6 @@ src :@didarnews1
 ‏didarnews.ir
 ‏@didarnews1| @didarnewsir
 19:37
-1405/09/09
-
-
-
-
-src :@intelslava
-‏🇪🇺⚡️ The construction of AI gigafactories in the EU has stalled, with industry losing interest in the bloc’s ambitious plan, the Rapporteur news portal reported, citing sources.
-‏
-‏Almost two years after the program was announced, no construction has started. Industry experts said the main concern is demand, as too few customers are lining up to rent computing power to train their own AI models. Uncertainty over the level of public funding also persists.
-‏
-‏@IntelSlava
-19:33
 1405/09/09
 
 
