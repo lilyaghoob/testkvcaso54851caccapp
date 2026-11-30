@@ -1,3 +1,18 @@
+src :@ClashReport
+[عکس]
+‏Israeli opposition leader Naftali Bennett reportedly visited the UAE last week to discuss forming a unity government with Netanyahu.
+‏
+‏Bennett reportedly left Abu Dhabi believing the UAE would support such an arrangement, although Emirati officials have not commented on the reports.
+‏
+‏Meanwhile, Gadi Eisenkot faces a December 6 deadline to form a government.
+‏
+‏Source: The Times of Israel
+03:06
+1405/09/10
+
+
+
+
 src :@warmonitors
 ‏⚡A White House official told Axios: Members of the Gaza peace council informed Trump of the progress in implementing the plan.
 ‏
@@ -1000,26 +1015,6 @@ src :@Middle_East_Spectator
 ‏
 ‏@Middle_East_Spectator
 00:44
-1405/09/10
-
-
-
-
-src :@IranintlTV
-[عکس]
-‏🔻باشگاه پرسپولیس در واکنش به انتقادهای اخیر از عملکرد مهدی تارتار، با انتشار بیانیه‌ای رسمی حمایت قاطع خود را از سرمربی، کادر فنی و بازیکنان این تیم اعلام کرد.
-‏
-‏🔹️پرسپولیس که در حال حاضر در رده دوم جدول لیگ برتر قرار دارد، با وجود حضور در کورس قهرمانی، به دلیل عملکردش در برخی مسابقات با انتقاد هواداران روبه‌رو شده است. با این حال، مدیران باشگاه تصمیمی برای قطع همکاری با تارتار نگرفته‌اند.
-‏
-‏🔹️در بیانیه پرسپولیس آمده است: «مدیرعامل و اعضای هیات‌مدیره باشگاه با ایمان به توانایی، تعهد و شایستگی کادر فنی و بازیکنان، حمایت قاطع و همه‌جانبه خود را از مجموعه تیم اعلام می‌کنند و تا آخرین لحظه در کنار آن‌ها خواهند بود.»
-‏
-‏🔹️باشگاه پرسپولیس همچنین با تاکید بر ادامه تلاش برای قهرمانی اعلام کرد: «ما به این تیم، به توانایی مردان پرسپولیس و بیش از هر چیز به قدرت اتحاد خانواده بزرگ پرسپولیس ایمان داریم.»
-‏
-‏🔹️این حمایت رسمی در آستانه دیدار حساس پرسپولیس مقابل سپاهان صدرنشین صورت گرفته است؛ مسابقه‌ای که جمعه برگزار می‌شود و نتیجه آن می‌تواند در رقابت دو تیم برای صدرنشینی لیگ برتر تاثیرگذار باشد.
-‏
-‏
-‏@iranintltvsport
-00:34
 1405/09/10
 
 
@@ -2369,17 +2364,6 @@ src :@MilitarryWorld
 
 
 
-src :@ClashReport
-[عکس]
-‏OpenAI says people must remain in control of the future and proposed evolving limits on how smart superintelligence can become relative to humans.
-‏
-‏READ MORE
-22:30
-1405/09/09
-
-
-
-
 src :@BellumActaNews
 [عکس]
 ‏🇮🇷🇺🇸NEW：If you trade cryptocurrencies and are feeling confused about the current market, I strongly recommend you join the group I’ve mentioned
@@ -2393,21 +2377,6 @@ src :@BellumActaNews
 ‏
 ‏Join now：https://t.me/+0OGPrlDcThwwNjY8
 22:29
-1405/09/09
-
-
-
-
-src :@ClashReport
-[عکس]
-‏Palantir CEO Alex Karp said Europe’s innovation chiefs are “half-wits or cowards” and that Palantir “can’t invest if the other party is a half-wit.”
-‏
-‏He called Germany the front line of an “utter disaster” on tech.
-‏
-‏Karp said rejecting Palantir could leave Europeans exposed to terrorist attacks.
-‏
-‏READ MORE
-22:25
 1405/09/09
 
 
@@ -6716,14 +6685,4 @@ src :@OSINTWarfare
 src :@rnintel
 ‏🇺🇸⚡️- BREAKING: A frontier AI lab has cracked 2048-bit RSA encryption, which is widely used to protect financial systems, emails, and sensitive communications, according to Elon Musk.
 03:13
-1405/09/09
-
-
-
-
-src :@warmonitors
-‏⚡ Spain’s conservative Núñez Feijóo delivers victory speech congratulating far-right leader who is set to be his partner.
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-03:07
 1405/09/09
