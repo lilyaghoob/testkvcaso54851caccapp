@@ -2670,17 +2670,6 @@ src :@tabzlive
 
 
 
-src :@ClashReport
-[عکس]
-‏BREAKING: Spain’s Prime Minister Pedro Sánchez has called People’s Party (PP) leader Alberto Núñez Feijóo to congratulate him on his election victory.
-‏
-‏READ MORE
-01:25
-1405/09/09
-
-
-
-
 src :@naya_foriraq
 ‏🇮🇶🇮🇱🇵🇰 بعد مطالبات لضمها تحت السيطرة الاسرائيلية 
 ‏
