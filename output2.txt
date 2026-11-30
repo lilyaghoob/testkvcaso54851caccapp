@@ -2597,19 +2597,6 @@ src :@Shin_Persian
 
 
 
-src :@ClashReport
-[عکس]
-‏Nvidia and Partners to Deploy Over 200,000 GPUs in Israel AI Factories
-‏
-‏Israeli daily Globes put the deals at $25 billion to $30 billion.
-‏
-‏READ MORE
-22:08
-1405/09/09
-
-
-
-
 src :@ircfspace
 [عکس]
 ‏نسخه ۱۹ از اپ #MahsaNG برای اندروید در دسترس قرار گرفت.
