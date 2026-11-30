@@ -1,3 +1,85 @@
+src :@selena_updates
+[عکس]
+‏Elon Musk has fueled speculation that a leading artificial intelligence laboratory may have cracked 2048-bit RSA encryption, a cryptographic standard widely used to secure banking systems, digital signatures, government communications and sensitive data.
+‏
+‏Developed in 1977, RSA is named after its inventors, Ron Rivest, Adi Shamir and Leonard Adleman. Its security rests on a mathematical asymmetry: while multiplying 2 extremely large prime numbers is relatively easy, reversing the operation is extraordinarily difficult.
+‏
+‏Responding on X to software developer Franz Bruckhoff on November 29, Musk stated: “I've heard this from a few people.” However, he did not identify the laboratory or provide supporting evidence. 
+‏
+‏Amid mounting speculation, 21 leading cryptographers established the independent Cryptography Incident Review Group (CIRG) on November 29 to coordinate the responsible disclosure of cryptographic vulnerabilities. 
+‏
+‏Computer scientist Scott Aaronson indicated that a major theoretical cryptanalysis breakthrough may soon be announced, but emphasized that it poses no imminent threat to existing cryptographic systems.
+‏
+‏If confirmed, a practical RSA-2048 breach could have severe global cybersecurity and national security implications, accelerating the transition to post-quantum cryptography, which the US National Institute of Standards and Technology (NIST) has already scheduled for completion across federal systems by 2035.
+15:31
+1405/09/09
+
+
+
+
+src :@MilitarryWorld
+‏🔴طبق گزارش ها پس از شکست مذاکرات نتانیاهو و آیزنکوت برای تشکیل دولت وحدت ملی،
+‏نتانیاهو و نفتالی بنت، نخست وزیر پیشین اسرائیل که رهبر یکی از احزاب بزرگ در اردوگاه آیزنکوت است، با دور زدن آیزنکوت،
+‏مذاکرات برای تشکیل دولت وحدت ملی و نخست وزیری چرخشی میان نتانیاهو و نفتالی بنت را آغاز کردند.
+‏
+‏@MilitarryWorld | Parsa
+15:30
+1405/09/09
+
+
+
+
+src :@didarnews1
+‏🔴 ترامپ: تل‌آویو نباید پیش از تشکیل دولت جدید به ایران حمله کند
+‏
+‏🔹 پیش از حمله به ایران، باید معلوم شود چه کسی دولت را در اسرائیل تشکیل می‌دهد و چه کسی در قدرت است.
+‏
+‏#دیدار_نیوز
+‏didarnews.ir
+‏@didarnews1| @didarnewsir
+15:28
+1405/09/09
+
+
+
+
+src :@KayhanLondonChannel
+‏‌‌‌‏ ‌‌‌‌‌‌‌‌‏ ‌‏ ‏
+‏افشاگری هماهنگ‌کننده پیشین امور ایران در سازمان عفو بین‌الملل بریتانیا درباره نقض اصل «بی‌طرفی سیاسی» و همدلی با جمهوری اسلامی
+‏ 
+‏- روزنامه بریتانیایی «تایمز» روز جمعه ۶ آذر ۱۴۰۵ برابر با ۲۷ نوامبر ۲۰۲۶ گزارش داد که سارا ساعی جوغان (جوقان)، ۴۶ ساله که از سال ۲۰۱۵ به عنوان هماهنگ‌کننده داوطلب پیشین امور ایران در سازمان عفو بین‌الملل بریتانیا همکاری داشت، به علت آنچه دوری این سازمان از «انصاف و بی‌طرفی سیاسی» خوانده و همچنین سرخوردگی از همدلی این سازمان با جمهوری اسلامی با ارحج قرار دادن موضوع غزه و فلسطین، در مارس ۲۰۲۵ از این سازمان جدا شده است.
+‏ 
+‏  - سارا ساعی جوغان به یک نشست اشاره کرده که در مارس ۲۰۲۵ توسط نیلوفر (نیلی) بروک، دیگر هماهنگ‌کننده امور ایران در عفو بین‌الملل بریتانیا، با هدف ظاهریِ بررسی وضعیت اقلیت‌های مذهبی ایران تدارک دیده شده بود اما در جریان برگزاری، این نشست به‌ شدت بر مسئله فلسطین، لفاظی‌های ضداسرائیلی و تحولات غزه متمرکز شد.
+‏ 
+‏- سارا ساعی جوغان افزوده سرخوردگی او از فعالیت سازمان عفو بین‌الملل زمانی بیشتر شده که اکران فیلم مستند «در چشم آزادی» (In the Eye of Freedom) که روایتی از سرگذشت آسیب‌دیدگان چشمی در جریان اعتراضات سراسرس ۱۴۰۱ است، از سوی این سازمان لغو شد. به گفته او علت لغو نمایش فیلم «سیاسی بودن» فیلم به واسطه گرایش‌های پادشاهی‌خواهانه کارگردان آن، اعلام شد.
+‏ 
+‏https://kayhan.london/2026/11/30/413742/
+15:27
+1405/09/09
+
+
+
+
+src :@Indypersian
+‏⭕️ تنگ‌تر شدن حلقه محاصره؛ از بستن گذرگاه‌های عراق تا لغو پیاپی پروازها به ترکیه
+‏
+‏📌 دولت ایالات متحده آمریکا دامنهٔ محاصره را پیوسته گسترش می‌دهد تا ایران را به تسلیم وادارد
+‏
+‏♦️ پس از آنکه ترکیه پرواز شماری از شرکت‌های هواپیمایی ایرانی به این کشور را متوقف کرد، فروش بلیت این پروازها به حالت تعلیق درآمد. حمیدرضا صانعی، معاون هوانوردی و امور بین‌الملل سازمان هواپیمایی کشوری در ایران، روز دوشنبه ۹ آذر گفت مقام‌های هوانوردی ترکیه این تصمیم را به «فشارهای سیاسی» نسبت داده‌اند. به گفتهٔ او، آنکارا هنوز دلیل تصمیمش را رسماً اعلام نکرده است و رایزنی‌ها برای رفع محدودیت ادامه دارد.
+‏
+‏صانعی نام شرکت‌های مشمول این تصمیم را اعلام نکرد، اما شرکت هواپیمایی کاسپین یکشنبه‌شب اعلام کرد تمام پروازهای رفت‌وبرگشتش میان ایران و ترکیه از دوشنبه تا اطلاع ثانوی لغو می‌شود. این شرکت تحریم‌ها و محدودیت‌های بین‌المللی علیه صنعت هوانوردی ایران را دلیل تصمیم خود دانست و از مسافران خواست برای استرداد وجه بلیت با واحد امور مشتریان این شرکت تماس بگیرند.
+‏
+‏با توقف پروازهای کاسپین و تعطیلی شرکت خدمات فرودگاهی فوگو، یکی از مسیرهای اصلی سفر ایرانیان به اروپا محدودتر شد. فوگو، شرکت ترکیه‌ای ارائه‌دهنده خدمات زمینی به شرکت‌های هواپیمایی، اعلام کرد که از روز ۹ آذر به فعالیت خود پایان می‌دهد. این شرکت می‌گوید هفت سال با مجوزهای قانونی در فرودگاه‌های ترکیه فعالیت کرد، اما پس از قرار گرفتن در فهرست تحریم‌های آمریکا، ادامهٔ کار برایش ممکن نیست.
+‏
+‏بیشتر بخوانید...
+‏
+‏@indypersian
+15:27
+1405/09/09
+
+
+
+
 src :@KayhanLondonChannel
 [عکس]
 ‏‌‌‌‌‌‌‌‌‏ ‌‏ ‏
@@ -3290,16 +3372,6 @@ src :@Shin_Persian
 
 
 
-src :@MilitarryWorld
-‏🔴چمران : مردم دارن به استفاده از متروی رایگان عادت می‌کنن و ممکنه بعداً که دوباره بلیت‌فروشی رو شروع کنیم، اعتراض و شلوغ‌کاری کنن.
-‏
-‏@MilitarryWorld | Parsa
-09:27
-1405/09/09
-
-
-
-
 src :@intelslava
 [عکس]
 ‏🇪🇸⚡️ — The right-wing bloc is likely to win a majority in the snap parliamentary election in Spain, according to Bloomberg, citing exit poll data.  According to a Sigma Dos poll, the conservative People's Party, the far-right Vox, and another smaller party…
@@ -6032,19 +6104,4 @@ src :@Navy_Iranian
 ‏
 ‏⚓️ @Navy_Iranian | #a_m
 15:55
-1405/09/08
-
-
-
-
-src :@didarnews1
-‏🔴سخنگوی انجمن ماکارونی ایران:
-‏
-‏🔹قیمت گندم از ۲۳ به ۶۰ تا ۷۰ هزار تومان رسیده و قیمت تمام‌شده هر بسته ۷۰۰ گرمی ۱۴۵ تا ۱۶۰ هزار تومان است. دستور معاون اول برای کاهش قیمت به ۹۰ هزار تومان فقط با تأمین گندم یارانه‌ای ممکن است.
-‏
-‏
-‏#دیدار_نیوز
-‏didarnews.ir
-‏@didarnews1| @didarnewsir
-15:45
 1405/09/08
