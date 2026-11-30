@@ -1,3 +1,70 @@
+src :@defence_news
+‏فرمانده انتظامی چابهار: 
+‏
+‏در پی اقدام تروریستی گروهک جیش‌الظلم و انفجار یک بمب در محدوده‌ای از شهر چابهار، به بخشی از اموال و املاک شهروندان خسارت وارد شد.
+‏
+‏در این حادثه تروریستی به هیچ‌یک از شهروندان آسیبی وارد نشد.
+23:01
+1405/09/09
+
+
+
+
+src :@ClashReport
+[عکس]
+‏BREAKING: Anthropic will announce it has found a way to break ML-KEM, an encryption standard built to resist quantum computers, the Guardian reports.
+‏
+‏The method reportedly needs a quantum computer that does not yet exist.
+‏
+‏ML-KEM is meant to protect today’s data from tomorrow’s quantum computers.
+‏
+‏Users range from Signal and Amazon to the U.S. National Security Agency.
+‏
+‏READ MORE
+23:00
+1405/09/09
+
+
+
+
+src :@jangaavaran1390
+‏فرمانده انتظامی چابهار: 
+‏
+‏در پی اقدام تروریستی گروهک جیش‌الظلم و انفجار یک بمب در محدوده‌ای از شهر چابهار، به بخشی از اموال و املاک شهروندان خسارت وارد شد.
+‏
+‏در این حادثه تروریستی به هیچ‌یک از شهروندان آسیبی وارد نشد.
+22:58
+1405/09/09
+
+
+
+
+src :@mohem_mat
+‏آمیخای اشتاین، خبرنگار آی۲۴، گزارش داد
+‏
+‏ بنیامین نتانیاهو در نشست کابینه گفته است هر روز که ترامپ بدون تصمیم‌گیری درباره حمله به ایران سپری می‌کند، در عمل تصمیم می‌گیرد حمله نکند؛ چراکه کنگره تحت کنترل دموکرات‌ها در ماه ژانویه آغاز به کار خواهد کرد.
+‏
+‏@mohem_mat
+22:58
+1405/09/09
+
+
+
+
+src :@Farsi_Iranwire
+[عکس]
+‏موسی‌الرضا طالعی، اسماعیل فرنگی و حامد واسعی، سه تن از کارکنان مرکز نگهداری سالمندان مادر در سبزوار، هر یک به سه سال و شش ماه حبس، محرومیت مادام‌العمر از خدمات دولتی و چهار ماه حضور اجباری در نماز جمعه محکوم شدند. مجازات حبس این سه شهروند به پرداخت ۲۰۰ میلیون تومان جزای نقدی تبدیل شده است.
+‏این سه شهروند ۱۷ اسفند ۱۴۰۴، در ارتباط با توزیع شیرینی در شب جان‌باختن علی خامنه‌ای، رهبر سابق جمهوری اسلامی، بازداشت شدند و به مدت سه ماه در بازداشت به سر بردند.
+‏
+‏
+‏بیشتر بخوانید: https://iranwire.com/fa/news-1/160968
+‏​​ @Farsi_Iranwire
+22:57
+1405/09/09
+
+
+
+
 src :@mohem_mat
 [عکس]
 ‏انتقاد از جلد روزنامه فرهیختگان درباره نخست وزیر عراق  سیدرضا قزوینی، کارشناس مسائل عراق:  اقدام روزنامه فرهیختگان در تصویرسازی نخست وزیر عراق در هیبت صدام، یک رفتار هیجانی است که تبعات منفی در ⁧عراق⁩ خواهد داشت.   هرچند که بخش رسمی مسؤول اقدامات غیررسمی نیست…
@@ -2906,19 +2973,6 @@ src :@KayhanLondonChannel
 
 
 
-src :@ClashReport
-[عکس]
-‏French Court Upholds Sarkozy’s Prison Term Over Illegal Libya Financing
-‏
-‏French appeals court upheld former President Nicolas Sarkozy’s five-year prison sentence over efforts to secure illegal Libyan financing for his 2007 presidential election campaign.
-‏
-‏READ MORE
-19:23
-1405/09/09
-
-
-
-
 src :@tglobaleye
 [عکس]
 ‏#NEWS | 🇨🇳 — Xi’s purges are causing institutional paralysis in China. Officials are withholding bad news, delaying appointments, and avoiding decisions without Xi Jinping’s approval due to fears of political downfall, reports suggest.
@@ -4805,19 +4859,6 @@ src :@bricsnews
 
 
 
-src :@mohem_mat
-[عکس]
-‏محسن رضایی در مصاحبه با سی ان ان تهدید کرد که در صورت ازسرگیری جنگ، ایران مراکز داده و زیرساخت‌های هوش مصنوعی شرکت‌های آمریکایی در منطقه را هدف قرار می‌دهد؛ اقدامی که به گفته او می‌تواند بزرگ‌ترین بحران اقتصادی قرن در آمریکا، حتی شدیدتر از بحران سقوط وال‌استریت در  ۱۹۲۹ را رقم بزند.
-‏
-‏🔗 خبرآنلاين (@khabaronlinee) 
-‏
-‏@mohem_mat
-14:37
-1405/09/09
-
-
-
-
 src :@warmonitors
 ‏⚡British Maritime Authority: Report of an incident 13 nautical miles northeast of Lima in Oman
 ‏
@@ -5812,15 +5853,6 @@ src :@Parvazdaroj
 src :@Artemis_Force
 ‏جزایر سولو توافقنامه امنیتی با چین را لغو کرده و به استرالیا نزدیک شوند.  جزایر سولو به چین اطلاع داده‌اند که قصد دارند توافقنامه امنیتی که در سال ۲۰۲۲ منعقد شده بود، را لغو کنند و آن را پس از پایان اعتبارش در ماه آوریل تمدید نخواهند کرد.  در ۲۵ نوامبر، نخست‌وزیر…
 09:12
-1405/09/09
-
-
-
-
-src :@Artemis_Force
-[عکس]
-‏جزایر سولو توافقنامه امنیتی با چین را لغو کرده و به استرالیا نزدیک شوند.  جزایر سولو به چین اطلاع داده‌اند که قصد دارند توافقنامه امنیتی که در سال ۲۰۲۲ منعقد شده بود، را لغو کنند و آن را پس از پایان اعتبارش در ماه آوریل تمدید نخواهند کرد.  در ۲۵ نوامبر، نخست‌وزیر…
-09:03
 1405/09/09
 
 
