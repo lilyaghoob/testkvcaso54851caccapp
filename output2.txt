@@ -1,3 +1,15 @@
+src :@mohem_mat
+‏اسرائیل بیتنا: آیزنکوت با دو شریک اصلی خود، بنت و لاپید، برای تشکیل دولت ائتلافی جدید اسرائیل به توافق رسید
+‏
+‏ آیزنکوت: ما به تفاهمات ائتلافی بین همه احزاب تغییر رسیده‌ایم و برای مرحله بعدی و مهمترین مرحله، یعنی تشکیل دولت، آماده‌ایم.
+‏
+‏@mohem_mat
+16:18
+1405/09/10
+
+
+
+
 src :@MilitarryWorld
 ‏🔴آیزنکوت در بیانیه‌ای رسمی از دستیابی به توافق با بنت و لاپید برای تشکیل ائتلاف خبر داد.  @MilitarryWorld | Parsa
 16:17
@@ -481,17 +493,6 @@ src :@GeoPWatch
 
 
 
-src :@wfwitness
-[عکس]
-‏⚡️🇱🇧🇱🇧 Calls for protest in support of Hezbollah have also been declared in the cities of Nabatieh and Baalbak.
-‏
-‏@wfwitness
-15:30
-1405/09/10
-
-
-
-
 src :@WAR_ROOM_NEWS
 [عکس]
 ‏🔶596 کشته حماس در جنگ با ارتش اسرائیل از 7 اکتبر تا به الان.   🆔@WAR_ROOM_NEWS
@@ -723,14 +724,6 @@ src :@jangaavaran1390
 src :@jangaavaran1390
 ‏روسیه در حال انجام عملیات موشکی و پهپادی به کیف است
 15:06
-1405/09/10
-
-
-
-
-src :@RASTAKHIZ_PERSIAN
-‏مسئولیت این شرایط بر عهده آمریکاست.
-15:04
 1405/09/10
 
 
@@ -1505,17 +1498,6 @@ src :@intelslava
 
 
 
-src :@selena_updates
-[عکس]
-‏2 days ago, on Sunday, the IDF and ISA struck in the Rafah area and eliminated the terrorist Nafed Nagi Ghazi Masran, a cell commander in the naval unit of Hamas’ military wing. During the October 7 massacre, the terrorist infiltrated Kibbutz Nir Yitzhak and Mivtahim.
-‏
-‏Throughout the war, and particularly recently, the terrorist advanced terror attacks against IDF troops and Israeli civilians and operated to restore the capabilities of the Hamas terrorist organization, in a systematic violation of the ceasefire.
-13:50
-1405/09/10
-
-
-
-
 src :@Farsi_Iranwire
 [عکس]
 ‏«فرشید پورحاجت»، دبیر کانون سراسری انبوه‌سازان، گفت بر اساس برآوردها، قیمت نهاده‌های تولید مسکن در یک ماه گذشته حدود ۲۰ درصد افزایش یافته است. او از بی‌ضابطه بودن قیمت‌گذاری در بازار مصالح ساختمانی انتقاد کرد و گفت ضعف نظارت دستگاه‌های مسئول به این وضعیت دامن زده است.
@@ -1617,15 +1599,6 @@ src :@IranintlTV
 ‏🔹برزگر حضور خود در این تجمعات را در پاسخ به درخواست مجتبی خامنه‌ای عنوان کرده است. او که در این گردهمایی‌ها علاوه بر حمل پرچم جمهوری اسلامی، با در دست گرفتن اسلحه نیز ظاهر شده، بارها در اظهارات خود، خویش را «جان‌فدای مجتبی خامنه‌ای» خوانده است.
 ‏
 ‏@iranintltvsport
-13:35
-1405/09/10
-
-
-
-
-src :@selena_updates
-[عکس]
-‏North Korea’s Supreme Leader Kim Jong-un arrived earlier this morning in Beijing via armored train for his first-ever state visit to China, during which he is expected to meet directly with Chinese President Xi Jinping.
 13:35
 1405/09/10
 
@@ -1830,21 +1803,6 @@ src :@Minas_Tirith2024
 
 
 
-src :@selena_updates
-[عکس]
-‏Canada has confirmed unauthorized intrusions into federal government networks over several weeks, involving suspected AI-assisted cyberattacks. Ottawa warned that public websites and government services could temporarily be taken offline while security vulnerabilities are addressed. 
-‏
-‏Foreign Affairs Minister Anita Anand confirmed that Global Affairs Canada detected a breach of its New Export Controls Online (NEXCOL) system, responsible for processing export permits, on November 25. The platform was temporarily shut down before services were fully restored on November 28.
-‏
-‏The Canadian Centre for Cyber Security is investigating the breach alongside federal agencies, while authorities have begun contacting affected users. The identities of the attackers, the full extent of the compromise and whether sensitive government information was stolen remain undisclosed.
-‏
-‏Canadian cybersecurity authorities warned that AI-enabled tools are increasingly allowing hackers to automate attacks across multiple targets, accelerate vulnerability exploitation and significantly reduce the time available for defensive responses.
-13:15
-1405/09/10
-
-
-
-
 src :@IranintlTV
 [عکس]
 ‏علی زارع هروکی، معاون درمان دانشگاه علوم پزشکی صدوقی یزد، گفت که هفت نفر در آبان‌ماه بر اثر بیماری آنفلوانزا جان خود را از دست دادند و آمار فوتی‌های این بیماری در آذرماه، بر اساس برآوردهای انجام‌شده، قطعا افزایش خواهد داشت.
@@ -2008,21 +1966,6 @@ src :@Navy_Iranian
 
 
 
-src :@selena_updates
-[عکس]
-‏German police arrested a 22-year-old Jordanian terrorist - an exchange student, identified by German media as Abdullah Z., on Monday after receiving intelligence indicating that he posed a serious threat to public safety.
-‏
-‏Authorities evacuated Trier’s Christmas market, temporarily closed public institutions and launched a major police operation. 
-‏
-‏The arrest followed a tip-off from a foreign intelligence service and the discovery of a threatening video published on social media. The Islamist was planning a suicide attack targeting the Christmas market. 
-‏
-‏Authorities lifted the security alert following his arrest and authorized the market to reopen.
-12:54
-1405/09/10
-
-
-
-
 src :@jangaavaran1390
 ‏گزارش جدید سازمان ملل: "اسرائیل اخیراً در جنوب لبنان مرتکب جنایات جنگی شده است"
 ‏
@@ -2134,19 +2077,6 @@ src :@MilitarryWorld
 ‏
 ‏@MilitarryWorld | Parsa
 12:37
-1405/09/10
-
-
-
-
-src :@selena_updates
-[عکس]
-‏Greece has recorded a major surge in irregular migrant arrivals by sea, with figures indicating 2,705 arrivals between November 27 and 29: 883 on Friday, 1,359 on Saturday and 463 on Sunday.
-‏
-‏More recent Greek Coast Guard figures indicate that 3,273 migrants reached Crete alone over 4 days, between November 26 and 30, overwhelming local reception facilities. Most arrived from Libya, with Sudanese nationals reportedly constituting the majority. 
-‏
-‏Greek Migration Minister Thanos Plevris warned that Athens could suspend asylum application processing if uncontrolled arrivals from Libya continue. Authorities have opened an additional reception facility near Heraklion to accommodate the influx.
-12:34
 1405/09/10
 
 
@@ -2703,16 +2633,6 @@ src :@Indypersian
 
 
 
-src :@RASTAKHIZ_PERSIAN
-‏طبق گزارشات در یک حمله موشکی خونین انصار الله به نیروهای وابسته به سعودی در مرز عربستان، از ۳۰ تا ۶۰ تن از نیروهای ویژه موسوم به یگان مأموریت ۲۲، کشته و تعدادی نیز زخمی شدند گفته شده در میان آنها افسران سعودی نیز وجود دارند.
-‏
-‏@RedLionCorps
-11:26
-1405/09/10
-
-
-
-
 src :@Indypersian
 [عکس]
 ‏♦️دفتر گادی آیزنکوت، مسئول تشکیل دولت اسرائیل، روز سه‌شنبه ۱۰ آذرماه از تماس تلفنی او با دونالد ترامپ، رئیس جمهوری آمریکا خبر داد.
@@ -3227,20 +3147,6 @@ src :@intelslava
 
 
 
-src :@mohem_mat
-‏‏ظاهرا دنیا به دو دسته آدم‌های خوب و بد تقسیم می‌شه؛
-‏خوب‌ها شب‌ها راحت‌تر می‌خوابن 
-‏و بدها روزهاشون رو جالب‌تر می‌گذرونن
-‏
-‏جناب وودی آلن فرمودن😊
-‏
-‏@mohem_mat
-10:08
-1405/09/10
-
-
-
-
 src :@BellumActaNews
 [عکس]
 ‏🇺🇸📞🇮🇱 — United States President Donald Trump made a call with Israeli opposition leader Gadi Eisenkot last night as Netanyahu pushed to strike Iran. 
@@ -3628,18 +3534,6 @@ src :@rnintel
 ‏
 ‏The Canadian government announces that its services have been targeted in an AI-assisted cyberattack, and citizens should expect some public services to be taken offline.
 06:45
-1405/09/10
-
-
-
-
-src :@RASTAKHIZ_PERSIAN
-‏فرمانده انتظامی چابهار: 
-‏
-‏در پی اقدام تروریستی گروهک جیش‌الظلم و انفجار یک بمب در محدوده‌ای از شهر چابهار، به بخشی از اموال و املاک شهروندان خسارت وارد شد.
-‏
-‏در این حادثه تروریستی به هیچ‌یک از شهروندان آسیبی وارد نشد.
-06:16
 1405/09/10
 
 
@@ -4532,18 +4426,6 @@ src :@rnintel
 
 src :@defence_news
 ‏🔶 گزارشاتی از حملات هوایی به چابهار منتشر شده است 
-‏
-‏@RASTAKHIZ_PERSIAN
-22:01
-1405/09/09
-
-
-
-
-src :@RASTAKHIZ_PERSIAN
-‏🔶 گزارشاتی از حملات هوایی به چابهار منتشر شده است 
-‏
-‏#خبر
 ‏
 ‏@RASTAKHIZ_PERSIAN
 22:01
@@ -5726,39 +5608,4 @@ src :@Navy_Iranian
 [عکس]
 ‏وضعیت بارگیری نفت خام در خلیج فارس ، همچنان حدود ۷ میلیون بشکه در روز است   علارغم کاهش بارگیری در دو هفته گدشته روند خروج نفت از خلیج فارس همچنان در حدود ۱۰ میلیون بشکه ثابت بوده ، این اختلاف از ذخایر شناور موجود در خلیج فارس تامین میشه ولی با ادامه دار شدن…
 16:34
-1405/09/09
-
-
-
-
-src :@Minas_Tirith2024
-‏Minas Tirith pinned a photo
-16:17
-1405/09/09
-
-
-
-
-src :@Minas_Tirith2024
-[عکس]
-‏سرویس گرون ؟ نه اینجا ! ❌👎
-‏همون کیفیت، همون قیمت، بدون هزینه اضافه  🥰
-‏
-‏💰 دلار گرون شده و هزینه‌ها هم در حال تغییره 
-‏ولی ما قیمت‌هامون هنوز منصفانست ..
-‏
-‏⚡️  خرید خودکار , بدون معطلی برای پاسخ ادمین
-‏🃏  سرویس های متنوع قیمت اقتصادی نامحدود , حجمی و گیمینگ 
-‏📹 مناسب استفاده یوتیوب (4k-2K) , هوش مصنوعی و ..
-‏🧠  سازگار با Gemini و بدون مشکل در اتصال 
-‏🔓  نامحدود واقعی بدون مصرف منصفانه 
-‏🕹  وایرگارد مخصوص  گیم های انلاین
-‏💰 اقتصادی ترین تعرفه ها
-‏
-‏ ✅میتونی قبل از خرید هم اکانت تست رایگان بگیری تا با خیال راحت خرید کنی
-‏
-‏🤖 MAGICVPN BOT
-‏  ▬▬▬▬▬▬▬▬▬▬▬▬▬
-‏📝 MAGIC ADMIN
-16:17
 1405/09/09
