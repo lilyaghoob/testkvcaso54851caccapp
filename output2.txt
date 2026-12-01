@@ -1,3 +1,57 @@
+src :@selena_updates
+[عکس]
+‏Canada has confirmed unauthorized intrusions into federal government networks over several weeks, involving suspected AI-assisted cyberattacks. Ottawa warned that public websites and government services could temporarily be taken offline while security vulnerabilities are addressed. 
+‏
+‏Foreign Affairs Minister Anita Anand confirmed that Global Affairs Canada detected a breach of its New Export Controls Online (NEXCOL) system, responsible for processing export permits, on November 25. The platform was temporarily shut down before services were fully restored on November 28.
+‏
+‏The Canadian Centre for Cyber Security is investigating the breach alongside federal agencies, while authorities have begun contacting affected users. The identities of the attackers, the full extent of the compromise and whether sensitive government information was stolen remain undisclosed.
+‏
+‏Canadian cybersecurity authorities warned that AI-enabled tools are increasingly allowing hackers to automate attacks across multiple targets, accelerate vulnerability exploitation and significantly reduce the time available for defensive responses.
+13:15
+1405/09/10
+
+
+
+
+src :@IranintlTV
+[عکس]
+‏علی زارع هروکی، معاون درمان دانشگاه علوم پزشکی صدوقی یزد، گفت که هفت نفر در آبان‌ماه بر اثر بیماری آنفلوانزا جان خود را از دست دادند و آمار فوتی‌های این بیماری در آذرماه، بر اساس برآوردهای انجام‌شده، قطعا افزایش خواهد داشت.
+‏
+‏معاون درمان دانشگاه علوم پزشکی صدوقی یزد، گفت که بیمارستان‌های این استان آمادگی کامل برای ارائه خدمات درمانی به بیماران را دارند.
+‏
+‏او افزود: «شهروندان از حضور در تجمعات و مکان‌های شلوغ خودداری کنند و افرادی که علائم بیماری دارند، در منزل بمانند و از برقراری ارتباط با دیگران پرهیز کنند.»
+‏https://iranintl.com/202612018404
+13:15
+1405/09/10
+
+
+
+
+src :@jangaavaran1390
+[عکس]
+‏روسیه در حال انجام عملیات موشکی و پهپادی به کیف است
+13:12
+1405/09/10
+
+
+
+
+src :@Indypersian
+‏⭕️ کمتر خوردن ممکن است التهاب ناشی از پیری را مهار کند
+‏
+‏📌پژوهشگران دانشگاه ییل دریافتند که کاهش مصرف کالری بر یکی از سازوکارهای سیستم ایمنی مرتبط با التهاب در دوران پیری اثر می‌گذارد
+‏
+‏♦️پژوهشگران دانشگاه ییل دریافته‌اند که کاهش متوسط کالری دریافتی با افت سطح یکی از پیام‌رسان‌های دستگاه ایمنی مرتبط با التهاب دوران سالمندی همراه است. این کاهش با تغییر شاخص تودهٔ بدنی ارتباط روشنی نداشت، اما مهار این مسیر ایمنی در موش‌های مسن، برخی نشانگرهای التهاب را کاهش داد و این ایده را مطرح کرد که آیا می‌توان بخشی از آثار زیستی کاهش دریافت کالری را با دارو بازآفرینی کرد.
+‏
+‏ بیشتر بخوانید... 
+‏
+‏@indypersian
+13:11
+1405/09/10
+
+
+
+
 src :@ClashReport
 [عکس]
 ‏The UN human rights office says Israel committed war crimes in Lebanon and its conduct may have amounted to crimes against humanity.
@@ -136,6 +190,8 @@ src :@Navy_Iranian
 src :@WAR_ROOM_NEWS
 [عکس]
 ‏۹ مجروح در پی حملات روسیه با موشک های بالستیک اسکندر-ام به کیف
+‏
+‏@WAR_ROOM_NEWS
 12:54
 1405/09/10
 
@@ -1222,20 +1278,6 @@ src :@IranintlTV
 
 
 
-src :@IranintlTV
-[عکس]
-‏حسن حسن‌نتاج، عضو کمیسیون بهداشت مجلس، در خصوص مرگ دستکم دو دانش‌آموز به‌دلیل شیوع بیماری آنفلوانزا، گفت: «اگر مدارس و دانشگاه‌ها به دلیل شیوع آنفلوانزا تعطیل شوند اما افراد در سایر تجمعات حضور پیدا کنند، ممکن است حتی مرگ‌ومیر بیشتری در پی داشته باشد.»
-‏
-‏این نماینده مجلس افزود: «بازارهای شلوغ و سالن‌های ورزشی نیز از جمله فضاهایی هستند که می‌توانند این معضل و مشکل را ایجاد کنند.»
-‏
-‏حسن‌نتاج ادامه داد: «اگر زمانی مدرسه یا دانشگاهی را تعطیل کنند، اما افراد در تجمعات عروسی یا تجمعات ورزشی یا سایر تجمعات حضور پیدا کنند و بیماری در آنجا منتقل شود، تعطیلی مدارس و دانشگاه‌ها به‌تنهایی نمی‌تواند مانع انتقال بیماری شود.»
-‏https://iranintl.com/202612012433
-10:54
-1405/09/10
-
-
-
-
 src :@Shin_Persian
 [عکس]
 ‏Shin ✓ @hey_itsmyturn
@@ -1424,18 +1466,6 @@ src :@guard_warriors
 ‏
 ‏@Guard_Warriors | Mmd
 10:39
-1405/09/10
-
-
-
-
-src :@IranintlTV
-[عکس]
-‏روابط عمومی نیروی دریایی سپاه پاسداران، سه‌شنبه ۱۰ آذر اعلام کرد در نخستین ساعات بامداد، دو فروند «نفتکش متخلف» که در حال عبور از آب‌های مقابل مسندم و شمال بندر خصب بودند، «بر اثر برخورد با مین‌های دریایی» دچار انفجار شدید شدند.
-‏
-‏بنا بر اطلاعیه نیروی دریایی سپاه، این دو نفتکش قصد داشتند «به‌صورت مخفیانه و از مسیر غیرمجاز جنوبی» تنگه هرمز را ترک کنند، اما در جریان این تردد، با «مین‌های دریایی» برخورد کرده و و منفجر شدند.
-‏https://iranintl.com/202612013299
-10:38
 1405/09/10
 
 
@@ -2631,14 +2661,6 @@ src :@jangaavaran1390
 
 
 
-src :@jangaavaran1390
-‏به گزارش‌ها، الهام علی‌اف، رئیس‌جمهور آذربایجان، قرار است سه‌شنبه آینده به واشنگتن سفر کند تا با دونالد ترامپ، رئیس‌جمهور ایالات متحده، دیدار و گفتگو کند.
-07:14
-1405/09/10
-
-
-
-
 src :@rnintel
 ‏🇺🇸⚡️- ‘The FAA's main telecommunications contractor says it now knows what caused the widespread failure of the agency's systems on November 13, leading to the FAA's hours-long grounding of all flights nationwide.
 ‏
@@ -2713,27 +2735,6 @@ src :@RASTAKHIZ_PERSIAN
 ‏
 ‏در این حادثه تروریستی به هیچ‌یک از شهروندان آسیبی وارد نشد.
 06:16
-1405/09/10
-
-
-
-
-src :@Indypersian
-‏⭕️آشواگاندا، کورتیزول و تستوسترون؛ کاهش استرس می‌تواند بر هورمون‌های مردانه تأثیر بگذارد؟
-‏
-‏📌واکنش مردان دچار استرس مزمن، کمبود خواب، یا اختلال‌های هورمونی به این مکمل ممکن است با واکنش افراد سالم دارای سطح طبیعی تستوسترون متفاوت باشد
-‏
-‏
-‏♦️آشواگاندا (جینسینگ هندی) میان مردانی که به‌دنبال افزایش سطح تستوسترون، کاهش استرس و تسریع روند بازیابی توان جسمانی پس از ورزش‌اند، به مکملی پرطرفدار تبدیل شده است. این گیاه که از دیرباز در طب سنتی آیورودا استفاده می‌شده است، حاوی ترکیبات طبیعی موسوم به ویتانولیدها است که احتمالاً در بسیاری از آثار فیزیولوژیکی آن نقش دارند.
-‏
-‏به نوشتهٔ منز فیتنس، بخش عمدهٔ توجه به آشواگاندا ناشی از تأثیر احتمالی‌اش بر تولید کورتیزول است. با توجه به ارتباط استرس مزمن با عملکرد هورمون‌های تولیدمثل، محققان در حال بررسی‌اند که آیا مصرف این مکمل برای کاهش استرس می‌تواند بر میزان تستوسترون نیز تأثیر بگذارد.
-‏
-‏کورتیزول هورمونی استروییدی است که در غدد فوق‌کلیوی تولید می‌شود و در تنظیم قند خون، عملکرد سیستم ایمنی، و واکنش بدن به فشارهای جسمی و روانی نقش مهمی دارد.
-‏
-‏بیشتر بخوانید...
-‏
-‏@indypersian
-05:25
 1405/09/10
 
 
@@ -5449,43 +5450,6 @@ src :@tglobaleye
 ‏
 ‏The Global Eye | Subscribe
 18:35
-1405/09/09
-
-
-
-
-src :@selena_updates
-[عکس]
-‏Head of Hamas’s political bureau, Khalil al-Hayya, openly reaffirms in a statement the terrorist organization’s commitment to Israel’s destruction, portraying growing international hostility toward Israel as a historic opportunity to achieve this objective:
-‏
-‏We are facing a new phase in which there is a real opportunity to get rid of the occupation once and for all.
-‏
-‏The prevailing public opinion in the world now sees the Zionist entity and its crimes as a moral and political burden.
-‏
-‏Even the occupation’s friends have begun to distance themselves from it and to turn their backs on the home front, which opens real horizons for ending the occupation.
-‏
-‏We must strengthen our people’s adherence to their rights and their land, and continue to thwart the displacement plans in Gaza, the West Bank, and the territories of ’48.
-‏
-‏The Islamic nation must move from a perception of solidarity with the Palestinian people to partnership in the process of liberation on all levels.
-‏
-‏Al-Aqsa Flood (the October 7 massacre) proved that defeating this entity is not only possible, but a reality we can live in if we know how to plan, manage, and act properly.
-‏
-‏The unity of the Islamic nation is essential in confronting the enemy. Its division is the source of its weakness, and its strength and elevation depend on its unity.
-‏
-‏We must act vigorously to remove all factors of division and disagreement among the parts of the nation.
-‏
-‏The political and diplomatic presence of the Palestinian issue on the international stage must be strengthened.
-‏
-‏We call to document the occupation’s crimes against our people and our prisoners, and to work to bring the perpetrators to justice through legal mechanisms and the international judicial system.
-‏
-‏An effective media discourse must be formulated to reach peoples, elites, and decision-making centers.
-‏
-‏We call to expand boycott campaigns and demand accountability from companies cooperating with the occupation.
-‏
-‏We are faithful to our commitment before Allah first and foremost, and then before the martyrs and our nation, to continue on the path of jihad and the liberation of our land and our holy places.
-‏
-‏We are confident that victory has been promised to us, and that victory comes with patience.
-18:32
 1405/09/09
 
 
