@@ -1,3 +1,55 @@
+src :@USAMRYDATA
+[عکس]
+‏⭕️ درصد نیروکار در کشورهای مختلف که از هوش مصنوعی استفاده می‌کنند
+‏امارات با ۷۰.۱ درصد بیشترین
+‏سنگاپور با ۶۳.۴ درصد دوم
+‏
+‏📈#Economics
+‏➖➖➖➖➖➖➖➖➖
+‏🗽🅤🅢.🅐🅡🅜🅨.🅓🅐🅣🅐
+10:00
+1405/09/10
+
+
+
+
+src :@Artemis_Force
+‏🛑طبق گزارش آکسیوس: فرماندهی مرکزی ارتش ایالات متحده آمریکا (سنتکام) دستور آماده‌باش برای ازسرگیری عملیات نظامی گسترده علیه ایران را دریافت کرده است.
+‏
+‏همچنین دونالد ترامپ قرار است جلسه ی با مقامات نظامی بلندپایه و مشاوران ش ( یک جلسه امنیتی) در رابطه با جمهوری اسلامی ایران برگزار کند 
+‏
+‏@artemis_force
+10:00
+1405/09/10
+
+
+
+
+src :@wfwitness
+[عکس]
+‏⚡️🇹🇷 TRT: Türkiye could become the world’s 11th-largest economy by 2050, with GDP reaching $3.6 trillion, according to projections by policy platform BRICS+ Thinking.
+‏
+‏The study forecasts a rise from 16th place in 2025, driven by productivity gains and a recovering real exchange rate despite a slightly shrinking workforce. Its rankings measure GDP at market exchange rates.
+‏
+‏Globally, it projects China overtaking the US in 2044 and emerging economies surpassing developed economies collectively in 2034. The authors caution that conflicts, climate disasters, currency movements and AI adoption could significantly change the forecasts. 
+‏
+‏@wfwitness
+09:59
+1405/09/10
+
+
+
+
+src :@MilitarryWorld
+‏🔴سی ان ان: ایالات متحده فشار سنگینی به لبنان میاره تا حزب الله رو خلع سلاح کنه
+‏
+‏@MilitarryWorld | Parsa
+09:59
+1405/09/10
+
+
+
+
 src :@IranintlTV
 [عکس]
 ‏بهنام سعیدی، دبیر اول کمیسیون امنیت ملی مجلس، سه‌شنبه ۱۰ آذر به باشگاه خبرنگاران گفت: «محاصره اقتصادی دیر یا زود شکسته خواهد شد و شکستن این محاصره، یقینا برگ زرینی در تاریخ جمهوری اسلامی و برگ ننگین دیگری از شکست در تاریخ آمریکا خواهد بود.»
@@ -3796,16 +3848,6 @@ src :@MilitarryWorld
 
 
 
-src :@MilitarryWorld
-‏🔴محسن رضایی: ترامپ به‌دنبال تبدیل فشار اقتصادی به بحران امنیتی است
-‏
-‏@MilitarryWorld | Parsa
-21:09
-1405/09/09
-
-
-
-
 src :@Americana_ir
 [عکس]
 ‏🔻ونزوئلایی‌ها از استراتژی ترامپ پس از مادورو ناراضی شده‌اند
@@ -4402,18 +4444,6 @@ src :@Farsi_Iranwire
 
 
 
-src :@WAR_ROOM_NEWS
-‏گزارش‌هایی مبنی بر وقوع دو انفجار در منطقه بین کوهستک و سیریک، استان هرمزگان، منتشر شده است
-‏
-‏که احتمالا شلیک موشک به سمت تنگه هرمز است
-‏
-‏🆔@WAR_ROOM_NEWS
-19:49
-1405/09/09
-
-
-
-
 src :@Exciton_missile_program
 [عکس]
 ‏تاریخ 3 دسامبر 2025:
@@ -4806,15 +4836,6 @@ src :@Navy_Iranian
 ‏
 ‏⚓️ @Navy_Iranian | #a_m
 18:10
-1405/09/09
-
-
-
-
-src :@WAR_ROOM_NEWS
-[عکس]
-‏🔶436 کشته حماس در جنگ با ارتش اسرائیل از 7 اکتبر تا به الان.   🆔@WAR_ROOM_NEWS
-18:04
 1405/09/09
 
 
@@ -6428,14 +6449,6 @@ src :@thewarreporter
 
 
 
-src :@Artemis_Force
-‏اندونزی، ناوهای بدون سرنشین تهاجمی را توسعه می‌دهد.  نسخه‌های جدید قایق‌های بدون سرنشین KSR X33 برای نیروی دریایی این کشور، مجهز به سیستم‌های جنگی شرکت ترکی ASELSAN خواهند بود و قادر به حمل سلاح‌های موشکی، از جمله تا 4 موشک ضدکشتی و موشک‌های کروز ROKETSAN…
-11:04
-1405/09/09
-
-
-
-
 src :@thewarreporter
 [عکس]
 ‏🇮🇱🇦🇿🇹🇳 — An Azerbaijan Airlines flight carrying 189 passengers from Baku to Tel Aviv was ordered by Israeli authorities to return to Baku shortly after takeoff after it was discovered that one of the crew members was a Tunisian citizen.
@@ -6559,35 +6572,4 @@ src :@USAMRYDATA
 ‏➖➖➖➖➖➖➖➖➖
 ‏🗽🅤🅢.🅐🅡🅜🅨.🅓🅐🅣🅐
 10:03
-1405/09/09
-
-
-
-
-src :@RASTAKHIZ_PERSIAN
-‏🔶 گزارش‌ها از استفاده ایران از Starlink در عملیات نظامی علیه نیروهای آمریکا حکایت دارند.
-‏
-‏🔹 روزنامه واشنگتن پست در گزارشی به نقل از 4 منبع مطلع مدعی شد ایران پس از آغاز جنگ آمریکا و اسرائیل در 28 فوریه، از شبکه اینترنت ماهواره‌ای Starlink برای پشتیبانی از ارتباطات و عملیات نظامی علیه نیروهای آمریکایی استفاده کرده است. این گزارش در 28 نوامبر منتشر شده است.
-‏
-‏🔹️ بر اساس این گزارش، ایران در شرایطی از Starlink استفاده کرده که آمریکا تلاش می‌کرد زیرساخت‌های ارتباطی سنتی ایران را مختل کند. انتشار این اطلاعات reportedly موجب خشم Elon Musk شده و گفته می‌شود دست‌کم 2 مدیر SpaceX در پی افشای استفاده‌های غیرمجاز از این شبکه توسط ایران و پنتاگون برکنار شده‌اند.
-‏
-‏🔹️ همچنین گزارش شده است که پس از حمله ایران به یک تأسیسات نظامی آمریکا در کویت که به کشته شدن 6 نظامی آمریکایی منجر شد، SpaceX محدودیت‌های دسترسی به شبکه را تشدید کرد؛ هرچند ارتباط Starlink با آن حمله مشخص، تأیید نشده است.
-‏
-‏🔹️ اختلاف دیگری میان Musk و پنتاگون نیز بر سر استفاده نظامی از خدمات ارتباطی این شرکت شکل گرفته است. طبق گزارش، Musk نسبت به استفاده پنتاگون از اشتراک ارزان‌تر و زمینی Starshield برای عملیات پهپادی نظامی ناراضی بوده است. این اختلاف در ماه مه، پس از درخواست SpaceX برای افزایش هزینه اشتراک ماهانه از 5,000 به 25,000 دلار علنی شد.
-‏
-‏🔹️ این گزارش بار دیگر چالش واشنگتن در استفاده از زیرساخت‌های ارتباطی تجاری در حوزه نظامی را برجسته می‌کند؛ چراکه محدود کردن دسترسی نهادهای نظامی ایران به چنین فناوری‌هایی، بدون قطع یا مختل کردن دسترسی گسترده کاربران غیرنظامی، دشوار عنوان شده است.
-‏
-‏https://t.me/RASTAKHIZ_Discussion_Club/368790
-‏
-‏#Iran
-‏#USA
-‏#Starlink
-‏#SpaceX
-‏#Starshield
-‏#Pentagon
-‏#CENTCOM
-‏#MilitaryCommunications
-‏
-‏@RASTAKHIZ_PERSIAN
-10:00
 1405/09/09
