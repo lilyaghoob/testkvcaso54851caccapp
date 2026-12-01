@@ -1,3 +1,83 @@
+src :@wfwitness
+[عکس]
+‏⚡️🇺🇸 Reuters: Fears that AI had broken RSA-2048 encryption have eased, with no laboratory publicly claiming a breakthrough against the widely used security algorithm.
+‏
+‏Anthropic instead said a new algorithm reduced its long-term confidence in two post-quantum encryption standards, designed to withstand future quantum computers. The company and independent cryptographers said the finding poses no practical threat to current systems.
+‏
+‏The episode highlights growing concern that AI could expose weaknesses in encryption protecting banking, communications and digital signatures, even without breaking RSA itself. 
+‏
+‏@wfwitness
+10:26
+1405/09/10
+
+
+
+
+src :@thewarreporter
+[عکس]
+‏🇩🇪🇯🇴 — German police have detained a 22-year-old Jordanian student after social media posts led authorities to assess that he could pose a 'serious threat to the public', prompting the temporary closure of a Christmas market in the southwestern city of Trier.
+‏
+‏Police said the market was closed as a precaution to prevent large crowds from 'becoming a potential target'. Authorities did not provide further details about the posts or a possible motive, saying the investigation is ongoing.
+‏
+‏Christmas markets in Germany have previously been targeted in major attacks, prompting cities and towns across the country to strengthen security measures and install protective barriers against potential threats.
+‏
+‏@TheWarReporter
+10:26
+1405/09/10
+
+
+
+
+src :@tglobaleye
+[عکس]
+‏#BREAKING | 🇺🇸 🇨🇺 — U.S. military planners have studied a possible air assault on Cuba, per Spain’s ABC. 
+‏
+‏Washington is reportedly seeking a “Cuban Delcy,” referencing Venezuela’s Delcy Rodríguez. No operation has been authorized, and Trump has not made a final decision. Cuban President Miguel Díaz-Canel has vowed to resist any foreign military aggression.
+‏
+‏The Global Eye | Subscribe
+10:25
+1405/09/10
+
+
+
+
+src :@naya_foriraq
+‏🇾🇪مصدر عسكري يمني: إسقاط 9 مسيّرات للعدو السعودي حاولت استهداف المدنيين في العاصمة صنعاء الليلة الماضية.
+‏
+‏https://t.me/naya_foriraq
+10:24
+1405/09/10
+
+
+
+
+src :@tglobaleye
+[عکس]
+‏🇺🇸📞🇮🇱 — United States President Donald Trump made a call with Israeli opposition leader Gadi Eisenkot last night as Netanyahu pushed to strike Iran. 
+‏
+‏📝 According to Yashar (Eisenkot's party), Eisenkot thanked President Trump for his firm support for Israel and noted that Israel has never had a better friend in the White House.  
+‏
+‏🤝 Eisenkot said that he looked forward to strengthening the strategic partnership between Israel and the United States.  
+‏
+‏📞 They also discussed Iran, disarming Hamas, demilitarising Gaza and expanding the Abraham Accords.
+‏➖➖➖➖➖➖
+‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom
+‏➖➖➖➖➖➖
+‏@BellumActaNews
+10:23
+1405/09/10
+
+
+
+
+src :@WAR_ROOM_NEWS
+‏در پی انفجار خط لوله گاز در یکی از بخش‌های کارخانه فولاد روهینا جنوب در شهر دزفول ۲ نفر جان باختند.
+10:23
+1405/09/10
+
+
+
+
 src :@thewarreporter
 ‏🇮🇱🇵🇸🇵🇸 — Israeli Foreign Ministry:  "The cabinet decided this evening to allow an initial pilot of the International Stabilization Force (ISF) to enter Gaza with one defined mission: disarming Hamas.   Israel will continue to work with the US and the Board…
 10:21
@@ -3935,16 +4015,6 @@ src :@WAR_ROOM_NEWS
 
 
 
-src :@WAR_ROOM_NEWS
-‏گزارش از شلیک سپاه به سمت کشتی ها در تنگه هرمز
-‏
-‏🆔@WAR_ROOM_NEWS
-21:17
-1405/09/09
-
-
-
-
 src :@Artemis_Force
 ‏🛑 طبق گزارشات تأیید نشده، حمله به بندر چابهار صورت گرفته است ( حوالی ساعت ٩.٠٨)  @artemis_force
 21:14
@@ -4361,20 +4431,6 @@ src :@KayhanLondonChannel
 ‏ 
 ‏https://kayhan.london/2026/11/30/413810/
 20:19
-1405/09/09
-
-
-
-
-src :@mohem_mat
-[عکس]
-‏ترامپ در تروث سوشال مطلبی از وال استریت ژورنال را همرسانی کرده 
-‏با این عنوان :
-‏
-‏‏«جنگ خاموش» ایران را در حالی که اقتصادش تحت محاصره ایالات متحده قرار دارد، در بر گرفته است
-‏
-‏@mohem_mat
-20:15
 1405/09/09
 
 
@@ -6504,49 +6560,4 @@ src :@tglobaleye
 ‏
 ‏The Global Eye | Subscribe
 10:49
-1405/09/09
-
-
-
-
-src :@thewarreporter
-‏🇺🇸🇮🇷 — Iranian Supreme National Security Council Secretary Mohsen Rezaei:  "If the U.S. starts a new war, we will no longer observe geographical boundaries, and the war will become extremely widespread.  We will strike American economic targets. The greatest…
-10:25
-1405/09/09
-
-
-
-
-src :@thewarreporter
-‏🇺🇸🇮🇷 — Iranian Supreme National Security Council Secretary Mohsen Rezaei:
-‏
-‏"If the U.S. starts a new war, we will no longer observe geographical boundaries, and the war will become extremely widespread.
-‏
-‏We will strike American economic targets. The greatest economic crisis in centuries would then begin in the U.S., one even worse than the 1929 crisis in the 20th century.
-‏
-‏This time, we will also target AI data centers, and the U.S. capital market will suffer a massive collapse".
-‏
-‏@TheWarReporter
-10:24
-1405/09/09
-
-
-
-
-src :@thewarreporter
-‏🇺🇸🇮🇷 — US Vice President JD Vance has sent a letter to Iranian Supreme National Security Council Secretary Mohsen Rezaei at President Trump's direction, seeking to revive peace talks.  The outreach is aimed at preventing a possible new U.S. attack on Iran…
-10:23
-1405/09/09
-
-
-
-
-src :@cataphract1
-[عکس]
-‏⚜ نمودار جالب از رای مهاجران در اسپانیا:
-‏77 درصد مهاجران ونزوئلایی به راست ها رای دادند
-‏73 درصد مهاجران مراکشی به چپ ها رای دادند
-‏
-‏📃@Cataphract1
-10:22
 1405/09/09
