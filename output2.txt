@@ -1,3 +1,13 @@
+src :@mwarmonitor
+‏🔴تحقیقات ارتش آمریکا درباره حمله‌ای که در جریان جنگ با ایران به کشته شدن شش نظامی آمریکایی انجامید، نشان می‌دهد پهپادی که به‌صورت شیرجه‌ای به پایگاه آن‌ها در کویت حمله کرد، توسط سامانه‌های دفاعی مستقر برای حفاظت از این نیروها شناسایی نشده بود. واشینگتن پست 
+‏
+‏@mwarmonitor
+07:02
+1405/09/11
+
+
+
+
 src :@bricsnews
 ‏JUST IN: 🇺🇸🇨🇳 Pentagon says China recently tested a space-based weapon system.
 ‏
@@ -5591,14 +5601,4 @@ src :@bricsnews
 ‏
 ‏@BRICSNews
 08:11
-1405/09/10
-
-
-
-
-src :@rnintel
-‏🇺🇸⚡️- ‘The FAA's main telecommunications contractor says it now knows what caused the widespread failure of the agency's systems on November 13, leading to the FAA's hours-long grounding of all flights nationwide.
-‏
-‏Contractor L3Harris said its investigation found "incompatibility between two different types of network routers that was compounded after a recent copper-to-fiber upgrade of a telecom circuit."’ - CNN.
-06:59
 1405/09/10
