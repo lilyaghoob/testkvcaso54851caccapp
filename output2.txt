@@ -1,7 +1,31 @@
+src :@wfwitness
+[عکس]
+‏⚡️🇱🇧🇱🇧 Salim Slam road in Beirut has been blocked by protesters.
+‏
+‏@wfwitness
+20:35
+1405/09/11
+
+
+
+
 src :@GeoPWatch
 ‏🇺🇸❌🇮🇷 - Explosions heard in Sirik, Iran.
 ‏
 ‏@GeoPWatch
+20:32
+1405/09/11
+
+
+
+
+src :@intelslava
+‏🇮🇷🇷🇺😬 — Reports from Iran:
+‏A Russian cargo ship carrying 2,800 tons of corn from Russia to Iran capsized and sank in the port of Bandar Anzali on the Caspian Sea due to adverse weather conditions and technical malfunctions.
+‏
+‏Several crew members were rescued, some are missing.
+‏
+‏@IntelSlava
 20:32
 1405/09/11
 
@@ -4148,20 +4172,6 @@ src :@Farsi_Iranwire
 
 
 
-src :@intelslava
-‏🇪🇪🇺🇦⚡️ — The Estonian Minister of Defense stated that Ukrainian drones violated Estonian airspace 39 times in the past 12 days.
-‏
-‏Of those, six crashed and exploded within Estonian territory.
-‏
-‏@Intelslava
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom
-14:06
-1405/09/11
-
-
-
-
 src :@Americana_ir
 [عکس]
 ‏🔻ممکن است جمعیت آمریکا پس از یک قرن کاهش یابد
@@ -4958,14 +4968,6 @@ src :@rus_cosmos
 
 
 
-src :@Alibk3
-‏الجيش الإيراني يعلن انفجار ألغام بحرية بناقلتي نفط حاولتا عبور مضيق هرمز بشكل غير قانوني
-11:24
-1405/09/11
-
-
-
-
 src :@thewarreporter
 [عکس]
 ‏🇷🇺🇮🇷 — Russia is helping Iran develop intercontinental ballistic missile (ICBM) technology that could eventually place the US and all of Europe within Tehran's reach.
@@ -5402,34 +5404,6 @@ src :@thewarreporter
 src :@rnintel
 ‏🇺🇸⚡️- OpenAI is struggling to raise $20 billion at a $1.25 trillion valuation, after lowering its funding target from $30 billion at a $1.4 trillion valuation, according to FT.
 08:38
-1405/09/11
-
-
-
-
-src :@Americana_ir
-[عکس]
-‏🔻شرکت‌های خارجی برای فرار از تعرفه‌ها، میلیاردها دلار در آمریکا سرمایه‌گذاری می‌کنند
-‏
-‏👤 دونالد ترامپ:
-‏
-‏"به لطف تعرفه‌ها، بیش از هر زمان دیگری در طول تاریخ، پول به ایالات متحده سرازیر شده است. کارخانه‌ها، واحدهای صنعتی و کسب‌وکارها با سرعتی بی‌سابقه و در تعداد رکوردشکن در حال افتتاح هستند؛ زیرا شرکت‌ها و کشورهای خارجی نمی‌خواهند تعرفه‌هایی را که من بر آن‌ها وضع کرده‌ام، پرداخت کنند. در عوض، آن‌ها تریلیون‌ها دلار در کشور ما سرمایه‌گذاری می‌کنند تا محصولات خود را در همین‌جا تولید کنند و مجبور نباشند هنگام ورود کالا به کشور، تعرفه بپردازند.
-‏
-‏به‌محض اینکه کارخانه‌های آن‌ها فعالیت خود را آغاز کنند، دیگر هیچ تعرفه‌ای بر محصولاتشان اعمال نخواهد شد. آن‌ها دیگر مانند ۴۰ سال گذشته، مشاغل و شرکت‌های ما را از چنگمان خارج نخواهند کرد.
-‏
-‏تمام کشورها از ما سوءاستفاده می‌کردند و تعرفه‌هایی با نرخ‌های بسیار بالا، حتی در سطوحی غیرقابل‌تحمل، بر کالاهای ما وضع می‌کردند. سال‌ها گفته می‌شد که ایالات متحده توسط افراد «احمق» اداره می‌شود. تمام دنیا با تعرفه‌ها و اقدامات بدتر، در حال «نابود کردن» ما بود. موج گسترده‌ای از خروج فرصت‌های شغلی از ایالات متحده به راه افتاده بود. صنایع کاملی در حال تضعیف و نابودی بودند؛ اما دیگر نه! اکنون دقیقاً عکس آن در حال رخ دادن است!
-‏
-‏مشاغل و کسب‌وکارها با ارقامی بی‌سابقه در حال بازگشت به کشور هستند. شاخص‌های اقتصادی و آمار اشتغال کشور ما در بهترین وضعیت خود در طول تاریخ قرار دارند؛ همه این‌ها به لطف تعرفه‌ها و شخص من است.
-‏
-‏به‌محض اینکه کسب‌وکارهای این رهبران، پس از احداث تأسیسات و کارخانه‌هایشان، فعالیت خود را آغاز کنند، دیگر هیچ تعرفه‌ای بر محصولاتی که در ایالات متحده تولید می‌شوند، اعمال نخواهد شد. تعرفه‌ها برای این محصولات به‌طور کامل حذف خواهند شد.
-‏
-‏علاوه بر این، حتی صرفِ تهدید به وضع تعرفه‌ها نیز برای مذاکره با کشورهای خارجی درباره موضوعاتی غیرمرتبط با تجارت، مانند جنگ و صلح، ابزاری حیاتی است.
-‏
-‏من تاکنون به حل‌وفصل ۸ جنگ کمک کرده‌ام که ۵ مورد از آن‌ها صرفاً با مطرح کردن موضوع تعرفه‌ها حل‌وفصل شدند.
-‏
-‏اجازه ندهید افراد نادان با اظهارات مضحک و ضدتعرفه‌ای خود شما را فریب دهند. واقعیت همین است و کشور ما بار دیگر مورد احترام قرار گرفته است؛ احترامی که هرگز پیش از این تا این اندازه تجربه نکرده بودیم!"
-‏🆔 @Americana_ir
-08:33
 1405/09/11
 
 
