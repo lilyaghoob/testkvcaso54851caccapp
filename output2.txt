@@ -1,3 +1,29 @@
+src :@Mena_Live
+‏Mossad Chief Gophman in closed-door discussions: “There is no logic in taking independent action against Iran without the Americans.”/Israeli Channel 12
+‏
+‏@Mena_Live
+21:41
+1405/09/11
+
+
+
+
+src :@Alibk3
+‏سماع دوي انفجارات في مضيق هرمز الآن.
+21:41
+1405/09/11
+
+
+
+
+src :@wfwitness
+‏⚡️🇱🇧🇱🇧 Fireworks fired at army soldiers at Salim Slem road   @wfwitness
+21:37
+1405/09/11
+
+
+
+
 src :@jangaavaran1390
 ‏کانال ۱۲ 
 ‏رومن گافمن، رئیس موساد، که اخیراً برای حمله به ایران تلاش کرده است، در بحث‌های محرمانه‌ای که در روزهای اخیر در سطوح سیاسی و امنیتی در جریان بوده است، موضع متفاوتی را ابراز می‌کند. به گفته رئیس موساد، "انجام عملیات مستقل در ایران بدون آمریکایی‌ها بی‌معنی است." به گفته چندین منبع، گافمن اساساً با موضع مقامات ارشد امنیتی به توافق رسیده است، که معتقدند اگر اسرائیل عملیات تهاجمی در ایران انجام دهد، باید کاملاً با آمریکایی‌ها هماهنگ شود، به خصوص در مورد موضوع دفاع از جبهه داخلی.
@@ -55,7 +81,7 @@ src :@Shin_Persian
 
 
 src :@Middle_East_Spectator
-‏—❗️🇱🇧/🇮🇷 NEW: Reports of gunfire heard in central Beirut
+‏— 🇱🇧/🇮🇷 NEW: Reports of gunfire heard in central Beirut
 ‏
 ‏Some fireworks were shot at police.
 ‏
@@ -554,14 +580,6 @@ src :@wfwitness
 
 
 
-src :@wfwitness
-‏⚡️🇱🇧🇱🇧 Hezbollah called on its supporters to stage motorcycle rallies in several areas of Dahieh at 7:30 p.m. to protest the government’s decision.  @wfwitness
-20:41
-1405/09/11
-
-
-
-
 src :@mwarmonitor
 ‏🔴امروز، هم‌زمان با صدمین روز اجرای عملیات «Economic Outcast»، شبکه مبارزه با جرایم مالی آمریکا (FinCEN) اقداماتی را برای قطع دسترسی شعب اماراتی بانک یونایتد (United Bank Limited) به خدمات بانکداری کارگزاری آمریکا انجام داد.
 ‏
@@ -596,16 +614,6 @@ src :@OSINTWarfare
 ‏
 ‏@OSINTWarfare
 20:40
-1405/09/11
-
-
-
-
-src :@wfwitness
-‏⚡️🇱🇧🇱🇧 Hezbollah called on its supporters to stage motorcycle rallies in several areas of Dahieh at 7:30 p.m. to protest the government’s decision.
-‏
-‏@wfwitness
-20:39
 1405/09/11
 
 
@@ -1197,6 +1205,16 @@ src :@USAMRYDATA
 
 
 
+src :@WAR_ROOM_NEWS
+‏خبرگزاری رویترز گزارش داد ترامپ با امضای حکمی در تاریخ ۲۰ نوامبر رسماً مجوز ارائه کمک‌های نظامی، تجهیزات دفاعی و خدمات نظامی آمریکا به سوریه را صادر کرده است.این تصمیم به معنای تعهد واشینگتن به ارسال سلاح یا اختصاص بودجه مشخصی نیست، اما وزیر خارجه آمریکا موظف شده است متن این حکم و دلایل صدور آن را به کنگره ارائه کند
+‏
+‏🆔@WAR_ROOM_NEWS
+19:37
+1405/09/11
+
+
+
+
 src :@tglobaleye
 [عکس]
 ‏#BREAKING | 🇺🇸 — U.S. Sen. Bernie Sanders to declare AI a national emergency on the Senate floor Wednesday and call for immediate action, Axios reports
@@ -1404,6 +1422,17 @@ src :@MilitarryWorld
 
 
 
+src :@WAR_ROOM_NEWS
+[عکس]
+‏ستاد کل ارتش اوکراین اعلام کرد که بامداد دوم دسامبر، دو لانچر سامانه پدافند هوایی اس-۴۰۰ روسیه در داخل خاک این کشور هدف حمله قرار گرفته‌اند.
+‏
+‏🆔@WAR_ROOM_NEWS
+19:21
+1405/09/11
+
+
+
+
 src :@Alibk3
 ‏صور الأقمار الصناعية تظهر وقوع أضرار في محطة معالجة الغاز العثمانية التابعة لشركة أرامكو السعودية (أحد أكبر منشآت معالجة الغاز في العالم)، نتيجة هجوم يمني
 19:21
@@ -1546,6 +1575,28 @@ src :@defence_news
 ‏#خبر #همکاری_دفاعی #قفقاز
 ‏@BlitzkriegLegend
 18:58
+1405/09/11
+
+
+
+
+src :@WAR_ROOM_NEWS
+[عکس]
+‏طبق گزارشات یک پهپاد تهاجمی گرن روسی در نزدیکی سفارت آلمان در کیف اصابت کرده است. در پی این حمله دست‌کم ۲۷ نفر مجروح شده‌اند.
+‏
+‏🆔@WAR_ROOM_NEWS
+18:58
+1405/09/11
+
+
+
+
+src :@WAR_ROOM_NEWS
+[عکس]
+‏گزارش‌هایی مبنی بر وقوع انفجار و آتش‌سوزی در پایگاه لشکر ۸۱ زرهی در کرمانشاه منتشر شده است
+‏
+‏🆔@WAR_ROOM_NEWS
+18:56
 1405/09/11
 
 
@@ -3096,6 +3147,17 @@ src :@VahidOnline
 
 
 
+src :@WAR_ROOM_NEWS
+[عکس]
+‏گزارش‌های تأییدنشده حاکی از آن است که یک پهپاد آمریکایی سکوی پرتاب موشک سپاه را در منطقه سیریک جایی که به تنگه هرمز شلیک میشد را هدف قرار داده است
+‏
+‏🆔@WAR_ROOM_NEWS
+17:15
+1405/09/11
+
+
+
+
 src :@OSINTWarfare
 [عکس]
 ‏🇯🇵⚡️ — Construction of CG-191, the first of two Aegis System Equipped Vessels (ASEV) being built for the Japan Maritime Self-Defense Force (JMSDF), at Mitsubishi Heavy Industries' Nagasaki shipyard, Japan.
@@ -3129,6 +3191,18 @@ src :@Artemis_Force
 ‏
 ‏@artemis_force
 17:01
+1405/09/11
+
+
+
+
+src :@WAR_ROOM_NEWS
+[عکس]
+‏🔴نیروهای جبهه مبارزین مردمی روز گذشته چند ساعت در محور سرباز_مهرستان استان بلوچستان ایست بازرسی موقت برپا کردند.
+‏
+‏
+‏🆔@WAR_ROOM_NEWS
+17:00
 1405/09/11
 
 
@@ -3243,6 +3317,29 @@ src :@defence_news
 ‏براهموس محصول همکاری مشترک هند و روسیه است و برای هدف قرار دادن اهداف دریایی و زمینی طراحی شده است.
 ‏در صورت نهایی‌شدن، این قرارداد بزرگ‌ترین صادرات سامانه‌های موشکی مشترک روسیه و هند خواهد بود.
 ‏این معامله هنوز نهایی نشده است.
+16:47
+1405/09/11
+
+
+
+
+src :@WAR_ROOM_NEWS
+[عکس]
+‏اخیرا در جریان نمایشگاه هوافضا در اصفهان، نمونه ای از مولتی روتور انتحاری رویت شده که البته خود مولتی روتور یک نمونه تجاری (از محصولات چین) با هدایت فیبر نوری با حداکثر برد دسترسی 10 کیلومتر است و از این جهت گزینه خاصی نیست اما بد نیست به سر جنگی نصب شده بپردازیم.
+‏
+‏بر روی سر جنگی عبارت PG-29 FPV دیده میشود که یعنی سر جنگی راکت RPG-29 که برای نصب بر روی مولتی روتور تطبیق یافته. این سر جنگی در حقیقت سر جنگی مرحله دوم یا سر جنگی اصلی در راکت انداز ضد زره مورد اشاره است که نمونه اصلی آن در حدود 600 میلیمتر در هدفی از نوع زره همگن نورد شده نفوذ میکند.
+‏
+‏صد البته نمونه ایرانی از کیفیت و نفوذ کمتری برخوردار است و رقم 500 میلیمتر که از سوی وزارت دفاع برای آن عنوان شده هم چندان دقیق و قابل اتکا نیست. رقم نفوذ عملی نمونه ایرانی چیزی در حد 350 تا 400 میلیمتر است (مشابه تفاوتی که میان اثر بخشی و نفوذ سر جنگی کورنت روسی با دهلاویه ایرانی وجود دارد). با فرض اینکه نفوذ را همان مقادیر اعلامی از سوی وزارت دفاع بدانیم این سر جنگی در مقابله با تانک ها عمدتا از بخش فوقانی یا همان سقف ادوات امکان موفقیت دارد .
+‏
+‏@SNTankograd
+16:47
+1405/09/11
+
+
+
+
+src :@WAR_ROOM_NEWS
+‏اخیرا در جریان نمایشگاه هوافضا در اصفهان، نمونه ای از مولتی روتور انتحاری رویت شده که البته خود مولتی روتور یک نمونه تجاری (از محصولات چین) با هدایت فیبر نوری با حداکثر برد دسترسی 10 کیلومتر است و از این جهت گزینه خاصی نیست اما بد نیست به سر جنگی نصب شده بپردازیم.…
 16:47
 1405/09/11
 
@@ -3732,6 +3829,18 @@ src :@selena_updates
 
 
 
+src :@WAR_ROOM_NEWS
+[عکس]
+‏تحقیق وایلد ویتنس گزارش داد که در موج تازه حملات پهپادی ائتلاف به رهبری عربستان علیه مواضع حوثی‌ها در یمن، علاوه بر پهپادهای اسکای واسپ ساخت عربستان، پهپادهای انتحاری اف‌پی‌۱ و اف‌پی‌۲ اوکراین نیز به‌کار گرفته شده‌اند. از ۲۸ نوامبر تاکنون دست‌کم ۶ موج حمله گزارش شده است. این موضوع در پی توافق همکاری دفاعی عربستان و اوکراین، احتمال مشارکت مستقیم اپراتورهای اوکراینی در عملیات علیه حوثی‌ها را مطرح کرده است.
+‏
+‏
+‏🆔@WAR_ROOM_NEWS
+15:34
+1405/09/11
+
+
+
+
 src :@rnintel
 ‏🇪🇺🇩🇪⚡️- BREAKING: According to Rapporteur, the European Union is set to ban the Europe of Sovereign Nations (ESN) EU group after a committee found it "had breached the values on which the Union is founded." The ESN is Germany's AfD Pan-European party, with 27 MEPs within the EU Parliament . "Once the APPF decides to deregister the party, the ESN will be on course to be banned, unless the Parliament or Council of the EU objects within three months" - Rapporteur in an exclusive report.
 15:32
@@ -3760,6 +3869,17 @@ src :@mohem_mat
 ‏
 ‏@mohem_mat
 15:23
+1405/09/11
+
+
+
+
+src :@WAR_ROOM_NEWS
+‏🔻حمله پهپادی حوثی ها یمن به ریاض، عربستان
+‏
+‏
+‏🆔@WAR_ROOM_NEWS
+15:21
 1405/09/11
 
 
@@ -3836,14 +3956,6 @@ src :@Exciton_missile_program
 
 
 
-src :@Alibk3
-‏السعودية تعلن تعرض عاصمتها الرياض لاستهداف بطائرة مسيرة من اليمن
-15:04
-1405/09/11
-
-
-
-
 src :@Parvazdaroj
 [عکس]
 ‏ترکیه، جبهه شرقی ناتو را تقویت می‌کند
@@ -3903,6 +4015,17 @@ src :@RASTAKHIZ_PERSIAN
 
 
 
+src :@WAR_ROOM_NEWS
+‏مارکو روبیو، وزیر خارجه آمریکا، درباره ایران گفت اقتصاد این کشور با بحران جدی روبه‌رو شده و حتی رئیس‌جمهور ایران نیز در یک گفت‌وگوی تلویزیونی به این وضعیت اعتراف کرده است. به گفته روبیو، ایران با کمبود شدید منابع مالی مواجه است و اقتصاد آن در پی سیاست‌های خود حکومت به‌شدت آسیب دیده است. او همچنین تأکید کرد که دونالد ترامپ در شرایط فعلی ضرورتی برای اقدام نظامی علیه ایران نمی‌بیند، چرا که کارزار فشار اقتصادی تأثیر ویرانگری بر اقتصاد ایران گذاشته و وضعیت اقتصادی این کشور هر هفته بدتر می‌شود.
+‏
+‏
+‏🆔@WAR_ROOM_NEWS
+14:47
+1405/09/11
+
+
+
+
 src :@guard_warriors
 [عکس]
 ‏✪ شرکت ترکی TUSAŞ Engine Industries (TEI)، تولیدکننده موتورهای هواپیما، قصد دارد ظرفیت‌های تولیدی خود را در کشور همسایه، بلغارستان، ایجاد کند. این اولین کارخانه تولیدی این شرکت خارج از ترکیه خواهد بود. TEI قصد دارد 90 میلیون دلار در تولید قطعات موتور در یک کارخانه در شهر پلوودیو سرمایه‌گذاری کند. این پروژه با مشارکت شرکت آمریکایی GE Aerospace اجرا خواهد شد. الکساندر پولف، وزیر اقتصاد، سرمایه‌گذاری و صنعت بلغارستان، اعلام کرده است که این سرمایه‌گذاری منجر به ایجاد 170 شغل جدید خواهد شد و شهر پلوودیو در رقابت با دو مکان دیگر در اروپا، برنده شده است. طبق گزارش رسانه‌های بلغارستان، این کارخانه قرار است ظرف 18 ماه آینده به بهره‌برداری برسد.
@@ -3923,6 +4046,16 @@ src :@Farsi_Iranwire
 ‏بیشتر بخوانید: https://iranwire.com/fa/news-1/161037
 ‏
 ‏@Farsi_Iranwire
+14:45
+1405/09/11
+
+
+
+
+src :@WAR_ROOM_NEWS
+‏رئیس ستاد کل نیروهای مسلح ایران عبداللهی، هشدار داد که هرگونه حمله به زیرساخت‌های انرژی ایران، منجر به نابودی تمام زیرساخت‌ها در منطقه خواهد شد،اگر پالایشگاه‌های ایران مورد حمله قرار گیرند، ما پایانه‌های نفتی در منطقه را نابود خواهیم کرد، بنابراین نیازی به بستن تنگه هرمز نخواهد بود
+‏
+‏🆔@WAR_ROOM_NEWS
 14:45
 1405/09/11
 
@@ -4880,15 +5013,6 @@ src :@didarnews1
 ‏didarnews.ir
 ‏@didarnews1| @didarnewsir
 11:11
-1405/09/11
-
-
-
-
-src :@GeoPWatch
-[عکس]
-‏🇨🇩❌- Over the past 48 hours, the newly formed FRN, which includes M23 and the AFC, has launched a new offensive southward along the Burundi border. The group has reportedly captured the towns of Bwefera, Luvungi, and Luberizi.
-11:10
 1405/09/11
 
 
@@ -5995,17 +6119,6 @@ src :@Navy_Iranian
 
 
 
-src :@thewarreporter
-[عکس]
-‏🇺🇸🇦🇿 — Azerbaijani President Ilham Aliyev presented U.S. President Trump with a rug featuring Trump's portrait at the White House.
-‏
-‏@TheWarReporter
-21:58
-1405/09/10
-
-
-
-
 src :@warmonitors
 [عکس]
 ‏⚡️ Michael Caine has sadly passed away at the age of 93.
@@ -6032,21 +6145,4 @@ src :@bricsnews
 ‏
 ‏@BRICSNews
 21:46
-1405/09/10
-
-
-
-
-src :@rnintel
-[عکس]
-‏🇱🇧⚡️- Scenes from Nabatieh, southern Lebanon.
-21:40
-1405/09/10
-
-
-
-
-src :@rnintel
-‏🇺🇸🇮🇷⚡️- Cruise missile launches detected from Hormuzagan province, southern Iran, towards the Strait of Hormuz.
-21:37
 1405/09/10
