@@ -1,3 +1,45 @@
+src :@GeoPWatch
+‏🇮🇱 — Former Israeli PM Neftali Bennet criticized the "bloc of change" leaders for negotiating with ultra orthodox jewish parties, adding that he won't support a government coalition relying on parties that support the enemies of Israel (referring to the Joint List Arab party).
+‏
+‏📝With this unexpected shift from Bennet the option of renewed elections is back on the table.
+‏
+‏@GeoPWatch
+00:14
+1405/09/12
+
+
+
+
+src :@WAR_ROOM_NEWS
+‏🔶جماعتی روزی با این حرف که آنها جرات حمله به ما را ندارند خوش میکردند الان می‌گویند شکست خوردند و التماس آتش بس کردند.
+‏
+‏🔶اگر راست باید چرا الان دنبال شروع جنگ سوم هستن، شما مرگ مغزی ها اگر اینقدر خفن هستین چرا طرف مقابل تان اینقدر شما را ناتوان فرض کرده که دنبال شروع جنگ سوم هست.
+‏
+‏🔶میگویند پاسخ مان در حد بود و تعادل ایجاد شد بهتر است به تصاویر ماهواره ای داخل ایران نگاهی بیندازند یا لیست طوماری تلفات نیروهای خودشان و رفقایشان.
+‏
+‏
+‏🆔@WAR_ROOM_NEWS
+00:12
+1405/09/12
+
+
+
+
+src :@selena_updates
+[عکس]
+‏Israel’s Defense Ministry has begun developing its next-generation battle tank, undertaking the first comprehensive redesign of its hull and core technologies in 30 years, Brig. Gen. Shai Amiel, head of the Merkava and Armored Vehicles Directorate, announced on December 2 at the DefenseTech Week conference in Tel Aviv. 
+‏
+‏The modernization program will incorporate advanced civilian technologies and expand cooperation with Israeli startups. The eight-wheeled Eitan armored personnel carrier will also undergo a major upgrade, enabling integrated operations alongside robotic and autonomous combat systems.
+‏
+‏The ministry is simultaneously modernizing armored vehicle manufacturing processes, expected to save tens of millions of shekels for reinvestment in military technologies. 
+‏
+‏The announcement follows Israel’s $1.5 billion armored vehicle production expansion approved in August 2025, covering Merkava Barak tanks and Namer and Eitan APCs.
+00:12
+1405/09/12
+
+
+
+
 src :@Artemis_Force
 ‏🛑ساعاتی پیش گزارشاتی از شنیده شدن صدای انفجار در تنگه هرمز منتشر شده است که به احتمال زیاد مربوط به حملات علیه کشتی های تجاری حاضر در تنگه هرمز بوده 
 ‏
@@ -550,21 +592,6 @@ src :@wfwitness
 ‏The Lebanese Army intervened and rescued him from the attackers.
 ‏
 ‏@wfwitness
-23:22
-1405/09/11
-
-
-
-
-src :@ClashReport
-[عکس]
-‏Trump:
-‏
-‏China is spending over 4 Trillion Dollars, including Subsidies, on their Military — A record amount! 
-‏
-‏It is imperative that the U.S. House and Senate approve the 1.5 Trillion Dollars that has been requested by our Military for over a year. 
-‏
-‏The 1.5 Trillion Dollar Military Request cannot be cut!
 23:22
 1405/09/11
 
@@ -1791,35 +1818,11 @@ src :@Shin_Persian
 
 
 
-src :@IranintlTV
-[عکس]
-‏وب‌سایت خبری وای‌نت اسرائیل گزارش داد اسرائیل و آمریکا در برابر جمهوری اسلامی در وضعیت آماده‌باش نظامی قرار دارند، اما دونالد ترامپ، رییس‌جمهوری آمریکا، همچنان فشار اقتصادی بر تهران را ترجیح می‌دهد.
-‏
-‏مقام‌های ارشد ارتش اسرائیل به این رسانه گفتند سطح آمادگی نظامی همچنان بالاست، اما هنوز تصمیمی برای حمله به جمهوری اسلامی گرفته نشده است.
-‏
-‏به گزارش وای‌نت، نگرانی‌ها درباره برنامه احتمالی تسلیحات شیمیایی جمهوری اسلامی و بازسازی زرادخانه موشکی آن، اختلاف‌نظر میان فرماندهان ارتش اسرائیل و موساد را درباره ضرورت اقدام نظامی مجدد در کوتاه‌مدت آشکار کرده است.
-‏https://iranintl.com/202612029867
-21:50
-1405/09/11
-
-
-
-
 src :@MilitarryWorld
 ‏🔴گزارشات از کشته و زخمی شدن چندین نفر در پی حمله روسیه به سفارت آلمان در اوکراین
 ‏
 ‏@MilitarryWorld | Parsa
 21:50
-1405/09/11
-
-
-
-
-src :@IranintlTV
-[فایل]
-‏🎧نسخه صوتی نیتراول با نیوشا صارمی: اختلاف آمریکا و اسراییل بر سر فوریت ازسرگیری جنگ با جمهوری اسلامی
-‏@iranintlTV
-21:49
 1405/09/11
 
 
@@ -3564,15 +3567,6 @@ src :@Navy_Iranian
 
 
 
-src :@GeoPWatch
-[عکس]
-‏🇮🇷❌🇺🇸 - Missile launches from Jask.
-17:46
-1405/09/11
-
-
-
-
 src :@Exciton_missile_program
 [عکس]
 ‏همه اکانتهای بلاک شده کانال را به تدریج از لیست بلاک پاک کردم و دیگر هیچ اکانتی در بلاک لیست کانال وجود ندارد. دسترسی کاملا باز است.
@@ -3973,25 +3967,6 @@ src :@Navy_Iranian
 ‏
 ‏@Navy_Iranian | #Admiral
 16:46
-1405/09/11
-
-
-
-
-src :@selena_updates
-[عکس]
-‏Israeli Defense Minister, Israel Katz:
-‏
-‏The simple truth that I must share with the citizens of Israel, without crossing the boundaries of confidentiality on the one hand and without being dragged into spins and false briefings on the other, is this:
-‏
-‏The opposition bloc is working swiftly to form a minority government with the support of the Arab parties – which are connected to a range of Israel’s enemies – in order to prevent the possibility that President Trump will decide on a joint American-Israeli strike against Iran – the main enemy of the State of Israel.
-‏
-‏Such a strike is necessary and vital for our security, but the opposition fears it will provoke the Arab Knesset members, whose support they seek in order to form the government.
-‏
-‏The State of Israel’s ability to act to remove the Iranian threat cannot be dependent on coalition considerations.
-‏
-‏This is a total abandonment of the security of the State of Israel on a level never seen before.
-16:45
 1405/09/11
 
 
@@ -6058,18 +6033,4 @@ src :@samueltarikh
 src :@thewarreporter
 ‏🇱🇧🇱🇧 — The Lebanese Cabinet has officially referred the case involving arrested Hezbollah members and a seized shipment of explosives to the Judicial Council, despite objections from Hezbollah and the Amal Movement.  "The decision to refer the case to the…
 00:28
-1405/09/11
-
-
-
-
-src :@thewarreporter
-‏🇺🇸🇬🇧 — The British Defence Ministry says emergency services are responding to reports of a suspicious package at RAF Molesworth in Cambridgeshire.
-‏
-‏The base is used by the U.S. Air Force and NATO for intelligence and communications operations.
-‏
-‏The U.S. Air Forces in Europe said it was aware of the incident and that an investigation had been initiated.
-‏
-‏@TheWarReporter
-00:13
 1405/09/11
