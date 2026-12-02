@@ -1,4 +1,44 @@
+src :@GeoPWatch
+[عکس]
+‏🧵  Examples of identified changes:
+‏
+‏The complete destruction of 'Beit Hanoun' and an IDF site [1]. Site of the Northern Army Site nearby IDF outposts [2]. Destruction in 'Atatra' and 'Beit Lahia', alongside IDF sites [3]. The Near complete destruction of Shuja'iya and the establishment of an Anti-Hamas "Popular Defense Forces" Site, alongside IDF outposts [4]. The Complete Destruction of Tel AlZa'tar and large portions of the AlQassam Brigades stronghold of Jabalia, including 2 IDF outposts near the Indonesian Hospital [5].
+‏
+‏@GeoPWatch
+01:26
+1405/09/12
+
+
+
+
+src :@GeoPWatch
+[عکس]
+‏#NEW
+‏🇮🇱❌🇵🇸 - Google Earth has updated its imagery of northern Gaza to that of the 1st of August, 2026, revealing unprecedented destruction.
+‏
+‏The imagery exposes several sites of the IDF built in the enclave over the last 3 years, including FOB's, Logistic Sites, Troop gathering sites and Anti-Hamas Syndicate bases.
+‏
+‏Our team identified 24 IDF Sites in northern Gaza alone.
+‏
+‏@GeoPWatch
+01:26
+1405/09/12
+
+
+
+
+src :@IranintlTV
+[فایل]
+‏🎧نسخه صوتی برنامه با کامبیز حسینی | بعد از صد روز «طرد اقتصادی»؛ زندگی‌تان چه تغییری کرده است؟
+‏@iranintlTV
+01:23
+1405/09/12
+
+
+
+
 src :@Alibk3
+[عکس]
 ‏دوي انفجارات في البحرين
 01:19
 1405/09/12
@@ -1781,18 +1821,6 @@ src :@GeoPWatch
 
 
 
-src :@IranintlTV
-[عکس]
-‏مادر آروین (محمدرضا) ایران‌دوست، خواهرزاده جواد حیدری، در اینستاگرام نوشت حکم چهار سال و دو ماه و یک روز حبس تعزیری پسرش به اتهام‌های «اجتماع و تبانی علیه امنیت داخلی» و «فعالیت تبلیغی علیه نظام» تایید شده است. 
-‏به گفته مادر ایران‌دوست، حکم شامل دو سال ممنوعیت فعالیت در فضای مجازی، ممنوع‌الخروجی و ضبط گوشی و سیم‌کارت به نفع دولت نیز می‌شود.
-‏او گفت هفتم آذر به او ابلاغ کرده‌اند که ظرف ۳۰ روز پسرش را برای اجرای حکم معرفی کند.
-‏https://iranintl.com/202612027407
-22:35
-1405/09/11
-
-
-
-
 src :@jangaavaran1390
 ‏وزارت امور خارجه ایران:
 ‏
@@ -3347,24 +3375,6 @@ src :@rnintel
 
 
 
-src :@GeoPWatch
-‏🇮🇷❌🇺🇸 - Multiple missile launches from Behbahan, Khuzestan Province, Iran.
-‏
-‏@GeoPWatch
-18:52
-1405/09/11
-
-
-
-
-src :@GeoPWatch
-‏🇮🇷❌🇺🇸 - Renewed launches from Jask, Hormozgan Province, Iran.
-18:51
-1405/09/11
-
-
-
-
 src :@Shin_Persian
 ‏Shin ✓ @hey_itsmyturn
 ‏
@@ -3679,14 +3689,6 @@ src :@warmonitors
 
 
 
-src :@GeoPWatch
-‏🇮🇷❌🇺🇸 - Locals in Jask report a missile launch towards the Strait of Hormuz.
-18:13
-1405/09/11
-
-
-
-
 src :@KayhanLondonChannel
 [عکس]
 ‏‌‌‌‌‌‌‌‌‏ ‌‏ ‏
@@ -3787,14 +3789,6 @@ src :@Farsi_Iranwire
 
 
 
-src :@GeoPWatch
-‏🇺🇸❌🇮🇷 - Active Air Defense in Jask, Hormozgan Province, Iran.
-18:03
-1405/09/11
-
-
-
-
 src :@Artemis_Force
 [عکس]
 ‏به گزارش روزنامه یومیوری شینبون، وزارت دفاع ژاپن کار روی برنامه‌ای را آغاز کرده است که طبق آن، از سال مالی 2029، موشک‌های کروز هواپایه برای هواپیما های ترابری C-2 و C-130 به تجهیزات نظامی اضافه خواهند شد. این موشک‌ها، موشک‌های Barracuda-500 شرکت Anduril با برد بیش از 920 کیلومتر هستند. 
@@ -3815,15 +3809,6 @@ src :@defence_news
 ‏
 ‏@Unaatann
 18:02
-1405/09/11
-
-
-
-
-src :@GeoPWatch
-[عکس]
-‏🇺🇸❌🇮🇷 - An explosion has occurred at the 81st Armored Division in Kermanshah, Iran.
-18:00
 1405/09/11
 
 
@@ -6260,12 +6245,4 @@ src :@thewarreporter
 ‏
 ‏@TheWarReporter
 01:34
-1405/09/11
-
-
-
-
-src :@rnintel
-‏🇺🇸🇨🇺⚡️- ABC reports that the Pentagon is preparing a series of military options against Cuba in the event that regime change is not peacefully achieved. One option reportedly involves inserting the US Army's 101st Airborne Division "Screaming Eagles" into the country, utilizing thousands of troops to take control of the island.
-01:25
 1405/09/11
