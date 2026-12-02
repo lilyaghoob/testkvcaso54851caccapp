@@ -1,9 +1,104 @@
-src :@wfwitness
+src :@mwarmonitor
+‏🔴امروز، هم‌زمان با صدمین روز اجرای عملیات «Economic Outcast»، شبکه مبارزه با جرایم مالی آمریکا (FinCEN) اقداماتی را برای قطع دسترسی شعب اماراتی بانک یونایتد (United Bank Limited) به خدمات بانکداری کارگزاری آمریکا انجام داد.
+‏
+‏🔸همچنین، دفتر کنترل دارایی‌های خارجی وزارت خزانه‌داری آمریکا (OFAC)، عمر فاروق بات (Omer Farooq Butt)، تبعه پاکستانی مستقر در امارات متحده عربی را تحریم کرد. او با سوءاستفاده از موقعیت شغلی خود در شعبه اماراتی بانک یونایتد، به نمایندگی از ایران در دور زدن تحریم‌های آمریکا تسهیل‌گری می‌کرد.
+‏
+‏ وزارت خزانه‌داری آمریکا
+‏
+‏🔴اسکات بسنت 
+‏
+‏🔹از بزرگ‌ترین منابع تأمین مالی رژیم ایران گرفته تا واسطه‌هایی که با دقت فراوان فعالیت‌های خود را پنهان می‌کنند، ما دامنه کامل شبکه‌های مالی تهران را شناسایی و ترسیم کرده‌ایم.
+‏
+‏🔹ریس جمهور ترامپ به‌صراحت اعلام کرده است که ایران هرگز نباید به سلاح هسته‌ای دست پیدا کند.
+‏
+‏🔹وزارت خزانه‌داری آمریکا به استفاده از تمامی ابزارهای در اختیار خود برای قطع دسترسی رژیم ایران به دلار آمریکا ادامه خواهد داد.
+‏
+‏
+‏
+‏@mwarmonitor
+20:41
+1405/09/11
+
+
+
+
+src :@OSINTWarfare
 [عکس]
-‏⚡️🇱🇧🇱🇧 Salim Slam road in Beirut has been blocked by protesters.
+‏🇺🇦⚡️ — Colonel Serhii Musiienko, Head of the Main Directorate of Missile Forces, Artillery and Joint Fire Support of the General Staff of the Armed Forces of Ukraine, announced that the Sapsan (Hrim-2) tactical ballistic missile has entered the final stage of state trials.
+‏
+‏According to Musiienko, several systems have already been manufactured, with trials expected to conclude with the missile's official adoption into service.
+‏
+‏The Sapsan currently has a range of 280 km, although developers plan to extend it to 480 km.
+‏
+‏@OSINTWarfare
+20:40
+1405/09/11
+
+
+
+
+src :@wfwitness
+‏⚡️🇱🇧🇱🇧 Hezbollah called on its supporters to stage motorcycle rallies in several areas of Dahieh at 7:30 p.m. to protest the government’s decision.
 ‏
 ‏@wfwitness
-20:35
+20:39
+1405/09/11
+
+
+
+
+src :@Parvazdaroj
+[عکس]
+‏یک فروند an-26 متعلق به ارتش ملی لیبی سقوط کرد.
+‏
+‏دیروز، یک فروند هواپیمای an-26 متعلق به ارتش ملی لیبی (LNA) در فرودگاه البراک در شرق لیبی سقوط کرد. این هواپیما در حین فرود، به دلیل شرایط آب و هوایی نامساعد، از باند فرودگاه خارج شد و آسیب جدی دید. طبق گزارش رویترز به نقل از دو منبع نظامی، تمام اعضای خدمه جان خود را از دست دادند. تعداد دقیق آنها هنوز مشخص نشده است. در حال حاضر، جزئیات این حادثه در دست بررسی است.
+‏
+‏
+‏ @parvazdaroj|M.S
+20:39
+1405/09/11
+
+
+
+
+src :@IranintlTV
+[عکس]
+‏وزارت خارجه آمریکا و سفارت‌های این کشور در کویت، بحرین و عربستان سعودی چهارشنبه ۱۱ آذر با انتشار هشدارهای امنیتی، از شهروندان آمریکایی در خاورمیانه خواستند به‌دلیل افزایش تهدید حملات مسلحانه حوثی‌های مورد حمایت جمهوری اسلامی و تلاش تهران برای هدف قرار دادن مقام‌ها و تاسیسات دولتی آمریکا، هوشیاری بیشتری داشته باشند.
+‏
+‏در این هشدارها آمده است که جمهوری اسلامی منافع آمریکا در بحرین و کویت را هدف قرار داده و حملات حوثی‌ها به فرودگاه‌های غیرنظامی و دیگر زیرساخت‌های حیاتی عربستان سعودی به تلفات غیرنظامیان و اختلال شدید در سفرها منجر شده است.
+‏
+‏آمریکا همچنین درباره احتمال گسترش سریع درگیری‌ها، بسته شدن حریم هوایی و لغو پروازها هشدار داد.
+‏https://iranintl.com/202612026573
+20:38
+1405/09/11
+
+
+
+
+src :@IranintlTV
+[عکس]
+‏پلیس بریتانیا چهارشنبه ۱۱ آذر اعلام کرد یک مرد ۴۵ ساله و یک زن ۲۸ ساله را در منطقه بورهام‌وود به ظن همکاری با دستگاه اطلاعاتی جمهوری اسلامی و نقض قانون امنیت ملی بازداشت کرده است.
+‏
+‏این دو نفر به بازداشتگاهی در لندن منتقل شده‌اند و ماموران پلیس در حال بازرسی محلی در منطقه بورهام‌وود هستند.
+‏
+‏سخنگوی پلیس مبارزه با تروریسم بریتانیا گفت: «این اتهام‌ها جدی هستند و این بازداشت‌ها نشان می‌دهند که در صورت شناسایی فعالیت‌های مشکوکی که می‌توانند امنیت بریتانیا را تضعیف کنند، در اتخاذ اقدامات قاطع تردید نخواهیم کرد.»
+‏
+‏پلیس تاکید کرد این پرونده ارتباطی با دیگر تحقیقات اخیر مرتبط با امنیت ملی، از جمله حادثه پایگاه نیروی هوایی فرفورد، ندارد.
+‏
+‏پلیس بریتانیا همچنین اعلام کرد معتقد نیست این پرونده تهدیدی مستقیم یا قریب‌الوقوع برای عموم مردم ایجاد کند و تحقیقات همچنان ادامه دارد.
+‏https://iranintl.com/202612029044
+20:37
+1405/09/11
+
+
+
+
+src :@wfwitness
+[عکس]
+‏⚡️🇱🇧🇱🇧 Hezbollah protestors have blocked access to Salim Sleim Avenue in the Lebanese capital a few moments ago.
+‏
+‏@wfwitness
+20:36
 1405/09/11
 
 
@@ -3747,18 +3842,6 @@ src :@Farsi_Iranwire
 
 
 
-src :@intelslava
-‏🇺🇸🇷🇺🇺🇦⚡️ — Russia and Ukraine are still far from ending the war, according to U.S. Secretary of State Rubio.
-‏
-‏@Intelslava
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom
-15:13
-1405/09/11
-
-
-
-
 src :@didarnews1
 ‏🔴سیدمحمد خاتمی درگذشت سهیلا جلودارزاده را تسلیت گفت
 ‏
@@ -3948,23 +4031,6 @@ src :@didarnews1
 ‏#دیدار_نیوز
 ‏didarnews.ir
 ‏@didarnews1| @didarnewsir
-14:43
-1405/09/11
-
-
-
-
-src :@intelslava
-[عکس]
-‏🇷🇺🇮🇷⚡️ — The Wall Street Journal reports that Russia is helping Iran develop intercontinental ballistic missile (ICBM) technology that could eventually put the entire U.S. and Europe within Tehran's missile range.
-‏
-‏Western officials say Russian experts are providing technical assistance to Iran's missile and space programs, marking a significant expansion of military cooperation between Moscow and Tehran.
-‏
-‏However, U.S. officials believe Iran could still be years away from developing a fully operational ICBM.
-‏
-‏@IntelSlava
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom
 14:43
 1405/09/11
 
