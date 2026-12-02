@@ -1,3 +1,44 @@
+src :@Artemis_Force
+[عکس]
+‏حمله به بندر بنغازی در تاریخ ۲۲ نوامبر از ساحل آلبانی انجام شده و در آن، نیروهای اوکراینی مستقر در غرب لیبی نیز مشارکت داشتند!!! 
+‏
+‏ستاد کل ارتش ملی لیبی، از تیرانا (پایتخت آلبانی) و کی‌یف (پایتخت اوکراین) خواست تا توضیحات رسمی و تضمین‌هایی مبنی بر عدم تکرار این حادثه ارائه دهند.
+‏
+‏@artemis_force
+22:30
+1405/09/11
+
+
+
+
+src :@WAR_ROOM_NEWS
+‏ائتلاف از رهگیری یک تیر موشک کروز شلیک شده حوثی ها به جنوب عربستان خبر داد
+22:29
+1405/09/11
+
+
+
+
+src :@defence_news
+[عکس]
+‏​⚡️ آفر ویژه بلک فرایدی ChatGPT Plus رسید! ⚡️
+‏​دیگه نیازی نیست ۶ میلیون تومان هزینه کنید؛ فقط در جشنواره بلک فرایدی با ۲,۵۰۰,۰۰۰ تومان به قدرتمندترین دستیار هوش مصنوعی دنیا دسترسی داشته باشید!
+‏​✨ دسترسی گسترده‌تر به GPT-6 و ابزارهای پیشرفته
+‏✨ برنامه‌نویسی حرفه‌ای با Codex
+‏✨ تحلیل فایل‌های حجیم و حل مسائل پیچیده
+‏✨ تصویرسازی دقیق‌تر با محدودیت کمتر
+‏✨ حافظه هوشمند برای مدیریت پروژه‌های طولانی
+‏​😈 تخفیف ویژه: ۶,۰۰۰,۰۰۰ ➡️ ۲,۵۰۰,۰۰۰ تومان
+‏​🛒 همین حالا اشتراکت رو با کمترین قیمت فعال کن:
+‏📲 @Dr1net
+‏
+‏لینک کانال زودی جوین شو
+22:29
+1405/09/11
+
+
+
+
 src :@ClashReport
 [عکس]
 ‏Germany Plans €6.7 Billion Package for Offensive Space Weapons
@@ -31,7 +72,7 @@ src :@Middle_East_Spectator
 ‏
 ‏Consequently, countering such actions is an inherent right of the Islamic Republic of Iran under Article 51 of the UN Charter.
 ‏
-‏The prohibition against the use of force and military aggression constitutes a *jus cogens* (peremptory) norm. All states—including the littoral states of the Persian Gulf—have a responsibility not only to explicitly condemn this violation by the United States but also to refrain from any cooperation or participation in the planning, execution, or continuation of such aggressive acts. It is evident that any country that assists or participates in the implementation of the United States’ aggressive naval blockade—as well as the regime’s aggressive economic policies—against the Iranian nation cannot evade responsibility for the consequences of its wrongful act. 
+‏The prohibition against the use of force and military aggression constitutes a *jus cogens* (non-negotiable) norm. All states, including the littoral states of the Persian Gulf, have a responsibility not only to explicitly condemn this violation by the U.S. but also to refrain from any cooperation or participation in the planning, execution, or continuation of such aggressive acts. It is evident that any country that assists or participates in the implementation of the U.S.’ aggressive naval blockade, as well as the regime’s aggressive economic policies against the Iranian nation, cannot evade responsibility for the consequences of its wrongful act. 
 ‏
 ‏Under international law, the Islamic Republic of Iran is entitled to take all necessary measures to defend its national interests and security.’
 ‏
@@ -3322,17 +3363,6 @@ src :@Navy_Iranian
 
 
 
-src :@Middle_East_Spectator
-[عکس]
-‏— 🇮🇷 Major General Abdollahi visiting and inspecting Iran’s Army Air Defense Command
-‏
-‏@Middle_East_Spectator
-17:31
-1405/09/11
-
-
-
-
 src :@mamlekate
 ‏📝 گزارش‌ها از مرگ ۱۳ نفر هم‌زمان با عبور ۲۸ استان از آستانه هشدار آنفلوآنزا حکایت دارند
 ‏
@@ -3364,18 +3394,6 @@ src :@VahidOnline
 ‏
 ‏📡 @VahidOnline
 17:29
-1405/09/11
-
-
-
-
-src :@Middle_East_Spectator
-‏—❗️🇮🇷 Chief of Staff of the Iranian Armed Forces, Major General Ali Abdollahi:
-‏
-‏‘If our refineries or powerplants are attacked, we will strike the region's energy infrastructure so extensively that there will be no need to close the Strait of Hormuz, because there will be nothing left to ship out of the Persian Gulf.’
-‏
-‏@Middle_East_Spectator
-17:28
 1405/09/11
 
 
@@ -3601,18 +3619,6 @@ src :@Artemis_Force
 ‏
 ‏@artemis_force
 17:01
-1405/09/11
-
-
-
-
-src :@WAR_ROOM_NEWS
-[عکس]
-‏🔴نیروهای جبهه مبارزین مردمی روز گذشته چند ساعت در محور سرباز_مهرستان استان بلوچستان ایست بازرسی موقت برپا کردند.
-‏
-‏
-‏🆔@WAR_ROOM_NEWS
-17:00
 1405/09/11
 
 
@@ -5011,17 +5017,6 @@ src :@RASTAKHIZ_PERSIAN
 
 
 
-src :@defence_news
-[عکس]
-‏وال استریت ژورنال مدعی شده که روسیه به ایران در توسعه فناوری موشک‌های بالستیک قاره‌پیما «ICBM» کمک می‌کند، فناوری‌ای که در صورت عملیاتی‌شدن می‌تواند در آینده برد موشکی ایران را به سطحی برساند که خاک آمریکا و سراسر اروپا را در محدوده دسترسی آن قرار دهد.
-‏
-‏🇮🇷📝 @defence_news 📝🇮🇷
-12:23
-1405/09/11
-
-
-
-
 src :@bricsnews
 ‏JUST IN: 🇦🇪🇸🇩 UAE withdraws from Quad, the four-nation group working to secure ceasefire in Sudan involving US, Saudi Arabia and Egypt.
 ‏
@@ -5388,19 +5383,6 @@ src :@rus_cosmos
 ‏در سال ۲۰۲۲ پژوهشگران دریافتند که می‌توان Cladosporium sphaerospermum را در ایستگاه فضایی بین‌المللی و در شرایط شبیه‌سازی‌شده تابش کیهانی در یک پتری‌دیش پرورش داد./یورونیوز 
 ‏
 ‏@rus_cosmos
-10:45
-1405/09/11
-
-
-
-
-src :@Artemis_Force
-[عکس]
-‏🛑زیردریایی موشکی هسته‌ای حامل بالستیک اتمی تنسی (SSBN 734) نیروی دریایی ایالات متحده، روز گذشته ، پس از انجام گشت‌های رزمی در اقیانوس اطلس، به پایگاه خود در کینگز-بی بازگشت. 
-‏
-‏این گشت‌ها از تاریخ 20 اوت سال 2026 آغاز شده بودند.
-‏
-‏@artemis_force
 10:45
 1405/09/11
 
@@ -6156,15 +6138,4 @@ src :@BellumActaNews
 ‏Join now🔽
 ‏https://t.me/+WhuTuF3XOOhlMzI0
 22:33
-1405/09/10
-
-
-
-
-src :@tglobaleye
-[عکس]
-‏#BREAKING | 🇮🇱 — Gadi Eisenkot, opposition leader to Netanyahu, has agreed with Naftali Bennett and Yair Lapid to form a government within days, possibly by Wednesday, according to advisers close to Eisenkot, reports.
-‏
-‏The Global Eye | Subscribe
-22:31
 1405/09/10
