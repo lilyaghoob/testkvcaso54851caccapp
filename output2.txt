@@ -1,5 +1,52 @@
+src :@ClashReport
+[عکس]
+‏📸 Kim Jong-un concluded his first state visit to China with a stop in Tianjin on Wednesday.
+11:05
+1405/09/12
+
+
+
+
+src :@Alibk3
+‏آيزنكوت يعلن في بيان رسمي توصله مع بينت ولابيد لتفاهمات توقيع اتفاق ائتلافي لتشكيل الحكومة.
+11:05
+1405/09/12
+
+
+
+
+src :@ClashReport
+[عکس]
+‏NEW: Six lawmakers from Naftali Bennett’s faction have broken ranks with the former Israeli prime minister, announcing they will independently pursue coalition talks with Gadi Eisenkot’s Yashar party to form a government under his leadership.
+‏
+‏The move, welcomed by former Prime Minister Yair Lapid, effectively leaves Bennett politically isolated.
+11:03
+1405/09/12
+
+
+
+
+src :@Indypersian
+[عکس]
+‏♦️رکنا، روز پنجشنبه ۱۲ آذر، از درگذشت سوزان هراتی، از خوانندگان شناخته‌شده موسیقی مردمی و کوچه‌بازاری ایران در کرج خبر داد.
+‏
+‏از آثار شناخته‌شده سوزان ۷۶ ساله می‌توان به ترانه‌های «من مستم به تو چه»، «کبوتر نامه‌بر» و «عدد بیست» اشاره کرد، ترانه‌هایی که همچنان در میان علاقه‌مندان موسیقی قدیمی ایران شنیده می‌شوند.
+‏
+‏محمدکریم ارباب، از صاحبان شناخته‌شده مراکز تفریحی و کاباره‌های آن دوران، در ورود او به فضای حرفه‌ای موسیقی نقش داشت. سوزان بعدها در کنار دیگر هنرمندان موسیقی مردمی، در مراکز هنری و تفریحی تهران از جمله تئاتر آناهیتا، کاباره‌های باکارا، لیدو، مولن روژ، لوکولوکس و افق طلایی به اجرا پرداخت.
+‏
+‏اما سرنوشت حرفه‌ای این خواننده پس از انقلاب تغییر کرد. سوزان در گفت‌وگویی از بازداشت، تحمل حدود دو تا سه ماه زندان، مصادره بخشی از دارایی‌هایش و تعهد اجباری برای کنار گذاشتن خوانندگی سخن گفته بود.
+‏
+‏@indypersian
+11:01
+1405/09/12
+
+
+
+
 src :@WAR_ROOM_NEWS
 ‏روزنامه نیویورک تایمز، به نقل از دو مقام آمریکایی، گزارش داد که یک پهپاد ایرانی در تاریخ ۲۱ نوامبر، یک رادار سیستم پدافندی پتریوت را در بحرین منهدم کرد
+‏
+‏🆔@WAR_ROOM_NEWS
 10:59
 1405/09/12
 
@@ -9,6 +56,8 @@ src :@WAR_ROOM_NEWS
 src :@WAR_ROOM_NEWS
 [عکس]
 ‏گزارش از حمله موشکی حوثی ها به یک برج اداری در ریاض عربستان
+‏
+‏🆔@WAR_ROOM_NEWS
 10:58
 1405/09/12
 
@@ -55,16 +104,6 @@ src :@WAR_ROOM_NEWS
 [عکس]
 ‏درود و وقت بخیر
 10:51
-1405/09/12
-
-
-
-
-src :@naya_foriraq
-‏🇮🇶وزير الخارجية العراقي فؤاد حسين:  إن من يصدرون تصريحات تستهدف الرئيس مسعود بارزاني لا يفعلون ذلك دفاعًا عن رئيس الوزراء العراقي علي الزيدي نحن من دافع عن رئيس الوزراء… وهم أنفسهم في صراع مع الحكومة الاتحادية، هناك أطراف تسعى لدفع رئيس الوزراء إلى مهاجمة إقليم كوردستان، قرأت كلمة الرئيس مسعود بارزاني مراراً؛ وهو داعم بقوة للحكومة الاتحادية في بغداد.
-‏
-‏https://t.me/naya_foriraq
-10:50
 1405/09/12
 
 
@@ -2038,17 +2077,6 @@ src :@rnintel
 
 
 
-src :@Indypersian
-[عکس]
-‏♦️نفتالی بنت، رئیس حزب «باهم»، می‌گوید از دولت اقلیت با ۴۸ کرسی که برای ادامه کار به حمایت بیرونی فهرست مشترک متکی باشد، پشتیبانی نخواهد کرد. او در عین حال، ظاهراً مصالحه‌هایی را نیز رد می‌کند که برای تشکیل ائتلاف با حزب فوق ارتدوکس «یهودیت متحد تورات» ضروری خواهد بود.
-‏این موضع، گادی آیزنکوت، رئیس حزب «یاشار»، را در آستانه پایان مهلت مأموریتش برای تشکیل دولت در روز یکشنبه، با گزینه‌های محدودی روبه‌رو می‌کند.بنت خواهان تشکیل دولت وحدت ملی با حزب لیکود به رهبری بنیامین نتانیاهو، نخست‌وزیر اسرائیل، به ریاست آیزنکوت بوده است. بنت تنها رهبر از چهار حزب بلوک به رهبری آیزنکوت است که علناً تشکیل دولت وحدت ملی با نتانیاهو را بر تشکیل دولت اقلیت با حمایت بیرونی احزاب عرب‌اکثریت ترجیح داده است. اما نتانیاهو می‌خواهد تا پایان جنگ ایران در قدرت بماند و همچنین خواهان پیوستن احزاب راست و فوق ارتدوکس به ائتلاف خود است.
-‏@indypersian
-02:44
-1405/09/12
-
-
-
-
 src :@Navy_Iranian
 [عکس]
 ‏رونمایی شرکت آمریکایی Tridentis از طرح ناو رزمی SUPER FRIGATE در نمایشگاه WorkBoat 2026
@@ -2191,35 +2219,6 @@ src :@rnintel
 ‏
 ‏The coalition also included the US, Egypt and Saudi Arabia.
 02:28
-1405/09/12
-
-
-
-
-src :@ClashReport
-[عکس]
-‏Iran struck at least 15 commercial ships in November, while the U.S. lost eight drones as fighting around the Strait of Hormuz escalated.
-‏
-‏The U.S. has lost 69 drones since the war began, including 51 MQ-9 Reapers, roughly a quarter of its Reaper fleet.
-‏
-‏U.S. officials report mounting ammunition shortages, while the Pentagon disputes much of the information.
-‏
-‏Source: NYT
-‏
-‏READ MORE
-02:27
-1405/09/12
-
-
-
-
-src :@ClashReport
-‏NEW: An Iranian drone strike destroyed the radar of a U.S. Patriot air defense battery in Bahrain on November 21, according to two U.S. officials.
-‏
-‏Source: NYT
-‏
-‏READ MORE
-02:26
 1405/09/12
 
 
