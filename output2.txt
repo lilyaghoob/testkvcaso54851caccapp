@@ -1,3 +1,41 @@
+src :@tglobaleye
+[عکس]
+‏#BREAKING | 🇦🇲 🇷🇺 — Armenia and Russia agreed to withdraw remaining Russian personnel from the Armenia-Iran and Armenia-Turkey borders, with Armenian Border Guard Services assuming full responsibility.
+‏
+‏🌐 — The Global Eye | Subscribe ✈️
+14:45
+1405/09/12
+
+
+
+
+src :@bricsnews
+‏JUST IN: 🇮🇷🇨🇳 Iran uses Chinese satellite powered by AI trained on Nvidia $NVDA chips to attack US forces, CNBC reports.
+‏
+‏@BRICSNews
+14:44
+1405/09/12
+
+
+
+
+src :@Indypersian
+[عکس]
+‏⭕️زمین‌لرزه‌ای به بزرگی ۴.۱ حوالی بندر دیر در استان بوشهر را لرزاند
+‏
+‏♦️زمین‌لرزه‌ای به بزرگی ۴.۱ ، روز پنجشنبه ۱۲ آذر، حوالی بندر دیر در استان بوشهر را لرزاند.
+‏
+‏این زمین‌لرزه در جنوب استان بوشهر به ثبت رسیده است.
+‏
+‏هنوز جزئیات بیشتری درباره عمق زمین‌لرزه، محل دقیق کانون آن و خسارات احتمالی منتشر نشده است.
+‏
+‏@indypersian
+14:43
+1405/09/12
+
+
+
+
 src :@Navy_Iranian
 [عکس]
 ‏تصویری از طرح جدید شرکت AVIC چین با عنوان LDMF (جنگنده سبک دومنظوره) در غرفه این شرکت مشاهده شده است. ظاهراً چینی‌ها به دنبال توسعه یک جنگنده نسل پنجمی سبک و ارزان‌تر برای بازار صادراتی هستند.
@@ -6,6 +44,9 @@ src :@Navy_Iranian
 ‏
 ‏در بخش پیشرانه، احتمال استفاده از موتورهای WS-21 یا WS-19 مطرح شده و در بخش تسلیحات، به نظر می‌رسد این جنگنده دارای محفظه‌های جانبی در ورودی هوا برای حمل موشک‌های هوا به هوای کوتاه‌برد PL-10 و دو محفظه تسلیحاتی کوچک در زیر بدنه برای حمل موشک‌های دوربرد PL-15 یا سایر مهمات باشد.
 ‏
+‏این طراحی بخشی از طراحی J_35 را در خودش جا داده بعلاوه مشابه سوخو 75 نسخه بدونه سرنشین هم داره 
+‏
+‏با این شمایل مگه خیلی ارزون باشه که موفقیت صادراتی داشته باشه ، البته احتمالا هم هست 
 ‏
 ‏
 ‏⚓️ @Navy_Iranian | #a_m
@@ -167,6 +208,8 @@ src :@ClashReport
 ‏Marine Le Pen says she will revoke France’s recognition of Palestine if elected president in 2027, describing it as a “Hamas state.”
 ‏
 ‏“I will be the first to passionately defend the existence of two states, and therefore the recognition of Palestine, when it is no longer a terrorist state controlled by Hamas,” she said.
+‏
+‏READ MORE
 14:36
 1405/09/12
 
@@ -858,19 +901,6 @@ src :@tabzlive
 
 
 
-src :@ClashReport
-[عکس]
-‏Israeli Defense Minister Israel Katz:
-‏
-‏Iran is advancing its capability to launch chemical missiles carrying deadly gas warheads. 
-‏
-‏The IDF is prepared and on alert to eliminate the threat.
-13:41
-1405/09/12
-
-
-
-
 src :@tabzlive
 [عکس]
 ‏🇺🇸⚡️ — President Trump has consulted aides and allies about potential successors to Secretary of War Pete Hegseth, amid concerns that his unpopularity in Congress could jeopardize the administration’s $1.5 trillion defense budget and future nominations, WaPo reports.
@@ -1117,17 +1147,6 @@ src :@DEJradio
 ‏#جنگ
 ‏@DEJradio
 13:16
-1405/09/12
-
-
-
-
-src :@ClashReport
-[عکس]
-‏Pashinyan Says Russian Border Guards Will Leave by Jan. 1, 2029
-‏
-‏READ MORE
-13:13
 1405/09/12
 
 
@@ -6529,17 +6548,4 @@ src :@RASTAKHIZ_PERSIAN
 ‏
 ‏@RASTAKHIZ_PERSIAN
 15:00
-1405/09/11
-
-
-
-
-src :@guard_warriors
-[عکس]
-‏✪ شرکت ترکی TUSAŞ Engine Industries (TEI)، تولیدکننده موتورهای هواپیما، قصد دارد ظرفیت‌های تولیدی خود را در کشور همسایه، بلغارستان، ایجاد کند. این اولین کارخانه تولیدی این شرکت خارج از ترکیه خواهد بود. TEI قصد دارد 90 میلیون دلار در تولید قطعات موتور در یک کارخانه در شهر پلوودیو سرمایه‌گذاری کند. این پروژه با مشارکت شرکت آمریکایی GE Aerospace اجرا خواهد شد. الکساندر پولف، وزیر اقتصاد، سرمایه‌گذاری و صنعت بلغارستان، اعلام کرده است که این سرمایه‌گذاری منجر به ایجاد 170 شغل جدید خواهد شد و شهر پلوودیو در رقابت با دو مکان دیگر در اروپا، برنده شده است. طبق گزارش رسانه‌های بلغارستان، این کارخانه قرار است ظرف 18 ماه آینده به بهره‌برداری برسد.
-‏
-‏در حال حاضر، TEI قطعاتی را برای ده‌ها موتور تولید می‌کند، از جمله موتورهای طراحی شده توسط خود این شرکت و همچنین موتورهای سایر تولیدکنندگان، مانند GE Aerospace که 46.2 درصد سهام TEI را در اختیار دارد. 50.5 درصد باقی‌مانده سهام متعلق به شرکت دولتی Türk Havacılık ve Uzay Sanayii (TUSAŞ) یا صنایع هوافضا و فضایی ترکیه (TAI) است.
-‏
-‏@Guard_Warriors | Mmd
-14:45
 1405/09/11
