@@ -1,3 +1,65 @@
+src :@Mena_Live
+‏i24 Hebrew: Assessments are increasing that senior Syrian officials were killed in a targeted attack, an assassination, by the Houthis against the port in Saudi Arabia.
+‏
+‏@Mena_Live
+18:47
+1405/09/12
+
+
+
+
+src :@selena_updates
+[عکس]
+‏Anthropic revealed that its unreleased Claude AI models discovered a theoretical attack against the mathematical foundations of two major post-quantum cryptographic standards, ML-KEM and ML-DSA. The findings, published on November 30, 2026, raise concerns about the long-term resilience of security systems specifically designed to withstand future quantum computers. 
+‏
+‏On December 2, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a rare joint statement supporting US government guidance to accelerate the adoption of post-quantum cryptography across global digital infrastructure.
+‏
+‏The NSA, CISA and the White House warned that recent AI discoveries have significant implications for the cryptographic systems protecting banking, communications, classified information and critical infrastructure. However, the precise findings behind the US government's broader warning remain undisclosed. 
+‏
+‏An independent panel of 21 cryptographers and Britain's National Cyber Security Centre confirmed that Anthropic's discovery requires computational resources far beyond foreseeable quantum computing capabilities. No deployed encryption system has been demonstrated to be compromised by this research, but experts warn that further AI-driven advances could accelerate the emergence of practical cryptographic attacks.
+18:45
+1405/09/12
+
+
+
+
+src :@Parvazdaroj
+‏Parvaz dar oj pinned a photo
+18:45
+1405/09/12
+
+
+
+
+src :@Parvazdaroj
+[عکس]
+‏دنبالVPN باکیفیت می‌گردی که سریع باشه و قعطی نداشته باشه، بهترین انتخاب سرویس وایرگارده ♻️
+‏
+‏⚡️ وایرگارد نامحدود و حجمی 
+‏🚀 4️⃣ کانفیگ هم زمان فعال:
+‏ 🇩🇪 آلمان  | 🇳🇱 هلند | 🇹🇷 ترکیه | امریکا 🇺🇲
+‏
+‏🌎 IP ثابت
+‏📉 پینگ پایین | 100ms
+‏ 🔥 سرعت دانلود و آپلود فوق العاده
+‏📱 سازگار با تمامی نت ها: 🔵 📶 📶
+‏🌪 ایپی ثابت مناسب ترید، صرافی و اپلیکیشن‌ها
+‏✈️ قابل اجرا روی تمامی دستگاه ها: 🍏🤖💻
+‏🧩 لوکیشن و سرور اختصاصی گیمینگ، بدون لگ
+‏😄 سازگار با Gemini و تمامی هوش‌ های مصنوعی…
+‏🖥 پشتبانی: 📱📱📱📱📱📱📱📱📱📱 و…
+‏
+‏ پایین ترین قیمت مارکت | کیفیت درجه یک | قعطی صفر | اتصال با یک کلیک☝
+‏
+‏✅ برگشت وجه در صورت نارضایتی
+‏
+‏❤️ @Almavpn1_bot
+18:45
+1405/09/12
+
+
+
+
 src :@MilitarryWorld
 [عکس]
 ‏🔴مارین لوپن در آستانه انتخابات ریاست‌جمهوری فرانسه، مدعی شد در صورت پیروزی، تصمیم پاریس برای به‌رسمیت‌شناختن کشور فلسطین را لغو کند
@@ -18,9 +80,10 @@ src :@GeoPWatch
 
 
 src :@wfwitness
-‏⚡️🇸🇾🇸🇦 Syria’s Defense Minister officially announced the deaths of four Syrian Arab Army officers, including Major General Muhammad al-Saud, commander of the Syrian naval forces, during a joint military training exercise in Saudi Arabia.
+[عکس]
+‏⚡️🇸🇾🇾🇪🇸🇦 Syrian Defence Minister Murhaf Abu Qasra officially announced the deaths of four Syrian Arab Army officers, including Major General Muhammad al-Saud, commander of the Syrian naval forces, during a joint military training exercise in Saudi Arabia.
 ‏
-‏The minister described the deaths as occurring while the officers were carrying out their duties. No further details about the incident have been released.
+‏The minister described the deaths as occurring while the officers were “carrying out their duties.”
 ‏
 ‏@wfwitness
 18:41
@@ -6402,14 +6465,4 @@ src :@guard_warriors
 ‏
 ‏@Guard_Warriors | Mmd
 19:02
-1405/09/11
-
-
-
-
-src :@samueltarikh
-‏روزنامه اسرائیلی هاآرتص به نقل از منابع آگاه گزارش داد:
-‏
-‏نفتالی بنت در تلاش است مانع تشکیل دولت اقلیت به ریاست گادی آیزنکوت شود و زمینه تشکیل دولت وحدت ملی با مشارکت بنیامین نتانیاهو را فراهم کند.
-18:44
 1405/09/11
