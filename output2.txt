@@ -1,10 +1,37 @@
+src :@thewarreporter
+‏🇮🇷🇮🇶 — The Iranian Border Guard Command said its forces thwarted an attempt by several members of the Kurdistan Free Life Party (PJAK) to infiltrate Iranian territory near the city of Marivan.
+‏
+‏One border guard was killed in clashes during the operation, according to the statement.
+‏
+‏@TheWarReporter
+10:06
+1405/09/12
+
+
+
+
 src :@Parvazdaroj
 [عکس]
 ‏در نمایشگاه European Rotors که در شهر لیون فرانسه برگزار شد، شرکت لئوناردو هلیکوپترز (Leonardo Helicopters) مدل AW109 EVO را به نمایش گذاشت. این مدل، نسخه به‌روزرسانی‌شده از بالگردهای سبک دو موتوره AW109 GrandNew است.
 ‏
-‏این بالگرد، بدنه، سیستم فرود و دو موتور Pratt & Whitney Canada PW207C را از مدل قبلی خود حفظ کرده است. تغییرات اصلی در سیستم‌های الکترونیکی (آویونیک) اعمال شده است: به جای سیستم قبلی، سه نمایشگر از شرکت Genesys Aerosystems، یک سیستم چهار محوره کنترل پرواز از شرکت Garmin، یک سیستم "بینایی مصنوعی" و یک سیستم هشدار دهنده در مورد نزدیکی به ناهمواری‌های زمین نصب شده‌اند.
+‏این بالگرد، بدنه، سیستم فرود و دو موتور Pratt & Whitney Canada PW207C را از مدل قبلی خود حفظ کرده است. تغییرات اصلی در سیستم‌های الکترونیکی (آویونیک) اعمال شده است: به جای سیستم قبلی، سه نمایشگر از شرکت Genesys Aerosystems، یک سیستم چهار محوره کنترل پرواز از شرکت Garmin، یک سیستم "چشم مصنوعی" و یک سیستم هشدار دهنده در مورد نزدیکی به ناهمواری‌های زمین نصب شده‌اند.
 ‏
 ‏@Parvazdaroj | Mmd
+10:01
+1405/09/12
+
+
+
+
+src :@ClashReport
+[عکس]
+‏House Foreign Affairs Committee Chairman Brian Mast accused Nvidia CEO Jensen Huang of having deeper ties to China than previously disclosed, alleging that the scandal extends into the Trump administration. 
+‏
+‏Mast claimed Huang maintained relationships with figures linked to Chinese military research and accused Commerce Undersecretary Jeff Kessler of helping Nvidia circumvent export controls. 
+‏
+‏“The spy is really one of the smallest parts of all of this,” Mast said, referring to Huang’s affair with a suspected Chinese spy. 
+‏
+‏Source: Axios
 10:01
 1405/09/12
 
@@ -57,17 +84,6 @@ src :@IranintlTV
 ‏این روزنامه گزارش داد با وجود افزایش استفاده از این روش، ادامه حملات جمهوری اسلامی به کشتی‌ها موجب کاهش صادرات نفت از تنگه هرمز شده است.
 ‏https://iranintl.com/202612031514
 09:58
-1405/09/12
-
-
-
-
-src :@naya_foriraq
-[عکس]
-‏🇮🇶🇮🇶العصابات الخارجة عن القانون تقتحم منزل الكاتب مسعود عبد الخالق في أربيل وتعتدي عليه وعلى عائلته قبل اختطافه إلى جهة مجهولة بسبب مقال انتقد فيه فساد الحزب.
-‏
-‏https://t.me/naya_foriraq
-09:57
 1405/09/12
 
 
@@ -6645,33 +6661,4 @@ src :@mamlekate
 ‏
 ‏@mamlekate
 10:14
-1405/09/11
-
-
-
-
-src :@RASTAKHIZ_PERSIAN
-‏🔶 ژاپن در حال گسترش استقرار سامانه‌های موشکی دوربرد خود در نزدیکی روسیه و چین است.
-‏
-‏🔹️ وزارت دفاع ژاپن قصد دارد در دسامبر، سامانه موشکی «تیپ 25» مجهز به کلاهک گلایدری مافوق‌صوت را در پایگاه Kami-Furano واقع در جزیره Hokkaido مستقر کند. این دومین محل استقرار سامانه پس از پایگاه Fuji در استان Shizuoka خواهد بود که نخستین واحد آن در مارس 2026 عملیاتی شد.
-‏
-‏🔹️ همچنین برنامه‌ریزی شده است تا مارس 2027، سامانه مشابهی در پایگاه Ebino در استان Miyazaki مستقر شود. نسخه اولیه این سامانه بردی حدود 500 کیلومتر دارد و برای مأموریت‌های ضدکشتی و مقابله با نیروهای آبی-خاکی طراحی شده است.
-‏
-‏🔹️ طبق برنامه اعلام‌شده، نسخه Block 2A تا سال مالی 2027 با برد پیش‌بینی‌شده 2000 کیلومتر و نسخه Block 2B تا سال 2030 با برد حدود 3000 کیلومتر توسعه خواهد یافت؛ بردهایی که می‌توانند دامنه پوشش این سامانه را به مناطق گسترده‌تری در شرق آسیا افزایش دهند.
-‏
-‏🔹️ توسعه این موشک‌ها بخشی از برنامه ژاپن برای گسترش قابلیت‌های حمله دوربرد و تقویت بازدارندگی نظامی این کشور محسوب می‌شود؛ رویکردی که در سال‌های اخیر تغییرات قابل‌توجهی در سیاست دفاعی توکیو ایجاد کرده است.
-‏
-‏https://t.me/RASTAKHIZ_Discussion_Club/369299
-‏
-‏#Japan
-‏#Hokkaido
-‏#HypersonicWeapons
-‏#MissileSystem
-‏#Defense
-‏#EastAsia
-‏#Russia
-‏#China
-‏
-‏@RASTAKHIZ_PERSIAN
-10:02
 1405/09/11
