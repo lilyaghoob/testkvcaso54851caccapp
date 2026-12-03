@@ -47,23 +47,6 @@ src :@GeoPWatch
 
 
 
-src :@thewarreporter
-[عکس]
-02:49
-1405/09/13
-
-
-
-
-src :@thewarreporter
-[عکس]
-‏go  weazex.com
-02:49
-1405/09/13
-
-
-
-
 src :@BellumActaNews
 [عکس]
 02:48
