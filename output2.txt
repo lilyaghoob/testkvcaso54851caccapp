@@ -1,3 +1,51 @@
+src :@WAR_ROOM_NEWS
+‏وال‌استریت ژورنال به نقل از منابع آگاه گزارش داد که یک جنگنده اف-۱۶ ارتش آمریکا روز جمعه ۱۳ آذرماه در جریان انجام مأموریت در نزدیکی تنگه هرمز سقوط کرده و خلبان آن به وسیله یک قایق بدون سرنشین آمریکایی نجات یافته است.  🆔@WAR_ROOM_NEWS
+02:59
+1405/09/14
+
+
+
+
+src :@rnintel
+‏🇺🇸🇮🇷⚡️- BREAKING: A U.S. F-16 fighter jet crashed in the Strait of Hormuz earlier today. The pilot was rescued by a Saronic Corsair drone boat, according to The Wall Street Journal.
+02:59
+1405/09/14
+
+
+
+
+src :@OSINTWarfare
+[عکس]
+‏🇮🇷🇺🇸⚡️ — A U.S. Air Force (USAF) F-16 multirole fighter crashed near the Strait of Hormuz on Friday after being struck by an Iranian surface-to-air missile (SAM).
+‏
+‏The pilot was rescued by a Saronic Corsair autonomous surface vessel (ASV).
+‏
+‏@OSINTWarfare
+02:58
+1405/09/14
+
+
+
+
+src :@Middle_East_Spectator
+[عکس]
+‏—❗️🇺🇸/🇮🇷 BREAKING: A U.S. F-16 fighter jets crashed into the Strait of Hormuz earlier today; the pilot was rescued by an unmanned naval vessel – Wall Street Journal  It is possibly Iran shot down the jet.  @Middle_East_Spectator
+02:58
+1405/09/14
+
+
+
+
+src :@IranintlTV
+[فایل]
+‏🎧نسخه صوتی اخبار شبانگاهی | جمعه ۱۳ آذر
+‏@iranintlTV
+02:57
+1405/09/14
+
+
+
+
 src :@wfwitness
 [عکس]
 ‏⚡️🇺🇸🇮🇷 WSJ: An American F-16 fighter jet went down near the Strait of Hormuz, with its pilot rescued by a US-operated Saronic Corsair unmanned surface vessel.  US officials are still investigating the cause of the crash, which occurred while the aircraft was…
@@ -64,7 +112,7 @@ src :@WAR_ROOM_NEWS
 
 
 src :@ClashReport
-‏NEW: A U.S. F-16 crashed near the Strait of Hormuz on Friday, with its pilot rescued by a Saronic Corsair drone boat.   The cause of the crash remains unknown.  Source: WSJ
+‏NEW: A U.S. F-16 crashed near the Strait of Hormuz on Friday, with its pilot rescued by a Saronic Corsair drone boat.   The cause of the crash remains unknown.  Source: WSJ  READ MORE
 02:51
 1405/09/14
 
@@ -298,6 +346,8 @@ src :@ClashReport
 ‏The cause of the crash remains unknown.
 ‏
 ‏Source: WSJ
+‏
+‏READ MORE
 02:33
 1405/09/14
 
@@ -1289,15 +1339,6 @@ src :@Farsi_Iranwire
 ‏بخوانید: iranwire.com/fa/news-1/161168
 ‏
 ‏@Farsi_Iranwire
-23:56
-1405/09/13
-
-
-
-
-src :@wfwitness
-[عکس]
-‏⚡️🇱🇧🇱🇧 GRAPHIC: Lebanese soldiers, likely part of the LAF’s commando regiment (based on their MARPAT patterned uniforms), providing first aid to a Hezbollah supporter they caught after beating him.  @wfwitness
 23:56
 1405/09/13
 
@@ -3980,14 +4021,6 @@ src :@thewarreporter
 
 
 
-src :@OSINTWarfare
-‏They appear to be Bedouins.
-19:37
-1405/09/13
-
-
-
-
 src :@bricsnews
 ‏JUST IN: 🇨🇳🇺🇸 New report reveals China is outspending the United States on military equipment.
 ‏
@@ -4745,14 +4778,6 @@ src :@Mena_Live
 ‏i24Hebrew: During the exchange of fire in southern Syria, a shoulder-fired missile, similar to an RPG, was launched towards military assets. The missile did not hit anything and caused no damage.
 ‏
 ‏@Mena_Live
-16:56
-1405/09/13
-
-
-
-
-src :@rnintel
-‏🇷🇺⚡- BREAKING: Russia claims a "serious emergency incident" at Sarov Nuclear Center. Russian state-media currently report no damage to the environment, however do confirm possible casualties.  Sarov is one of Russia's primary nuclear weapons research and production…
 16:56
 1405/09/13
 
