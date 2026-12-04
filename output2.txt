@@ -1,9 +1,57 @@
+src :@MilitarryWorld
+‏🔴طبق گزارش ها رئیس اداره اطلاعات نظامی ارتش اسرائیل در ساعات آینده یک دیدار ناگهانی و محرمانه با وزیر دفاع اسرائیل در مورد جمهوری اسلامی برگزار می‌کنند.
+‏
+‏
+‏@MilitarryWorld | Parsa
+20:04
+1405/09/13
+
+
+
+
+src :@Artemis_Force
+[عکس]
+‏امارات متحده عربی در حال مذاکره برای خرید موشک‌های براموس به ارزش 800 میلیون دلار
+‏
+‏امارات متحده عربی در مراحل پیشرفته‌ای از مذاکرات برای خرید حداقل پنج مجموعه موشک هایپرسونیک براموس از هند قرار دارد. طبق گزارش رسانه‌ها، ارزش تخمینی این خرید حدود 800 میلیون دلار است.
+‏
+‏مذاکرات شامل خرید هم باتری‌های ساحلی موشک‌ها و هم گردان‌های موشک‌های عملیاتی-تاکتیکی زمین به زمین است. 
+‏
+‏انتظار می‌رود این توافق در اوایل سال 2027 منعقد شود.
+‏
+‏@artemis_force
+20:04
+1405/09/13
+
+
+
+
+src :@BellumActaNews
+‏🇮🇱🇸🇾🇮🇷 — An Israeli security source told the Broadcasting Authority:
+‏
+‏"A major attack was thwarted in the Golan Heights, with the assessment that the cell operated under Iranian direction".
+‏
+‏@TheWarReporter
+20:02
+1405/09/13
+
+
+
+
 src :@thewarreporter
 ‏🇮🇱🇸🇾🇮🇷 — An Israeli security source told the Broadcasting Authority:
 ‏
 ‏"A major attack was thwarted in the Golan Heights, with the assessment that the cell operated under Iranian direction".
 ‏
 ‏@TheWarReporter
+20:02
+1405/09/13
+
+
+
+
+src :@tabzlive
+‏🇺🇸🇮🇷⚡️ — An explosion not from a launch occured at Bandar-e Jask ~12 minutes ago following repeated anti-ship cruise missile launches. ASCM launches have continued since the explosion.
 20:02
 1405/09/13
 
@@ -157,6 +205,14 @@ src :@Farsi_Iranwire
 
 
 
+src :@Mena_Live
+‏🇸🇾🇮🇱⚡- Syria's Public Internal Security forces have closed all roads leading to Jumla and western Dara'a region following the mobilization of Dara'a Bedouin tribes.
+19:49
+1405/09/13
+
+
+
+
 src :@rnintel
 ‏🇸🇾🇮🇱⚡- Israel confirms the loss of a drone and admits one of its helicopters sustained minor damage in the alteration in the Dara'a countryside, earlier.
 19:48
@@ -206,26 +262,6 @@ src :@OSINTWarfare
 ‏
 ‏@OSINTWarfare
 19:45
-1405/09/13
-
-
-
-
-src :@wfwitness
-‏⚡️🇱🇧🇱🇧🇱🇧 Renewed clashes between Hezbollah supporters and the Lebanese army and riot police.  @wfwitness  💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-19:45
-1405/09/13
-
-
-
-
-src :@wfwitness
-‏⚡️🇱🇧🇱🇧🇱🇧 Renewed clashes between Hezbollah supporters and the Lebanese army and riot police.
-‏
-‏@wfwitness
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-19:43
 1405/09/13
 
 
@@ -380,8 +416,11 @@ src :@WAR_ROOM_NEWS
 
 
 
-src :@wfwitness
-‏⚡️🇱🇧🇱🇧🇱🇧 Hezbollah supporters are reportedly preparing small toy drones fitted with fireworks for attacks on riot police and Lebanese army personnel.  @wfwitness  💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
+src :@tabzlive
+[عکس]
+‏🇺🇸🇮🇱🇮🇷⚡️ — President Trump told NewsNation that it would make sense for Israel to resume strikes against Iran once a new Israeli government takes office.
+‏
+‏“We’ll see what happens. It would certainly make sense. Both Netanyahu and Eisenkot are good men,” Trump said.
 19:29
 1405/09/13
 
@@ -524,10 +563,19 @@ src :@WAR_ROOM_NEWS
 
 
 
-src :@wfwitness
+src :@tabzlive
 [عکس]
-‏⚡️🇨🇺 Here is an english translation of the leaflet:  The Declaration of Independence of the Cuban People Freedom · Responsibility · Power returned to the people  To the people of Cuba and the world: We believe these truths to be self-evident: that all people…
-19:15
+‏🇨🇺⚡️ — A light aircraft flew over the National Capitol in Havana, Cuba, dropping leaflets titled “The Declaration of Independence of the Cuban People.”  Cuban fighter jets were scrambled over Havana following the incident.  The leaflets call for free elections…
+19:17
+1405/09/13
+
+
+
+
+src :@tabzlive
+[عکس]
+‏🇺🇸🇨🇳⚡️ — The Pentagon has informed major U.S. defense contractors that exemptions to a ban on Chinese critical minerals will be granted in urgent cases, even after tighter restrictions take effect on January 1, 2027, Bloomberg reports.
+19:16
 1405/09/13
 
 
@@ -556,14 +604,6 @@ src :@ManotoTV
 ‏
 ‏عباس موسوی، دبیر اجلاس، برگزاری این نشست را نشانه ناکامی تلاش‌ها برای انزوای سیاسی ایران دانست.
 19:14
-1405/09/13
-
-
-
-
-src :@wfwitness
-‏⚡️🇨🇺An image reportedly of the leaflet being dropped across the Cuban capital, Havana.  @wfwitness  💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-19:09
 1405/09/13
 
 
@@ -639,15 +679,6 @@ src :@Parvazdaroj
 ‏
 ‏@artemis_force
 19:01
-1405/09/13
-
-
-
-
-src :@wfwitness
-[عکس]
-‏⚡️ 🇨🇺 Cuban fighter jets went airborne over Havana, following the incident.  @wfwitness  💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-18:59
 1405/09/13
 
 
@@ -842,15 +873,6 @@ src :@jangaavaran1390
 
 
 
-src :@wfwitness
-[عکس]
-‏⚡️🇬🇧🇮🇷 BBC: A 39-year-old man from Liverpool by the name of Vahid Aberi has been charged with assisting Iran's intelligence service and has since been arrested.  Aberi was arrested in Birmingham on Wednesday and later charged under the National Security Act…
-18:45
-1405/09/13
-
-
-
-
 src :@didarnews1
 ‏🔴دفتر نخست‌وزیر پاکستان: 
 ‏
@@ -860,14 +882,6 @@ src :@didarnews1
 ‏didarnews.ir
 ‏@didarnews1| @didarnewsir
 18:45
-1405/09/13
-
-
-
-
-src :@wfwitness
-‏⚡️🇮🇷🇶🇦 Daily Mail: Following a report by Iran’s Fars news agency of a substantial transfer of funds to Iran from a neighbouring country, a regional diplomatic source has revealed that the country in question is Qatar.  Qatar has reportedly transferred hundreds…
-18:41
 1405/09/13
 
 
@@ -909,10 +923,10 @@ src :@MilitarryWorld
 
 
 
-src :@wfwitness
+src :@tabzlive
 [عکس]
-‏⚡️🇮🇱🇸🇾 Statement issued by the Syrian Islamic Resistance Front:   In the name of Allah, the Most Gracious, the Most Merciful.  “If you support Allah, He will support you and make your feet firm.”  To our honorable and loyal people in the south,  In light of…
-18:31
+‏🇮🇱🇸🇾⚡️ — Six armed suspects were killed in an Israeli military operation in southern Syria's Daraa Governorate after approaching the IDF’s buffer zone and opening fire on an Israeli drone that was looking for them.  An Israeli AH-64 helicopter, tanks, and…
+18:32
 1405/09/13
 
 
@@ -932,9 +946,10 @@ src :@VahidOnline
 
 
 
-src :@wfwitness
-[عکس]
-‏⚡️🇮🇱🇸🇾 The IDF released a statement confirming that six identified armed suspects approached its Security Zone in southern Syria a short while ago, with the IDF responding by launching UAVs in order to eliminate them.  Following the identifications, artillery…
+src :@Mena_Live
+‏🇸🇾🇮🇱 IDF: One of our helicopters was hit and made an emergency landing after being fired upon during an operation in southern Syria.
+‏
+‏@Mena_Live
 18:29
 1405/09/13
 
@@ -1062,6 +1077,17 @@ src :@Shin_Persian
 
 
 
+src :@tabzlive
+[عکس]
+‏🇺🇸⚡️ — The U.S. economy unexpectedly shed 6,000 jobs in November, falling well short of forecasts for a gain of 90,000 jobs.
+‏
+‏Meanwhile, the unemployment rate declined from 4.1% to 4.0%, largely driven by people leaving the workforce.
+18:22
+1405/09/13
+
+
+
+
 src :@Farsi_Iranwire
 [عکس]
 ‏در پی جهش بی‌سابقه قیمت ارز در بازار آزاد ایران، دادستان تهران از تشکیل پرونده‌های قضایی و صدور حکم بازداشت برای «دلالان بازار غیرقانونی ارز» خبر داد
@@ -1075,16 +1101,17 @@ src :@Farsi_Iranwire
 
 
 
-src :@naya_foriraq
-‏🇮🇱وزير الأمن الصهيوني يزعم: قتلنا 4 مقاومين على الأقل جنوبي سوريا.  https://t.me/naya_foriraq
+src :@tabzlive
+[عکس]
+‏🇺🇸⚡️ — President Trump’s closest allies have privately acknowledged that Republicans could back impeachment proceedings if evidence emerges that he knowingly compromised U.S. national security to further NVIDIA's commercial interests, Axios reports.
 18:20
 1405/09/13
 
 
 
 
-src :@wfwitness
-‏⚡️🇱🇧🇱🇧 An image purportedly showing preparations by some Hezbollah supporters  for tonight’s demonstrations depicts fireworks taped to small gas canisters.  @wfwitness  💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
+src :@naya_foriraq
+‏🇮🇱وزير الأمن الصهيوني يزعم: قتلنا 4 مقاومين على الأقل جنوبي سوريا.  https://t.me/naya_foriraq
 18:20
 1405/09/13
 
@@ -1107,6 +1134,18 @@ src :@IranintlTV
 ‏
 ‏@iranintltvsport
 18:19
+1405/09/13
+
+
+
+
+src :@tabzlive
+‏📣 We’re still looking for new contributors to join our team. 
+‏
+‏At the moment we need people who can help cover the news regularly to improve the consistency and quality of the channel. We prefer people who already have experience.
+‏
+‏Reach out to us via channel DMs!
+18:17
 1405/09/13
 
 
@@ -1413,6 +1452,18 @@ src :@jangaavaran1390
 
 
 
+src :@Mena_Live
+‏🇸🇾🇮🇱 Israel admits they lost a drone in southern Syria.
+‏
+‏It was shot down by Syrian Bedouin fighters.
+‏
+‏@Mena_Live
+17:49
+1405/09/13
+
+
+
+
 src :@bricsnews
 ‏JUST IN: 🇮🇷🇺🇸 Iran says it is ready for talks with the United States.
 ‏
@@ -1560,20 +1611,6 @@ src :@Shin_Persian
 src :@naya_foriraq
 ‏🇮🇱المتحدث باسم جيش العدو: لا يزال الحدث مستمراً، وتم استدعاء قوة احتياط تابعة لهيئة الأركان العامة إلى المنطقة.  https://t.me/naya_foriraq
 17:42
-1405/09/13
-
-
-
-
-src :@IranintlTV
-[عکس]
-‏شبکه اسناد حقوق بشر بلوچستان گزارش داد جمعه ۱۳ آذر، در پی تیراندازی نیروهای نظامی و امنیتی به یک خودروی پژو پارس در منطقه اسماعیل‌آباد شهرستان خاش، دست‌کم سه شهروند بلوچ جان باختند.
-‏
-‏بر اساس این گزارش، نیروهای نظامی بدون اعلام ایست یا هشدار قبلی به سوی این خودرو تیراندازی کردند و هر سه سرنشین آن بر اثر اصابت گلوله کشته شدند. هویت جان‌باختگان تا زمان انتشار گزارش مشخص نشده است.
-‏
-‏این نهاد حقوق بشری همچنین به نقل از شاهدان عینی نوشت پس از تیراندازی، پیکر کشته‌شدگان از خودرو خارج و به همراه چندین خودروی نظامی و شخصی به شهرستان خاش منتقل شد. علت تیراندازی و جزئیات بیشتر این حادثه هنوز مشخص نیست.
-‏https://iranintl.com/202612041644
-17:41
 1405/09/13
 
 
@@ -1999,6 +2036,16 @@ src :@rnintel
 
 
 
+src :@Mena_Live
+‏i24Hebrew: During the exchange of fire in southern Syria, a shoulder-fired missile, similar to an RPG, was launched towards military assets. The missile did not hit anything and caused no damage.
+‏
+‏@Mena_Live
+16:56
+1405/09/13
+
+
+
+
 src :@rnintel
 ‏🇷🇺⚡- BREAKING: Russia claims a "serious emergency incident" at Sarov Nuclear Center. Russian state-media currently report no damage to the environment, however do confirm possible casualties.  Sarov is one of Russia's primary nuclear weapons research and production…
 16:56
@@ -2026,6 +2073,16 @@ src :@Middle_East_Spectator
 
 
 
+src :@Mena_Live
+‏🇸🇾 People of Deraa declare general mobilization mosques are calling for Jihad against Israel.
+‏
+‏@Mena_Live
+16:52
+1405/09/13
+
+
+
+
 src :@DEJradio
 [عکس]
 ‏🔺📢 در پی درگیری مسلحانه در مرز ایران و افغانستان و عملیات نیروهای مسلح جمهوری اسلامی در آنچه مقابله با قاچاق انسان خوانده شد،‌ تعدادی زخمی و شماری بازداشت شدند.  
@@ -2037,6 +2094,19 @@ src :@DEJradio
 ‏#افغانستان
 ‏@DEJradio
 16:52
+1405/09/13
+
+
+
+
+src :@Mena_Live
+[عکس]
+‏MES as usual attributes the work of Sunni deraa fighters to a non existent group he made up from his *ss and was debunked multiple times.
+‏
+‏Sunni Deraa men are anti Shiaa and anti Jews and they will never work with the IRGC and this was tested by the amount of dead alawites and shiaas who tried to kill these Sunni men only to end up making a truce with Ahmed Al Awdah and his brigade to govern the region in the name of Assad.
+‏
+‏@Mena_Live
+16:50
 1405/09/13
 
 
@@ -2131,6 +2201,14 @@ src :@Alibk3
 
 
 
+src :@Mena_Live
+‏May Allah bless the sons of Deraa who started the revolution against the infidel Assad and now they are bring the fight to the jew
+16:38
+1405/09/13
+
+
+
+
 src :@Middle_East_Spectator
 ‏—❗️🇮🇱/🇸🇾 Israeli National Broadcaster: ‘Helicopters and tanks from the IDF are now opening fire on 6 armed individuals in the ‘buffer zone’ of Daraa Province, southern Syria’
 ‏
@@ -2197,6 +2275,17 @@ src :@ManotoTV
 
 
 
+src :@Mena_Live
+[عکس]
+‏🇸🇾 Syrian fighters fire back at Israeli drone that targeted their village in southern Syria.
+‏
+‏@Mena_Live
+16:35
+1405/09/13
+
+
+
+
 src :@Middle_East_Spectator
 [عکس]
 ‏—❗️🇸🇾/🇮🇱 BREAKING: An unidentified armed group has targeted an Israeli helicopter with a shoulder launched missile in southern Syria  @Middle_East_Spectator
@@ -2211,6 +2300,14 @@ src :@Middle_East_Spectator
 ‏
 ‏@Middle_East_Spectator
 16:33
+1405/09/13
+
+
+
+
+src :@Navy_Iranian
+‏همانطور که گفته شد بطور کل ، پس از هر نوع خروج از جنگی مهم ترین کار باز سازی صنایع و زیرساخت های نظامی کشور است ، اینجاست که فرماندهی ارتش و سپاه باید شجاعت ، جسارت و خوش فکری خود را در خدمت ملت و امنیت ایران بگیرند و از چارچوب های ذهنی ، سیاسی و اقتصادی گذر…
+16:30
 1405/09/13
 
 
@@ -2236,6 +2333,14 @@ src :@Shin_Persian
 ‏
 ‏𝕏  ·  @shin_persian
 16:27
+1405/09/13
+
+
+
+
+src :@Navy_Iranian
+‏بعد از چندین دهه ، یک فرصت دیگری روبه رو نیروی دریایی وجود دارد. البته ابتدا باید بساط جنگ جمع شود که بعید است به این زودی ها تمام بشود اما در نیروی دریایی با تمامی تلخی ها و از دست دادن عزیزان ، دیگر خبری از آن ناوهای پرخرج و بی بازده نیست. عملا بخش بزرگی…
+16:25
 1405/09/13
 
 
@@ -2565,6 +2670,17 @@ src :@Shin_Persian
 
 
 
+src :@Mena_Live
+[عکس]
+‏Poll in the US: Half of young people in the country view Israel as an “enemy state.”/Reagan Institute
+‏
+‏@Mena_Live
+15:42
+1405/09/13
+
+
+
+
 src :@Shin_Persian
 ‏Shin ✓ @hey_itsmyturn
 ‏
@@ -2765,6 +2881,14 @@ src :@DEJradio
 ‏#بوکان
 ‏@DEJradio
 15:28
+1405/09/13
+
+
+
+
+src :@Navy_Iranian
+‏اتفاقی که برای نیروی دریایی افتاد، حاصل تفاصل بین اهداف نیرو و توسعه نیرو بود.   از سال 67 و پس از عملیات آخوندک ، نیروی دریایی آمریکا به عنوان اولین دشمن نیروی دریایی ارتش شناخته شد اما پس از آن سال ، توسعه نیرو دریایی ارتش طوری پیش رفت که خود را سیبیلی در…
+15:27
 1405/09/13
 
 
@@ -3011,6 +3135,28 @@ src :@KayhanLondonChannel
 ‏ 
 ‏با نزدیک شدن به سالگرد اعتراضات دی۴۰۴، صدور احکام اعدام علیه بازداشت‌شدگان این اعتراضات در روزهای گذشته افزایش یافته است.
 14:52
+1405/09/13
+
+
+
+
+src :@Navy_Iranian
+‏اتفاقی که برای نیروی دریایی افتاد، حاصل تفاصل بین اهداف نیرو و توسعه نیرو بود. 
+‏
+‏از سال 67 و پس از عملیات آخوندک ، نیروی دریایی آمریکا به عنوان اولین دشمن نیروی دریایی ارتش شناخته شد اما پس از آن سال ، توسعه نیرو دریایی ارتش طوری پیش رفت که خود را سیبیلی در معرض نیروی دریایی آمریکا قرار داد. 
+‏
+‏نیروی دریایی ها ، ذاتا پر خرج هستند. نیروی دریایی ، یک ناوگان سطحی دارد که آن ناوگاه سطحی از چندین ناو با نقش های متفاوت ساحلی ، پدافندی ، گشتی ، ضد زیردریایی ، پشتیبانی  و آبی خاکی تشکیل شده. به علاوه یک ناوگان زیرسطحی که از زیردریایی های با کلاس بندی متفاوت تشکیل شده. از طرفی یگان های هوادریا و یگان های تکاوری تنفگدارای را از قلم نندازیم. به هر نیروی دریایی که نگاه بکنید از همین اجزا تشکیل شده ، حال در مقیاس بزرگ همانند ایالات متحده یا در مقیاس کوچیکتر همانند کویت یا قطر. همه این ها توسعه میخواد و توسعه پول و زمان. 
+‏
+‏حتی اگر محدودیت های مالی و صنعتی را در نظر نگیریم، نیروی دریایی ما نیز شانسی در مقابل آمریکا نخواهد داشت. بر فرض مثال به جای 4 ناو شهید سلیمانی که دو ناو رادار داشتند ، 10 الی 15 فروند کاملا مجهز را در نظر بگیرید. قاعدتا مقاومت یک روزه نیروی دریایی شاید به مقاومت 3 روزه تبدیل می شد و هزینه مالی بیشتر بر دست می گذاشت اما در نتیجه تفاوتی حاصل نمی شد.
+‏
+‏در زمانی که محدودیت مالی و صنعتی دستتان را بسته به جای توسعه آرمانی ، میباست بر توسعه واقعیت محور روی آورد.  پس یا میباست بر یک حوزه متمرکز در نیروی دریایی سرمایه گذاری کنید یا بر محیط جفرافیایی کشورتان. بر روی هردو هم میتوان سرمایه گذاری همزمان کرد. به عنوان مثال ناوگان زیرسطحی همچون غدیر یا فاتح در محیطی همانند خلیج فارس.  در واقع آن پولی که صرف نگه داشت ناو های قدیمی همچون نقدی و بایندر و... صرف شد ، میباست صرف ناوگان زیرسطحی و انواع و اقسام تجهیزات زیرسطحی می شد تا حداقل بازدهی عملکرد تسلیحاتی ما بیشتر شود اما چه شد؟ 
+‏
+‏از پول هایی صرف نگه داشت ناوگان الوند و ... شد. بگذریم. از زمان شروع پروژه موج چندین میلیون دلار خرج طرح هایی شد که تنها بازدهی آنها در مقابل دزدان دریایی بود. هیچکس برآورد دقیقی از هزینه های پروژه موج ندارد. همان پول میتوانست خرج طرح های کوچک زیرسطحی شود. 
+‏
+‏در آن زمان شاید کمتر کسی میدانست که روزگار ما را به جایی برساند که نیروی دریایی خود زده ما به نیروی دریایی اول جهان روبه رو شود.در دهه 90 قاعدتا برآورد اینطور نبوده اما همین یک سال پیش ، فرمانده نداجا از اعزام ناوگروه به قطب جنوب حرف زده بود. در همین حین و با وجود رخ دادن این همه فاجعه، صحبت هایی از بازسازی مجدد جماران میشود. سوال اصلی این است آیا واقعاً نمی‌دانیم چه می‌کنیم؟ یا با وجود آگاهی از فاجعه‌ای که در پیش است، ترجیح می‌دهیم سر در برف فرو ببریم و چشم بر حقیقت ببندیم؟
+‏
+‏@Navy_Iranian | #A_A
+14:48
 1405/09/13
 
 
@@ -3504,6 +3650,17 @@ src :@cataphract1
 
 
 
+src :@Mena_Live
+[عکس]
+‏A young man was injured on Friday by Israeli gunfire in the town of al-Rafid in the southern Quneitra countryside.
+‏
+‏Source: Syria TV
+12:10
+1405/09/13
+
+
+
+
 src :@mohem_mat
 ‏پلیس ترکیه سه شهروند ایرانی را به ظن مشارکت در شبکه‌ای بازداشت کرده که متهم است با انجام جراحی زیبایی روی مهاجران، چهرۀ آن‌ها را به صاحبان گذرنامه‌های دیگر شبیه می‌کرد تا بتوانند به‌طور غیرقانونی به بریتانیا سفر کنند.
 ‏
@@ -3671,6 +3828,24 @@ src :@RASTAKHIZ_PERSIAN
 
 
 
+src :@Minas_Tirith2024
+‏علی نیکزاد نایب رئیس مجلس:  جمهوری اسلامی روی لبنان، غزه و یمن معامله نخواهد کرد، آمریکا می‌خواست محور مقاومت را از بین ببرد اما نتوانست. کشورهای حاشیه خلیج فارس بدانند پایگاه‌های آمریکا امنیت برایشان نمی‌آورد. جمهوری اسلامی روزی با آن‌ها تسویه حساب خواهد…
+11:44
+1405/09/13
+
+
+
+
+src :@Minas_Tirith2024
+‏علی نیکزاد نایب رئیس مجلس:
+‏
+‏جمهوری اسلامی روی لبنان، غزه و یمن معامله نخواهد کرد، آمریکا می‌خواست محور مقاومت را از بین ببرد اما نتوانست. کشورهای حاشیه خلیج فارس بدانند پایگاه‌های آمریکا امنیت برایشان نمی‌آورد. جمهوری اسلامی روزی با آن‌ها تسویه حساب خواهد کرد‌.
+11:41
+1405/09/13
+
+
+
+
 src :@tglobaleye
 [عکس]
 ‏#BREAKING | 🇷🇺 🇬🇧 🇫🇷 — Moscow Accuses UK and France of Plotting Kaliningrad Blockade; London and Paris Dismiss Claim as Fake
@@ -3683,6 +3858,34 @@ src :@tglobaleye
 ‏
 ‏🌐 — The Global Eye | Subscribe ✈️
 11:41
+1405/09/13
+
+
+
+
+src :@Minas_Tirith2024
+[عکس]
+‏محسن رضایی: تنگه هرمز تا زمانی که هفت شرط ایران به‌طور کامل برآورده نشود، بسته خواهد ماند
+‏
+‏ترامپ مدعی است که نیازی به توافق با ایران ندارد. اما همان‌طور که پیش‌تر گفته‌ام، تمام این ژست‌ها نمی‌تواند یک واقعیت را پنهان کند: او شجاعت پذیرش شکست را ندارد.
+‏
+‏تنگه هرمز تا زمانی که هفت شرط ایران به‌طور کامل برآورده نشود، بسته خواهد ماند. بدون هیچ استثنایی؛ بدون هیچ‌گونه تخفیفی.
+‏
+‏@Minas_Tirith2024
+11:38
+1405/09/13
+
+
+
+
+src :@Mena_Live
+[عکس]
+‏𝗟𝗮𝘁𝗮𝗸𝗶𝗮 𝗿𝗮𝗶𝗱 𝗻𝗲𝘁𝘀 𝗰𝗿𝗶𝗺𝗲 𝗯𝗼𝘀𝘀 𝘄𝗮𝗻𝘁𝗲𝗱 𝗶𝗻 𝗧𝘂𝗿𝗸𝗲𝘆 𝗳𝗼𝗿 𝟭𝟯 𝗰𝗿𝗶𝗺𝗲𝘀
+‏
+‏Syrian intelligence and Turkey's MIT arrested Mehmet Ali Bahceci, an organized crime leader wanted for 13 crimes including murder and robbery, in Latakia on Thursday and handed him over to Turkish authorities. He has been sentenced to 34 years in prison in a final ruling.
+‏
+‏In October, the two agencies captured Ali Kayali, known as Mihrac Ural, while he was trying to cross the border. Ankara accuses him over the 2013 Reyhanli car bombings that killed more than 50 people.
+11:31
 1405/09/13
 
 
@@ -4148,6 +4351,31 @@ src :@rnintel
 
 
 
+src :@Mena_Live
+‏— Syria say it will not pay any dollar of Assad-era debt to Russia or Iran.  @Mena_Live
+03:23
+1405/09/13
+
+
+
+
+src :@Mena_Live
+[عکس]
+‏🇱🇧📰— Lebanese Cabinet refers 13 people accused of smuggling explosives for Hezbollah to a special security court, prompting protests and roadblocks in Beirut
+‏
+‏🔴 Hezbollah supporters blocked roads and burned tyres on December 1–2; one soldier was killed by a vehicle whose driver was fleeing an unrelated arrest warrant, authorities said.
+‏
+‏🔴 Hezbollah leader Naim Qassem called the Cabinet move “treason” and accused Beirut of serving US and Israeli interests.
+‏
+‏🔗Source
+‏
+‏@TPOnow
+03:22
+1405/09/13
+
+
+
+
 src :@Artemis_Force
 [عکس]
 ‏منابع نزدیک به مخالفین سوری نیز کشته شدن محمد السعود و جمیل ناجی دو فرمانده ارشد نیروی دریایی سوریه و دو فرمانده دیگر از قوای زمینی در خاک عربستان را تایید کردند 
@@ -4164,6 +4392,26 @@ src :@OSINTWarfare
 ‏
 ‏@OSINTWarfare
 02:25
+1405/09/13
+
+
+
+
+src :@Mena_Live
+‏— Syria say it will not pay any dollar of Assad-era debt to Russia or Iran.
+‏
+‏@Mena_Live
+02:17
+1405/09/13
+
+
+
+
+src :@Mena_Live
+‏BREAKING: Israeli Defense Minister Israel Katz warns Iran is developing chemical-tipped missiles capable of carrying lethal gas payloads toward Israel, declaring the IDF is on alert to eliminate the threat.
+‏
+‏@Mena_Live
+02:09
 1405/09/13
 
 
@@ -4424,17 +4672,6 @@ src :@mamlekate
 
 
 
-src :@Americana_ir
-[عکس]
-‏🔴 خبرگزاری CBS: انتظار می‌رود دونالد ترامپ روز پنجشنبه بیش از ۶۰ فرمان عفو و تخفیف مجازات صادر کند.
-‏
-‏🆔 @Americana_ir
-23:15
-1405/09/12
-
-
-
-
 src :@cataphract1
 [عکس]
 ‏⚜شرکت لاکهید مارتین با انتشار کلیپ کوتاه قابلیت‌های نسل جدید راکت انداز  HIMARS با نام FLEX را نمایش داد.  ⚜افزایش ظرفیت مهمات و قدرت آتش : استفاده از دو محفظه پرتاب به‌جای یک محفظه در نتیجه تعداد مهمات قابل آتش افزایش می‌یابد.  • راکت‌های GMLRS,ER: از 6 به…
@@ -4623,23 +4860,6 @@ src :@Artemis_Force
 
 
 
-src :@Americana_ir
-[عکس]
-‏🔻‏عصبانیت ترامپ از اظهارات سناتور ایالت جورجیا
-‏
-‏👤ترامپ:
-‏
-‏"رافائل وارناک، سناتور ایالت جورجیا؛ ایالتی که من با اختلاف زیادی در آن پیروز شدم، همان مردی که سعی کرد با ماشین همسر وقتش را زیر بگیرد و تقریباً موفق شد، در کمیته بانکی سنا انواع اظهارات دروغین و افترا‌آمیز را مطرح می‌کند.
-‏
-‏باورنکردنی است که این افراد، با وجود گذشته‌ای وحشتناک، می‌توانند هرچه دلشان می‌خواهد بگویند!"
-‏
-‏🆔 @Americana_ir
-22:15
-1405/09/12
-
-
-
-
 src :@RASTAKHIZ_PERSIAN
 [عکس]
 ‏مجموعه‌ای برای گردهمایی علاقه‌مندان به حوزه‌های نظامی و سیاسی؛ جایی برای تبادل نظر، تحلیل، آگاهی و تعامل در فضایی منسجم و هدفمند.
@@ -4653,10 +4873,75 @@ src :@RASTAKHIZ_PERSIAN
 
 
 
+src :@Minas_Tirith2024
+[عکس]
+‏مجموعه‌ای برای گردهمایی علاقه‌مندان به حوزه‌های نظامی و سیاسی؛ جایی برای تبادل نظر، تحلیل، آگاهی و تعامل در فضایی منسجم و هدفمند.
+‏
+‏اگر به اخبار ، مسائل نظامی و سیاسی علاقه‌مندید و به دنبال فضایی متفاوت برای فعالیت ، همفکری و تبادل نظر هستید، اتحادیه هما منتظر حضور شماست…
+‏
+‏«هما فراتر از یک اتحادیه»
+22:04
+1405/09/12
+
+
+
+
+src :@Navy_Iranian
+[عکس]
+‏طبق گزارش های منتشر شده امارات در حال بررسی خرید نسخه زمین پایه موشک ضد کشتی براهاموس هندی می باشد
+‏
+‏طبق گفته های غیر رسمی ارتش امارات خرید 5 آتشبار به ارزش تقریبی 800 میلیون دلار را دارد که پیشبینی برای قرارداد اولیه سال 2027 تخمین زده می شود 
+‏
+‏هر آتشبار این سیستم شامل 2 لانچر (4 تیر موشک) و یک خودروی فرماندهی و رادار و یک خودروی حامل موشک های ذخیره(4 تیر) و بارگذاری است
+‏
+‏موشک براهاموس با همکاری روس ها و براساس موشک یاخونت توسعه یافته است که با 290 کیلومتر برد در بیشترین حالت ممکن، تمام تنگه هرمز و جزایر ایرانی در شرق خلیج فارس را تحت پوشش قرار می دهد و حتی بخش های از ساحل جنوبی ایران در برد این موشک خواهد بود
+‏
+‏با توجه به سرعت 2.9 ماخ و پروفایل پروازی این موشک حتی در پیش از وقوع دو جنگ اخیر و بهترین وضعیت پدافندی کشور، هیچ سیستمی برای مقابله با آن وجود نداشته است حال که وضعیت کنترل آسمان جای خود دارد
+‏
+‏⚓️ @Navy_Iranian | #Poseidon
+22:01
+1405/09/12
+
+
+
+
+src :@Navy_Iranian
+[عکس]
+‏فقط تا آخر امشب ۹۹ درصد تخفیف روی مینی دوره فرندز! 
+‏
+‏🎁تا آخر امشب به مناسبت بلک فرایدی، مینی‌دوره آموزش زبان انگلیسی با سریال فرند (Friends) لینگانو با ۹۹٪ تخفیف در دسترس شماست.🤩️️️️️️
+‏
+‏✅ ۴۰ جلسه آموزشی با دیالوگ‌های سریال فرندز
+‏✅ آموزش کاربردی لغات، گرامر، تلفظ و اصطلاحات
+‏✅ تقویت همزمان هر ۴ مهارت 
+‏✅ یادگیری مکالمات طبیعی و اصطلاحات پرکاربرد انگلیسی
+‏✅ دسترسی مادام‌العمر به دوره
+‏✅ پشتیبانی نامحدود و ۲۴ ساعته اساتید لینگانو
+‏
+‏همین الان می‌تونین با پرداخت فقط ۸۵ هزار تومان، مینی‌دوره آموزش زبان با سریال فرندز رو از طریق لینک زیر تهیه کنین.👇🏼
+‏
+‏🔗 خرید مینی دوره فرندز فقط با ۸۵ هزارتومان
+‏
+‏این فرصت رو از دست ندید.😍
+22:00
+1405/09/12
+
+
+
+
 src :@thewarreporter
 [عکس]
 ‏🇷🇺🇮🇷🇸🇾 — Syrian Finance Minister Mohammed Yisr Barnieh announced that Damascus will not recognize or repay Assad-era debts owed to Iran and Russia, totaling more than $17 billion.  @TheWarReporter
 21:11
+1405/09/12
+
+
+
+
+src :@Minas_Tirith2024
+‏یحیی سریع اعلام کرد یک فروند پهپاد بیرقدار تی‌بی۲ ساخت ترکیه را بر فراز صعده سرنگون کردند
+‏https://t.me/army21ye/4209
+20:58
 1405/09/12
 
 
@@ -4735,27 +5020,20 @@ src :@warmonitors
 
 
 
-src :@bricsnews
-‏JUST IN: 🇷🇺🇬🇧 Moscow says the UK is planning to annex part of Russia.
+src :@Navy_Iranian
+[عکس]
+‏تصویری از A10 با کیل  مارک  یک سواری وانت
 ‏
-‏@BRICSNews
-20:14
+‏@Navy_Iranian | #Z_S
+20:23
 1405/09/12
 
 
 
 
-src :@tglobaleye
-[عکس]
-‏🇷🇺 🇪🇪⚡️— Russia is actively expanding its military infrastructure near Estonia, according to OSINT investigators, based on satellite images and on-site photographs.
+src :@bricsnews
+‏JUST IN: 🇷🇺🇬🇧 Moscow says the UK is planning to annex part of Russia.
 ‏
-‏The Russian military is building up the most near the Estonian city of Narva – this city often appears in attack scenarios and propaganda narratives about the "liberation of Russian speakers."
-‏
-‏"Red flags" indicating that Russian forces are preparing a path to Estonia:
-‏• In just one year, the Russians cleared forests in the western part of the Leningrad region and built wide roads and clearings 25–50 km long and 40–120 m wide – they start near railways, cross highways, and end in small villages.
-‏• Fortifications along the coast opposite three Estonian villages and the introduction of temporary curfews.
-‏• Large areas have appeared along the road between the Estonian border and the city of Luga – several Russian military units are stationed there. This location could become a refueling point for large columns, which would allow equipment to be quickly transferred to the border without a noticeable buildup of troops.
-‏
-‏🇪🇺 — Legion Europa | Group Chat
-20:02
+‏@BRICSNews
+20:14
 1405/09/12
