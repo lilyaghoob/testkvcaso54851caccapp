@@ -2019,22 +2019,6 @@ src :@didarnews1
 
 
 
-src :@IranintlTV
-[عکس]
-‏گادی آیزنکوت، رهبر حزب «یاشار» اسرائیل، با شماری از عالی‌ترین مقام‌های نظامی و امنیتی این کشور برای بررسی دقیق‌تر موضوع ایران دیدار کرد.
-‏
-‏شبکه ۱۲ تلویزیون اسرائیل جمعه ۱۳ آذر گزارش داد این نشست با حضور وزیر دفاع، رییس موساد، رییس ستاد کل ارتش و رییس اداره اطلاعات نظامی ارتش اسرائیل در مقر وزارت دفاع این کشور برگزار شد.
-‏
-‏به گزارش این شبکه، این دیدار در پی گزارش امنیتی نخست‌وزیر اسرائیل به آیزنکوت در هفته جاری صورت گرفت.
-‏
-‏شبکه ۱۲ جزییات بیشتری درباره محتوای این نشست منتشر نکرد.
-‏https://iranintl.com/202612047041
-22:21
-1405/09/13
-
-
-
-
 src :@WAR_ROOM_NEWS
 ‏حملات جنگنده‌های سعودی به اهداف حوثی‌ها در صنعا
 ‏
@@ -3925,18 +3909,6 @@ src :@Farsi_Iranwire
 ‏بخوانید: iranwire.com/fa/news-1/161157
 ‏
 ‏@Farsi_Iranwire
-18:46
-1405/09/13
-
-
-
-
-src :@MilitarryWorld
-‏🔴دفتر نخست‌وزیر پاکستان: 
-‏
-‏از ایران و ایالات متحده دعوت می‌کنیم به اسلام‌آباد بیایند و آماده میزبانی از مذاکرات هستیم
-‏
-‏@MilitarryWorld | Parsa
 18:46
 1405/09/13
 
@@ -5929,23 +5901,6 @@ src :@rus_cosmos
 src :@Mena_Live
 ‏— Syria say it will not pay any dollar of Assad-era debt to Russia or Iran.  @Mena_Live
 03:23
-1405/09/13
-
-
-
-
-src :@Mena_Live
-[عکس]
-‏🇱🇧📰— Lebanese Cabinet refers 13 people accused of smuggling explosives for Hezbollah to a special security court, prompting protests and roadblocks in Beirut
-‏
-‏🔴 Hezbollah supporters blocked roads and burned tyres on December 1–2; one soldier was killed by a vehicle whose driver was fleeing an unrelated arrest warrant, authorities said.
-‏
-‏🔴 Hezbollah leader Naim Qassem called the Cabinet move “treason” and accused Beirut of serving US and Israeli interests.
-‏
-‏🔗Source
-‏
-‏@TPOnow
-03:22
 1405/09/13
 
 
