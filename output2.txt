@@ -674,15 +674,6 @@ src :@OSINTWarfare
 
 
 
-src :@Mena_Live
-[عکس]
-‏🇮🇷🇺🇸 Iranian air defenses have reportedly shot down a U.S. unmanned combat aircraft over the Strait of Hormuz, presumably off Qeshm, after a second U.S. strike on Bandar-e Jask.
-00:14
-1405/09/14
-
-
-
-
 src :@Shin_Persian
 ‏Shin ✓ @hey_itsmyturn
 ‏
@@ -1445,16 +1436,6 @@ src :@Mena_Live
 
 src :@tabzlive
 ‏🇺🇸⚡️ — A U.S. federal judge in Kansas has temporarily blocked the scheduled execution of Nidal Hasan, the former Army major convicted of killing 13 people at Fort Hood, Texas, in 2009.  Hasan has until June 1, 2027, to file a legal challenge to his death sentence.…
-23:18
-1405/09/13
-
-
-
-
-src :@IranintlTV
-[فایل]
-‏🎧نسخه صوتی ۲۴ با فرداد فرحزاد: حمایت ترامپ از حملات مجدد اسرائیل به جمهوری‌اسلامی
-‏@iranintlTV
 23:18
 1405/09/13
 
@@ -5607,6 +5588,19 @@ src :@Minas_Tirith2024
 ‏
 ‏@Minas_Tirith2024
 11:38
+1405/09/13
+
+
+
+
+src :@Mena_Live
+[عکس]
+‏𝗟𝗮𝘁𝗮𝗸𝗶𝗮 𝗿𝗮𝗶𝗱 𝗻𝗲𝘁𝘀 𝗰𝗿𝗶𝗺𝗲 𝗯𝗼𝘀𝘀 𝘄𝗮𝗻𝘁𝗲𝗱 𝗶𝗻 𝗧𝘂𝗿𝗸𝗲𝘆 𝗳𝗼𝗿 𝟭𝟯 𝗰𝗿𝗶𝗺𝗲𝘀
+‏
+‏Syrian intelligence and Turkey's MIT arrested Mehmet Ali Bahceci, an organized crime leader wanted for 13 crimes including murder and robbery, in Latakia on Thursday and handed him over to Turkish authorities. He has been sentenced to 34 years in prison in a final ruling.
+‏
+‏In October, the two agencies captured Ali Kayali, known as Mihrac Ural, while he was trying to cross the border. Ankara accuses him over the 2013 Reyhanli car bombings that killed more than 50 people.
+11:31
 1405/09/13
 
 
