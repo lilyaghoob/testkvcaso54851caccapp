@@ -1,3 +1,16 @@
+src :@thewarreporter
+[عکس]
+‏🇺🇸🇮🇷 — A U.S. F-16 crashed near the Strait of Hormuz on Friday, with its pilot rescued by a Saronic Corsair drone boat. 
+‏
+‏The cause of the crash remains unknown, but the Pentagon suspects the aircraft was downed by an Iranian surface-to-air missile.
+‏
+‏— The Wall Street Journal | @TheWarReporter
+03:13
+1405/09/14
+
+
+
+
 src :@IranintlTV
 [عکس]
 ‏روزنامه واشینگتن‌پست شنبه ۱۴ آذر، به نقل از یک مقام آمریکایی گزارش داد پنتاگون سقوط جنگنده اف-۱۶ آمریکا در نزدیکی تنگه هرمز را احتمالا ناشی از شلیک موشک زمین‌به‌هوا از سوی نیروهای جمهوری اسلامی می‌داند.
@@ -44,16 +57,6 @@ src :@Navy_Iranian
 ‏علت سقوط هنوز مشخص نیست. دو منبع سی‌ان‌ان می‌گویند نشانه‌های اولیه حاکی از آن است که جنگنده هدف آتش قرار گرفته است، اما تاکنون تأیید رسمی منتشر نشده و فرماندهی مرکزی آمریکا (سنتکام) هم درباره این موضوع اظهارنظری نکرده است. دونالد ترامپ در گفت‌وگو با فاکس‌نیوز گفت خلبان «در وضعیت عالی» قرار دارد و کسی دقیقاً نمی‌داند چه بر سر هواپیما آمده است.
 ‏
 ‏@Navy_Iranian | #Admiral
-03:05
-1405/09/14
-
-
-
-
-src :@naya_foriraq
-‏🇺🇸ترامب: ‏ طيار طائرة إف-16 التي تحطمت قرب مضيق هرمز بخير.
-‏
-‏https://t.me/naya_foriraq
 03:05
 1405/09/14
 
@@ -362,7 +365,7 @@ src :@VahidOnline
 ‏سی‌ان‌ان برای دریافت توضیحات بیشتر با فرماندهی مرکزی ارتش آمریکا (سنتکام) و کاخ سفید تماس گرفته است.
 ‏@VahidOOnLine
 ‏
-‏ 🔄  روزنامه واشینگتن‌پست، شنبه ۱۴ آذر، به نقل از یک مقام آمریکایی گزارش داد پنتاگون سقوط جنگنده اف-۱۶ آمریکا در نزدیکی تنگه هرمز را احتمالا ناشی از شلیک موشک زمین‌به‌هوا از سوی نیروهای جمهوری اسلامی می‌داند.
+‏ 🔄  روزنامه واشینگتن‌پست به نقل از یک مقام آمریکایی گزارش داد پنتاگون سقوط جنگنده اف-۱۶ آمریکا در نزدیکی تنگه هرمز را احتمالا ناشی از شلیک موشک زمین‌به‌هوا از سوی نیروهای جمهوری اسلامی می‌داند.
 ‏@VahidOnLive
 ‏
 ‏📡 @VahidOnline
@@ -2020,34 +2023,8 @@ src :@naya_foriraq
 
 
 
-src :@ClashReport
-[عکس]
-‏Germany has approved about €903 million in arms-export licenses to Israel in the first nine months of 2026.
-‏
-‏The full-year total is on course to pass €1 billion.
-‏
-‏READ MORE
-23:04
-1405/09/13
-
-
-
-
 src :@Alibk3
 ‏اطلاق صواريخ نحو سفن مخالفة في مضيق هرمز الآن.
-23:02
-1405/09/13
-
-
-
-
-src :@ClashReport
-[عکس]
-‏Kang Wei, the husband of Alice Huang, was detained by Chinese police earlier this year, The New York Times reports.
-‏
-‏China’s foreign ministry directed questions about his whereabouts to the “relevant authority.”
-‏
-‏READ MORE
 23:02
 1405/09/13
 
@@ -2089,19 +2066,6 @@ src :@Navy_Iranian
 src :@mohem_mat
 ‏عمر خیام نیشابوری، یکی از بزرگ‌ترین چهره‌های تاریخ حوزه تمدن فارسی پس از اسلام است. او نه تنها به عنوان شاعر رباعی‌سرا بلکه به عنوان فیلسوف، ریاضی‌دان و منجم برجسته شناخته می‌شود. خیام در چنین روزی سیزدهم آذر سال ۵۱۰ خورشیدی دار فانى را وداع گفت.  🔗 Avesta…
 22:58
-1405/09/13
-
-
-
-
-src :@ClashReport
-[عکس]
-‏The U.S. Supreme Court has cleared the way for the execution by firing squad of Nidal Hasan, who killed 13 people and wounded more than 30 in the 2009 Fort Hood mass shooting. 
-‏
-‏The court rejected his last-minute bid to delay the execution without dissent. 
-‏
-‏Scheduled for Saturday, his execution would be the first U.S. military execution in 65 years.
-22:57
 1405/09/13
 
 
@@ -2470,21 +2434,6 @@ src :@samueltarikh
 src :@P_raetorio
 ‏رایزنی جی‌دی ونس با قطر و امارات برای میانجی‌گری میان تهران و واشنگتن  به گزارش آکسیوس، جی‌دی ونس، معاون رئیس‌جمهور آمریکا، امروز در کاخ سفید با مقام‌های ارشد قطر و امارات دیدار کرد تا درباره هماهنگی کانال‌های ارتباطی با ایران گفت‌وگو کند.  اسکات بسنت، وزیر…
 22:38
-1405/09/13
-
-
-
-
-src :@ClashReport
-[عکس]
-‏JD Vance met with senior Qatari and Emirati officials at the White House on Thursday to coordinate diplomatic outreach to Iran. 
-‏
-‏Qatar maintains contacts with Iran’s political leadership, while the UAE communicates with senior IRGC officials. 
-‏
-‏Vance sought to ensure both countries convey a consistent U.S. message to Tehran.
-‏
-‏Source: Axios
-22:36
 1405/09/13
 
 
@@ -3995,21 +3944,6 @@ src :@rnintel
 
 src :@rnintel
 ‏🇱🇧 - Lebanon is experiencing its sharpest civil standoff in nearly two decades after the Cabinet referred an October checkpoint seizure of over half a ton of explosives at Dahr al-Baidar—which Hezbollah has since admitted belonged to them—to the Judicial Council.…
-19:45
-1405/09/13
-
-
-
-
-src :@OSINTWarfare
-[عکس]
-‏🇺🇸⚡️ — Lockheed Martin has unveiled the JASSM ACE GL (Joint Air-to-Surface Standoff Missile – Affordable Cruise Missile / Ground Launched), a relatively low-cost, ground-launched cruise missile designed for deployment from the new HIMARS FLEX system.
-‏
-‏The missile is claimed to have a range of over 500 nautical miles (900 kilometers) and a 1,000-pound (450-kilogram) warhead, while costing 50% less than the air-launched AGM-158B JASSM-ER. It will also retain compatibility with surface and airborne launch platforms.
-‏
-‏European countries are expected to be the primary customers, offering them a mobile, long-range and cost-effective strike capability without requiring the use of aircraft.
-‏
-‏@OSINTWarfare
 19:45
 1405/09/13
 
