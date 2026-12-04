@@ -5692,13 +5692,3 @@ src :@BellumActaNews
 ‏🔍😶‍🌫️🍏🤖🤖📞🇺🇸 — In a joint statement, the world's largest technology companies issue a joint statement on the urgent need to migrate encryption systems to the post-quantum standard.  📝 In short, the systems that keep all the apps you use every day secure are…
 09:53
 1405/09/12
-
-
-
-
-src :@rnintel
-‏🇺🇸⚡️- The NSA has urged companies to move away from current encryption standards and adopt new security upgrades after AI companies identified a “significant threat” to existing systems.
-‏
-‏Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have all issued an urgent joint message urging the transition away from current encryption standards.
-09:48
-1405/09/12
