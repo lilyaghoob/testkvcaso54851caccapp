@@ -1212,15 +1212,6 @@ src :@Shin_Persian
 
 
 
-src :@wfwitness
-[عکس]
-‏⚡️🇴🇲🇮🇷 A ship has been targeted by an anti-ship missile and caught fire off the coast of kamzar, northern Oman.   @wfwitness  💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-22:59
-1405/09/13
-
-
-
-
 src :@Navy_Iranian
 ‏🔹 نیروی دریایی سپاه: ساعاتی قبل در شرق تنگهٔ هرمز، نفتکش متخلف در جریان انتقال نفت خام دچار انفجار شد. این نفتکش متخلف اقدام به انتقال نفت از مسیر غیرقانونی کرده بود و سپس قصد داشت با استفاده از روش انتقال کشتی‌به‌کشتی (STS)، محمولهٔ نفتی خود را از منطقه خارج کند که در جریان این اقدام دچار حادثه شد.
 ‏
@@ -3650,17 +3641,6 @@ src :@tabzlive
 
 
 
-src :@MilitarryWorld
-‏🔴کعبی، عضو مجلس خبرگان:
-‏هفته پیش هواپیمایی پر از دلار که مبلغش رو نمیتونم بگم، وارد کشور شد و درحال حاضر خزانه‌ی جمهوری‌اسلامی پره.
-‏
-‏@MilitarryWorld | Parsa
-19:29
-1405/09/13
-
-
-
-
 src :@intelslava
 [عکس]
 ‏🇺🇸🇪🇺⚡️ — Lockheed Martin is expanding the PAC-3 family with three variants: the combat-proven PAC-3 MSE, the cheaper PAC-3 ACE (less than half the MSE's cost), and the future PAC-3 Edge, designed to counter advanced missile threats, including hypersonic weapons.
@@ -5989,13 +5969,4 @@ src :@VahidOnline
 ‏
 ‏📡 @VahidOnline
 01:02
-1405/09/13
-
-
-
-
-src :@samueltarikh
-[عکس]
-‏🔴برای سومین روز متوالی، حامیان حزب‌الله در بیروت جاده‌ها را مسدود کرده و علیه تصمیم دولت لبنان برای ارجاع پرونده کامیون حامل مواد منفجره متعلق به حزب‌الله به شورای عالی قضایی، اغتشاش می‌کنند.
-00:46
 1405/09/13
