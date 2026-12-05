@@ -1557,17 +1557,6 @@ src :@Shin_Persian
 
 
 
-src :@ClashReport
-[عکس]
-‏Russia suffered almost 70,000 troops killed or seriously wounded in November, a record for the full-scale invasion, a Western assessment says.
-‏
-‏READ MORE
-00:00
-1405/09/14
-
-
-
-
 src :@jangaavaran1390
 [عکس]
 ‏❤️‍🔥 ENET VPN | سرویس مولتی‌لوکیشن تانل ❤️‍🔥
@@ -1750,17 +1739,6 @@ src :@MilitarryWorld
 
 src :@tabzlive
 ‏🇺🇸❌🇮🇷 — Military aircraft activity was heard in Bandar-e Jask and throughout Qeshm Island, with air defenses on Qeshm activating on three separate occasions to confront American military aircraft. Bandar-e Jask and Qeshm Island are the most commonly used platforms…
-23:48
-1405/09/13
-
-
-
-
-src :@ClashReport
-[عکس]
-‏Security reviews have found Anthropic and OpenAI insufficiently protected against Chinese and other nation-state hackers, the Financial Times reports.
-‏
-‏READ MORE
 23:48
 1405/09/13
 
