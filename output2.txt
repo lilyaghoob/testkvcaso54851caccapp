@@ -106,17 +106,6 @@ src :@Indypersian
 
 
 
-src :@ClashReport
-[عکس]
-‏Nvidia CEO Jensen Huang said “I do not recall” 138 times and “I don’t know” 122 times during nearly 12 hours of congressional testimony.
-‏
-‏Source: CNBC
-03:58
-1405/09/14
-
-
-
-
 src :@Mena_Live
 ‏The 2027 Syrian Government budget will be eight times the level of spending recorded in 2024, with investment accounting for between 40 and 41 percent of total expenditure.
 ‏
