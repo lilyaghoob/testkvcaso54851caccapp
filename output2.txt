@@ -1,3 +1,108 @@
+src :@tglobaleye
+[عکس]
+‏#BREAKING | 🇮🇷 🇺🇸 — Locals report heavy USAF fighter jet activity in the sky with multiple fighter jets heard all over Jask, southern Iran.
+‏
+‏🌐 — The Global Eye | Subscribe ✈️
+22:02
+1405/09/14
+
+
+
+
+src :@Middle_East_Spectator
+‏—❗️🇱🇧/🇮🇷 Lebanon’s Prime Minister, Nawaf Salam: ‘The fireworks being used by protesters are an act of war, these are not regular protests’
+‏
+‏@Middle_East_Spectator
+22:01
+1405/09/14
+
+
+
+
+src :@Shin_Persian
+‏Shin ✓ @hey_itsmyturn
+‏
+‏21:56 Local time / 1826Z
+‏UAV launch from Tang-e Kenesht, Kermanshah.
+‏Kermanshah Province, Iran
+‏
+‏[Delayed Post via FromIran · 120-second delay]
+‏https://fromiran.sh1n.org/incidents/xM3iaPEQd7d7yHbbhgF6v953
+‏
+‏ترجمه خودکار فارسی
+‏
+‏۲۱:۵۶ به وقت محلی / 1826Z (۲۱:۵۶ به وقت تهران)
+‏پرتاب پهپاد از تنگ کنشت، کرمانشاه.
+‏استان کرمانشاه، ایران
+‏
+‏[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
+‏https://fromiran.sh1n.org/incidents/xM3iaPEQd7d7yHbbhgF6v953
+‏
+‏𝕏  ·  @shin_persian
+22:01
+1405/09/14
+
+
+
+
+src :@MilitarryWorld
+‏🔴نفتالی بنت که اول حامی ایزنکوت بود:
+‏
+‏دولتی که آیزنکوت تشکیل بدهد، قادر به کار نخواهد بود و مطمئناً دوام نخواهد آورد.
+‏
+‏@MilitarryWorld | Parsa
+22:01
+1405/09/14
+
+
+
+
+src :@tabzlive
+[عکس]
+‏🇺🇸⚡️ — OpenAI and Anthropic have confirmed in a joint statement that their unreleased AI models independently uncovered mathematical weaknesses in cryptographic systems widely used to secure the internet.
+‏
+‏The companies said the vulnerabilities “have always existed” in the underlying mathematics, pose no immediate threat to the public and do not affect NIST’s post-quantum cryptography standards.
+‏
+‏The findings were shared with the U.S. government, which subsequently called for an accelerated transition to post-quantum encryption on December 2.
+‏
+‏Both companies plan to migrate their own systems to post-quantum cryptography by mid-2027.
+22:00
+1405/09/14
+
+
+
+
+src :@KayhanLondonChannel
+[عکس]
+‏‌‌‌‏ ‌‌‌‌‌‌‌‌‏ ‌‏ ‏
+‏⁠پتروشیمی کرمانشاه بطور کامل از مدار تولید خارج شد
+‏ 
+‏وبسایت «انرژی پرس» گزارش داده به علت محدودیت تأمین گاز و سوخت، صنایع پتروشیمی کرمانشاه که پیشتر ظرفیت تولید خود را کاهش داده بود، از نهم آذرماه ۱۴۰۵ بطور کامل از مدار خارج شد.
+‏ 
+‏کمبود گاز سبب قطع یا سهمیه‌بندی گاز در صنایع مختلف شده و تولید برق و محصولات پتروشیمی را نیز با بحران روبرو کرده است.
+22:00
+1405/09/14
+
+
+
+
+src :@Shin_Persian
+[عکس]
+‏Shin ✓ @hey_itsmyturn
+‏
+‏soon in https://fromiran.sh1n.org, for paid subscribers, sdr will go live (it's live already but we have an antenna issue, so it takes a while)
+‏
+‏ترجمه خودکار فارسی
+‏
+‏به‌زودی در https://fromiran.sh1n.org، برای مشترکان پولی، رادیوی نرم‌افزارمحور (SDR) به صورت زنده راه‌اندازی می‌شود (در حال حاضر هم فعال است، اما آنتن ما مشکلی دارد، بنابراین کمی زمان می‌برد)
+‏
+‏𝕏  ·  @shin_persian
+21:58
+1405/09/14
+
+
+
+
 src :@GeoPWatch
 ‏🇺🇸❌🇮🇷 - Incredibly intense fighter jet activity is being reported by locals all over the coastal regions of Iran. 
 ‏
@@ -2986,15 +3091,6 @@ src :@Shin_Persian
 
 
 
-src :@Shin_Persian
-[عکس]
-‏Shin ✓  @hey_itsmyturn  Jask Recap so far today: 14:00 | 1030Z explosion in Jask 14:07 | 1037Z Missile launch  14:20 | 1050Z Missile launch 14:36 | 1106Z Smoke spotted from a vessel in sea  14:58 | 1128Z Missile launch  15:38 | 1208Z a vessel on fire 16:18…
-17:21
-1405/09/14
-
-
-
-
 src :@OSINTWarfare
 ‏🇮🇷🇺🇸⚡️ — The IRGC Navy has released footage offering a closer look at the U.S. Corsair unmanned surface vessel (USV), which was apparently struck before being seized and brought ashore near Sirik in southern Iran.
 17:20
@@ -3023,44 +3119,6 @@ src :@Navy_Iranian
 [عکس]
 ‏تصویری جدیدی از یک شهپاد کورسیر آمریکایی منتشر شده است که ادعا میشود دچار اختلال شده و در ساحل سیریک توقف کرده است.    به دلیل کیفیت تصویر نمیتوان نظر قطعی درمورد آسیب دیدگی این شناور داد اما به نظر قسمت پاشنه آن دچار آسیب شده است. گفتنی است که در برخی شناور…
 17:16
-1405/09/14
-
-
-
-
-src :@Shin_Persian
-‏Shin ✓ @hey_itsmyturn
-‏
-‏Jask Recap so far today:
-‏14:00 | 1030Z explosion in Jask
-‏14:07 | 1037Z Missile launch 
-‏14:20 | 1050Z Missile launch
-‏14:36 | 1106Z Smoke spotted from a vessel in sea 
-‏14:58 | 1128Z Missile launch 
-‏15:38 | 1208Z a vessel on fire
-‏16:18 | 1248Z Missile launch
-‏Hormozgan Province, Iran
-‏
-‏[Delayed Post via FromIran · 120-second delay]
-‏https://fromiran.sh1n.org/incidents/pcrxjjyDo1xFSpOXENhNgqV5
-‏
-‏ترجمه خودکار فارسی
-‏
-‏خلاصه رویدادهای امروز جاسک تا این لحظه:
-‏۱۴:۰۰ | 1030Z (۱۴:۰۰ به وقت تهران) انفجار در جاسک
-‏۱۴:۰۷ | 1037Z (۱۴:۰۷ به وقت تهران) شلیک موشک
-‏۱۴:۲۰ | 1050Z (۱۴:۲۰ به وقت تهران) شلیک موشک
-‏۱۴:۳۶ | 1106Z (۱۴:۳۶ به وقت تهران) مشاهده دود از یک شناور در دریا
-‏۱۴:۵۸ | 1128Z (۱۴:۵۸ به وقت تهران) شلیک موشک
-‏۱۵:۳۸ | 1208Z (۱۵:۳۸ به وقت تهران) آتش‌سوزی یک شناور
-‏۱۶:۱۸ | 1248Z (۱۶:۱۸ به وقت تهران) شلیک موشک
-‏استان هرمزگان، ایران
-‏
-‏[پست با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
-‏https://fromiran.sh1n.org/incidents/pcrxjjyDo1xFSpOXENhNgqV5
-‏
-‏𝕏  ·  @shin_persian
-17:13
 1405/09/14
 
 
@@ -3133,16 +3191,6 @@ src :@P_raetorio
 ‏
 ‏@P_raetorio
 17:06
-1405/09/14
-
-
-
-
-src :@MilitarryWorld
-‏🔴فواد ایزدی: ایران اف ۱۶ را با پدافند بومی سرنگون کرد 
-‏
-‏@MilitarryWorld | Parsa
-17:03
 1405/09/14
 
 
@@ -4299,26 +4347,6 @@ src :@Farsi_Iranwire
 
 
 
-src :@DEJradio
-[عکس]
-‏🔺🛑 مأموریت ناکام جمهوری اسلامی در بیروت؛ نبیه بری حاضر به دیدار با هیئت ایرانی نشد
-‏
-‏شبکه العربیه به نقل از منابع لبنانی گزارش داد هیئت اعزامی جمهوری اسلامی که برای دیدار با نبیه بری،رئیس مجلس لبنان و رهبر جنبش امل،به بیروت سفر کرده بود،روز آدینه بدون انجام این دیدار لبنان را ترک کرد.
-‏به گفته این منابع،نبیه بری هرگونه گفت‌وگو درباره مشارکت در تشدید تنش‌های داخلی لبنان را رد کرده و تلاش تهران برای متقاعد کردن او به همراهی با حزب‌الله ناکام مانده است.
-‏منابع العربیه این ناکامی را ضربه‌ای جدی به نفوذ سیاسی جمهوری اسلامی در لبنان توصیف کرده و گفته‌اند احتمال دارد مقام‌های بلندپایه‌تری در تهران برای متقاعد کردن نبیه بری وارد عمل شوند.
-‏این در حالی است که اختلاف میان حزب‌الله و جنبش امل بر سر برخورد با دولت لبنان شدت گرفته است.
-‏دولت لبنان اخیراً پرونده یک محموله مواد منفجره متعلق به حزب‌الله را به شورای قضایی ارجاع داده است. در حالی که وزیران حزب‌الله در اعتراض به این تصمیم جلسه دولت را ترک کردند،وزیران جنبش امل در جلسه باقی ماندند.
-‏نبیه بری نیز تأکید کرده که جنبش امل قصد خروج از دولت را ندارد و اختلافات باید از مسیر سیاسی و قانونی پیگیری شود.
-‏هم‌زمان،رویترز گزارش داده که آمریکا و عربستان سعودی تلاش‌های خود را برای فاصله انداختن میان جنبش امل و حزب‌الله افزایش داده‌اند.
-‏
-‏#جمهوری_اسلامی #لبنان #نیابتی
-‏@DEJradio
-12:40
-1405/09/14
-
-
-
-
 src :@Farsi_Iranwire
 [عکس]
 ‏شعبه اول دادگاه انقلاب تربت حیدریه «شعیب قضات رزدابی»، شهروند ۲۶ ساله اهل خواف، را به ۱۰ سال و یک روز حبس تعزیری محکوم کرد. دادگاه انتشار نام و تصاویر شماری از معترضان دی‌ماه ۱۴۰۴ در شبکه‌های اجتماعی را از مصادیق اتهام او دانسته است.
@@ -4655,20 +4683,6 @@ src :@Artemis_Force
 ‏
 ‏@Minas_Tirith2024
 10:50
-1405/09/14
-
-
-
-
-src :@Artemis_Force
-‏قرارگاه مرکزی خاتم الانبیاء ( ستاد کل نیروهای مسلح): اعلام کرده است که جنگنده مذکور توسط ما رهگیری و مورد اصابت قرار گرفته نشده است و خود ایالات متحده آمریکا باعث سرنگونی جنگنده شده است ( فرندلی فایر رخ داده است/ طبق گزارش قرارگاه خاتم الانبیاء ) 
-‏
-‏از آن سوی ماجرا، دونالد ترامپ، رئیس جمهور آمریکا، نجات خلبان را تایید کرد و اعلام کرد که او در وضعیت بسیار خوبی است, در پاسخ به سوالی درباره علت حادثه، ترامپ گفت: هنوز نمی‌دانیم
-‏
-‏پ ن : وزارت جنگ ایالات متحده آمریکا پنتاگون در حال برسی ماجرا هست و پس از برسی ماجرا گزارش رسمی مانند دفعات پیشین قطعا منتشر خواهد کرد، همچنین طی ماه جاری و ماه قبلی این سومین رخداد از این نوع هست، و بار پیشین نیز جنگنده اف ١۶ آمریکایی توسط سامانه پدافندی صیاد تاکتیکی نیرو پدافند هوایی ارتش در قشم رهگیری شد https://t.me/Artemis_Force/14825 ( طبق ویدئو منتشر شده در آن زمان) 
-‏
-‏@artemis_force
-10:45
 1405/09/14
 
 
@@ -5737,18 +5751,4 @@ src :@Parvazdaroj
 ‏﻿
 ‏خانواده بزرگ «پرواز در اوج» منتظر شماست. همین حالا کلیک کنید و بپیوندید!
 22:01
-1405/09/13
-
-
-
-
-src :@rus_cosmos
-[عکس]
-‏برای پوشش هرچه گسترده‌تر و حرفه‌ای‌تر انواع موضوعات جذاب در حوزه نظامی و هوانوردی ایران و جهان، مجموعه‌ای منحصربه‌فرد خلق کردیم.
-‏
-‏هدف ما؟
-‏آشنایی شما با این دنیای هیجان‌انگیز از طریق توضیحات ساده، دقیق و تخصصی، همراه با عکس‌های خیره‌کننده که اشتیاقتان را به اوج می‌رساند! 
-‏﻿
-‏خانواده بزرگ «پرواز در اوج» منتظر شماست. همین حالا کلیک کنید و بپیوندید!
-22:00
 1405/09/13
