@@ -1,3 +1,14 @@
+src :@Indypersian
+[عکس]
+‏♦️سی‌بی‌اس‌نیوز به نقل از یک مقام آمریکایی گزارش داد که بر اساس ارزیابی‌های اولیه، جنگنده اف-۱۶ ارتش ایالات متحده که روز جمعه ۱۳ آذرماه در نزدیکی تنگه هرمز سقوط کرد، احتمالاً با شلیک موشک زمین‌به‌هوا سرنگون شده است. شبکه سی‌ان‌ان نیز به نقل از دو منبع آگاه گزارش داد که شواهد اولیه حاکی از هدف قرار گرفتن این جنگنده است و خلبان آن پس از فرود در آب‌های تنگه هرمز، ابتدا به وسیله یک شناور سطحی بدون سرنشین از آب گرفته شد و سپس یگان جست‌وجو و نجات رزمی نیروی هوایی آمریکا او را به سلامت منتقل کرد. پیش‌تر روزنامه وال‌استریت ژورنال به نقل از منابع مطلع نوشته بود که عملیات نجات خلبان با استفاده از یک شناور بدون سرنشین مدل «سارونیک کورسیر» انجام شده است. همزمان، دونالد ترامپ، رئیس‌جمهوری آمریکا، به خبرنگاران گفت که هنوز علت دقیق حادثه روشن نیست. او تأکید کرد که حال خلبان «بسیار خوب» است و فرماندهی مرکزی ارتش آمریکا (سنتکام) نیز هنوز به درخواست رسانه‌ها برای اظهارنظر رسمی پاسخ نداده است.
+‏
+‏@IndyPersian
+03:44
+1405/09/14
+
+
+
+
 src :@MilitarryWorld
 ‏⭕️به گزارش وال‌استریت ژورنال: یک جنگنده اف-۱۶ آمریکایی اوایل امروز در تنگه هرمز سقوط کرد. خلبان توسط نیروی هوایی ایالات متحده نجات یافت.  @MilitarryWorld | Maverick
 03:38
@@ -2998,22 +3009,6 @@ src :@OSINTWarfare
 
 
 
-src :@Indypersian
-[عکس]
-‏♦️دونالد ترامپ، رئیس‌جمهوری آمریکا، در گفتگویی اختصاصی با شبکه «نیوزنیشن» (NewsNation) اعلام کرد که پس از روی کار آمدن دولت جدید در اسرائیل، ازسرگیری حملات این کشور به ایران می‌تواند منطقی باشد.
-‏
-‏ترامپ روز جمعه ۱۳ آذر به خبرنگار نیوزنیشن گفت: «خواهیم دید چه پیش می‌آید؛ این کار قطعاً منطقی خواهد بود. هم نتانیاهو و هم آیزنکوت مردان خوبی هستند.»
-‏
-‏این اظهارات در حالی مطرح می‌شود که بنیامین نتانیاهو و گادی آیزنکوت در جریان تلاش برای تشکیل دولت جدید با تنش و اختلاف نظر روبه‌رو هستند. بنا بر گزارش نیوزنیشن، این دو سیاستمدار در تعطیلات آخر هفته برای گفتگو درباره ایران دیدار کردند اما به پیشرفتی دست نیافتند.
-‏
-‏پیش‌تر نتانیاهو فشارهای خود را برای اقدام نظامی علیه ایران از سر گرفته بود؛ اما آیزنکوت به او اعلام کرده که با هرگونه اقدام نظامی از سوی دولت در حال کناره‌گیری مخالف است، مگر آنکه بخشی از یک اقدام گسترده‌تر به رهبری دولت ترامپ باشد. ترامپ نیز پیش از این به وب‌سایت اکسیوس گفته بود که در حالی که نتانیاهو و آیزنکوت هنوز به نقطه مشترکی نرسیده‌اند، چراغ سبزی برای حملات جدید نشان نداده است.
-‏@indypersian
-22:11
-1405/09/13
-
-
-
-
 src :@didarnews1
 [عکس]
 ‏🔴اسامی و آخرین وضعیت ۱۳ خدمه کشتی مروارید دریا
@@ -3374,15 +3369,6 @@ src :@MilitarryWorld
 
 
 
-src :@tabzlive
-[عکس]
-‏🇺🇸🇮🇷⚡️ — An explosion not from a launch occured at Bandar-e Jask ~12 minutes ago following repeated anti-ship cruise missile launches. ASCM launches have continued since the explosion.
-21:22
-1405/09/13
-
-
-
-
 src :@thewarreporter
 ‏🇮🇱🇸🇾 — The incident is over.  Israeli helicopters, tanks, and artillery fired toward the armed suspects, possibly killing some or all of them.  @TheWarReporter
 21:21
@@ -3409,21 +3395,6 @@ src :@defence_news
 ‏
 ‏🇮🇷📝 @defence_news 📝🇮🇷
 21:17
-1405/09/13
-
-
-
-
-src :@tabzlive
-[عکس]
-‏🇨🇳⚡️ — China attempted to intercept a missile launched from Earth using a projectile fired from an orbiting satellite in late October, Reuters reports, citing three people familiar with the test.
-‏
-‏The unprecedented test involved China’s secretive Shiyan-33 satellite, launched in March 2026 and officially described by Chinese state media as a scientific research spacecraft.
-‏
-‏It remains unclear whether the interception succeeded, although sources believe the test likely provided valuable data for China’s military space program.
-‏
-‏The demonstration has alarmed U.S. officials as Washington develops similar capabilities under President Trump’s Golden Dome missile defense initiative.
-21:16
 1405/09/13
 
 
