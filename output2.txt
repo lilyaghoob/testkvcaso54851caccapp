@@ -3808,24 +3808,6 @@ src :@WAR_ROOM_NEWS
 
 
 
-src :@GeoPWatch
-‏❤ Admin Applications Re-Open!
-‏
-‏We’re looking for dedicated individuals to join @GeoPWatch, one of Telegram’s most active news communities.
-‏
-‏As a News Admin, you’ll play a key role in monitoring global events, verify information, track developments as they unfold, and contribute to keeping thousands of members informed.
-‏
-‏🔗 Click here to apply.
-‏
-‏⚠️ Important: Ensure you enter your correct Telegram username in the application. Applications without a valid username cannot be processed.
-‏
-‏— @GeoPWatch Team
-17:43
-1405/09/15
-
-
-
-
 src :@Farsi_Iranwire
 [عکس]
 ‏نیروهای امنیتی بامداد یکشنبه ۱۵ آذر ۱۴۰۵ با یورش به خانه «سید محمد موسویان‌زاده» در آبدانان، او را بدون ارائه حکم قضایی بازداشت کردند و به مکانی نامعلوم بردند. به گفته یک منبع مطلع به آژانس خبر‌ رسانی کردستان (کُردپا)، ماموران او را به‌جای دو فرزندش بازداشت کردند تا آن‌ها خود را به نهادهای امنیتی معرفی کنند. ماموران پس از ناکامی در بازداشت دو پسر این خانواده، پدرشان را با خود بردند.
@@ -4941,14 +4923,6 @@ src :@bricsnews
 ‏
 ‏@BRICSNews
 13:30
-1405/09/15
-
-
-
-
-src :@GeoPWatch
-‏#NEW 🇮🇱❌🇵🇸🇵🇸 - Nafez Subaih, the AlQassam Brigades' Commander-in-Chief succeeding late Muhammad Odeh was killed in the IAF strike on northern Gaza's AlSahabah neighborhood.   The IDF published footage of the attack.  @GeoPWatch
-13:27
 1405/09/15
 
 
