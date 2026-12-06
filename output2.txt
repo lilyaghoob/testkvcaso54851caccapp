@@ -1,3 +1,16 @@
+src :@wfwitness
+[عکس]
+‏⚡️🇺🇸 Flight tracking data shows five US Air Force C-17A Globemaster III cargo planes in the air over Europe and the Mediterranean. Four of them took off from Ramstein Air Base in Germany and are heading towards the Middle East, with two now approaching Israel. The fifth is flying back to Europe from Incirlik Air Base in Turkey.
+‏
+‏Meanwhile, three US refueling tankers, two KC-46A Pegasus and one KC-135 Stratotanker, are operating over Jordan and the UAE.
+‏
+‏@wfwitness
+01:47
+1405/09/16
+
+
+
+
 src :@OSINTWarfare
 [عکس]
 ‏🇺🇦🇺🇸 Kyiv is in talks with three countries over potential alternatives to Starlink's satellite communications services.
@@ -231,7 +244,7 @@ src :@mamlekate
 ‏
 ‏۳. برگ برنده برای رزومه، پژوهش و اپلای: ترکیب هوش مصنوعی و اثبات ماشینی، یکی از داغ‌ترین مرزهای تحقیقاتی دنیا برای حل مشکل «توهم #هوش_مصنوعی» است. آشنایی با Lean و تحلیل یا مشارکت در چنین پروژه‌هایی، وزن جدی به رزومه تحقیقاتی شما میده.
 ‏
-‏۴. ایده‌ای ناب برای پروژه درسی و پایان‌نامه: می‌توانید با الگو گرفتن از ساختار این ریپو، بخشی از یک مقاله مرتبط با رشته خودتان را رسمی‌سازی (Formalize) کنید؛ موضوعی که هم جدیده و هم خروجی کاملاً قابل‌دفاع دارد.
+‏۴. ایده‌ای ناب برای پروژه درسی و پایان‌نامه: می‌توانید با الگو گرفتن از ساختار این ریپو، بخشی از یک مقاله مرتبط با رشته خودتان رو رسمی‌سازی (Formalize) کنید؛ موضوعی که هم جدیده و هم خروجی کاملاً قابل‌دفاع دارد.
 ‏
 ‏اگه علاقه دارید ببینید نسل بعدی پژوهش‌های علمی چطور نوشته و کامپایل میشن، این ریپو رو استفاده کنید و یاد بگیرید:
 ‏
