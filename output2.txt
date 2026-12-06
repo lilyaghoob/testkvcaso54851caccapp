@@ -1,3 +1,39 @@
+src :@WAR_ROOM_NEWS
+‏جان رتکلیف، رئیس سازمان اطلاعات مرکزی آمریکا (سیا)، در گفت‌وگو با روزنامه گاردین گفت پوتین در زمستان بار دیگر تلاش خواهد کرد با آغاز یک عملیات تهاجمی به پیروزی نظامی دست پیدا کند و به همین دلیل، دست‌کم تا بهار آینده بعید است پایان دیپلماتیک جنگ اوکراین را در دستور کار قرار دهد.به گفته او، کرملین مصمم است در سراسر زمستان به جنگ ادامه دهد و امیدوار است مواضع اوکراین را در هم بشکند، اما حملات دوربرد اوکراین به اهدافی در مسکو و سن‌پترزبورگ می‌تواند پوتین را به پای میز مذاکره بکشاند.رتکلیف در این باره گفت:پوتین عملاً وعده داده که این زمستان همان زمستانی خواهد بود که اوکراینی‌ها در آن سقوط می‌کنند. اگر چنین اتفاقی نیفتد، فکر می‌کنم حتی او نیز در موقعیتی قرار خواهد گرفت که ناچار شود برخی گزینه‌های دیپلماتیکی را بررسی کند که در حال حاضر حاضر به پذیرش آن‌ها نیست
+‏
+‏🆔@WAR_ROOM_NEWS
+12:01
+1405/09/15
+
+
+
+
+src :@MilitarryWorld
+‏🔴امروز روز پایانی مهلت اول آیزنکوت برای تشکیل دولت است
+‏
+‏@MilitarryWorld | Parsa
+12:00
+1405/09/15
+
+
+
+
+src :@Indypersian
+[عکس]
+‏♦️مرکز لرزه‌نگاری کشوری مؤسسهٔ ژئوفیزیک دانشگاه تهران اعلام کرد زمین‌لرزه‌ای به بزرگی ۴.۱ ساعت ۱۰ و ۵۸ دقیقه و ۴۶ ثانیه روز یکشنبه ۱۵ آذر ۱۴۰۵ در حوالی راور استان کرمان رخ داد.
+‏
+‏بر اساس گزارش این مرکز، زمین‌لرزه در عمق ۱۰ کیلومتری زمین و در طول جغرافیایی ۵۷.۲۲ و عرض جغرافیایی ۳۱.۵۴ ثبت شده است.
+‏
+‏کانون زمین‌لرزه در فاصله ۵۰ کیلومتری راور، ۹۰ کیلومتری هجدک و ۹۰ کیلومتری کوهبنان قرار داشته است. فاصله کانون این زمین‌لرزه تا کرمان، مرکز استان، ۱۴۰ کیلومتر و تا بیرجند ۲۳۸ کیلومتر اعلام شده است.
+‏تاکنون اطلاعاتی درباره خسارت‌های احتمالی این زمین‌لرزه منتشر نشده است.
+‏
+‏@indypersian
+11:58
+1405/09/15
+
+
+
+
 src :@Mena_Live
 [عکس]
 ‏🇮🇱 The building struck in tonight's joint IDF and Shin Bet operation against Hamas military-wing chief Nafez Sabih in Gaza.
@@ -2001,34 +2037,6 @@ src :@Mena_Live
 
 
 
-src :@tabzlive
-‏🇺🇸🇮🇷⚡️ — Three U.S. officials tell CNN that the U.S. military is investigating yesterday's downing of a U.S. Air Force F-16C Fighting Falcon fighter jet in the Strait of Hormuz as a friendly fire incident.
-‏
-‏One of the officials says that there were no flashes on the ground indicative of Iranian air defense activity, and intercepted communications reveal Iranian officials being surprised and questioning each other on who intercepted the F-16C. Two U.S. officials claimed that the F-16C wasn't flying in Iranian airspace, and that an interception subsequently wouldn't make since since Iran only attempts to intercept U.S. military aircraft flying in Iranian airspace. 
-‏
-‏One of the U.S. officials says that friendly-fire close calls have became common in the Strait of Hormuz due to U.S. pilots confusing their fellow aircraft with Iranian missiles/UAVs.
-02:14
-1405/09/15
-
-
-
-
-src :@tabzlive
-‏Over the last 12 hours, the IRGC has launched approximately 20 anti-ship cruise missiles and several drones towards violating vessels in the Strait of Hormuz. 
-‏
-‏Unverified reports indicate six ships were hit, although the true number could actually be higher. 
-‏
-‏The U.S. carried out an airstrike on one Iranian launcher in the city of Jask, however like last time, the launches from Jask towards the Strait continued afterwards. 
-‏
-‏There has also been an increase in jet activity reported over parts of southern and southwestern Iran, likely a mix of Iranian and U.S. fighter jets.
-‏
-‏Furthermore, the IRGC carried out a number of ballistic missile test launches from Isfahan and other locations in Iran.
-02:06
-1405/09/15
-
-
-
-
 src :@intelslava
 ‏🇷🇺🇺🇦⚡️ — A strike on an energy facility in Pryluky, Chernihiv region, has left parts of the city without electricity.
 ‏
@@ -2646,16 +2654,6 @@ src :@Middle_East_Spectator
 
 
 
-src :@tabzlive
-‏🇮🇱🇱🇧⚡️ — An Israeli air defense interceptor was launched from Kiryat Shmona, northern Israel towards a "suspicious aerial target" in Lebanese airspace.
-‏
-‏A note that all of these incidents lately have turned out to be false alarms.
-23:49
-1405/09/14
-
-
-
-
 src :@OSINTWarfare
 ‏Iranian channels claim that a U.S. Air Force (USAF) C-130J Super Hercules military transport aircraft was detected and tracked by Iran's integrated air defence system while flying over Iraq.  They claim the aircraft could have been easily intercepted and shot…
 23:48
@@ -2966,17 +2964,6 @@ src :@mamlekate
 
 
 
-src :@WAR_ROOM_NEWS
-[عکس]
-‏ارتش آمریکا نضال حسن، سرگرد سابق این ارتش، را با جوخه تیرباران در پایگاه نظامی فورت‌هود در ایالت تگزاس اعدام کرد. این حکم امروز اجرا شد. حسن در سال ۲۰۰۹ در حمله مسلحانه به نظامیان آمریکایی در فورت‌هود، ۱۳ نفر را کشت و بیش از ۳۰ نفر را زخمی کرد. او در سال ۲۰۱۳ به اتهام قتل عمد و اقدام به قتل به اعدام محکوم شده بود. این نخستین اعدام در ارتش آمریکا از سال ۱۹۶۱ محسوب می‌شود
-‏
-‏🆔@WAR_ROOM_NEWS
-23:00
-1405/09/14
-
-
-
-
 src :@rnintel
 ‏🇺🇸⚡️- Nidal Hasan, the former Army Major who perpetrated the 2009 Fort Hood shooting, will be executed by firing squad today at Fort Hood in Killeen, Texas.  His execution is scheduled for 2PM EST, and two media witnesses are expected to be present alongside…
 22:59
@@ -3250,16 +3237,6 @@ src :@thewarreporter
 ‏
 ‏@TheWarReporter
 22:31
-1405/09/14
-
-
-
-
-src :@MilitarryWorld
-‏🔴پوتین: «داشتن پنج فرزند نیز الگوی خوبی برای همه، به‌ویژه جوانان، محسوب می‌شود.
-‏
-‏@MilitarryWorld | Parsa
-22:30
 1405/09/14
 
 
@@ -4898,20 +4875,6 @@ src :@USAMRYDATA
 
 
 
-src :@DEJradio
-[عکس]
-‏🔺📷 در تجمعات شبانه «جانفدا»ها در شهر اراک، سـ.ـپاه پاسداران یک «مین دریایی» صدفی به نمایش گذاشت. 
-‏
-‏از این نوع مین برای هدف قرار دادن نفتکش‌ها و کشتی‌های خارجی در تنگه هرمز استفاده می‌شود.
-‏
-‏#اراک
-‏@DEJradio
-16:14
-1405/09/14
-
-
-
-
 src :@Minas_Tirith2024
 [عکس]
 ‏به نظر می‌رسد یکی از قایق‌های بدون سرنشین آمریکایی‌ها در سواحل ما گیر افتاده که دست سپاه افتاده
@@ -5541,45 +5504,4 @@ src :@Navy_Iranian
 ‏
 ‏@Navy_Iranian | #Admiral
 12:02
-1405/09/14
-
-
-
-
-src :@Americana_ir
-‏🔴 ۶ روز تا تعطیلی دولت آمریکا؛ اختلافات در کنگره بر سر بودجه جنگ ایران به کجا رسید؟
-‏
-‏▪️این روزها مناقشه بر سر تأمین مالی جنگ ایران، به یکی از موانع اصلی توافق بودجه‌ای در کنگره آمریکا تبدیل شده است. دموکرات‌ها تلاش می‌کنند از نیاز جمهوری‌خواهان به تصویب بودجه و جلوگیری از تعطیلی دولت تا قبل از ۱۱ دسامبر  (۲۰ آذر)، برای محدودکردن منابع مالی در اختیار ترامپ جهت ادامه عملیات نظامی علیه ایران استفاده کنند؛ تلاشی که برخلاف گذشته، با نشانه‌هایی از همراهی برخی جمهوری‌خواهان نیز مواجه شده است.
-‏
-‏▪️ماجرا از اواسط نوامبر آغاز شد؛ زمانی که گروهی از سناتورهای دموکرات به رهبری تیم کین، کریس ون هولن و تامی داکورث اعلام کردند با هر توافق بودجه‌ای که محدودیتی برای استفاده دولت ترامپ از منابع مالی مصوب در جنگ ایران نداشته باشد، مخالفت خواهند کرد. آنها قصد داشتند این مطالبه را به لایحه تأمین مالی دولت پیوند بزنند.
-‏
-‏▪️نقطه عطف ماجرا، تغییر موضع بخشی از جمهوری‌خواهان بود. در ۲۳ نوامبر، سناتور سوزان کالینز، رئیس کمیته تخصیص بودجه سنا، از امکان توافق با دموکرات‌ها برای محدودکردن منابع مالی جنگ ایران سخن گفت. پیشنهاد جمهوری‌خواهان این بود که در مقابل پذیرش محدودیت‌هایی بر تأمین مالی عملیات جنگی، بودجه‌ای برای بازسازی ذخایر مهمات و تجهیزات مصرف‌شده ارتش آمریکا اختصاص یابد. به این ترتیب، یک معامله احتمالی شکل گرفت: دموکرات‌ها محدودیت جنگ را به دست بیاورند و جمهوری‌خواهان منابع بیشتری برای بازسازی توان نظامی آمریکا تأمین کنند.
-‏
-‏▪️در اول دسامبر (۱۰ آذر)، این مطالبه شکل قانونی مشخصی پیدا کرد. سناتور تامی داکورث، تیم کین و جف مرکلی متن پیشنهادی خود را برای الحاق به لایحه بودجه منتشر کردند. بر اساس آن، پنتاگون نمی‌تواند بدون مجوز کنگره از اعتبارات جدید، منابع مالی قبلی یا بودجه منتقل‌شده از سایر دستگاه‌ها برای استفاده از نیروی نظامی علیه ایران استفاده کند. این محدودیت حتی محاصره دریایی ایران را نیز در بر می‌گیرد. دفاع از نیروهای آمریکایی، فعالیت‌های اطلاعاتی، تخلیه شهروندان و برخی حمایت‌های غیرعملیاتی از متحدان از جمله استثناهای طرح هستند. همچنین وزارت دفاع باید هر ۴۵ روز گزارشی درباره مصرف مهمات، خسارات تجهیزات و تأثیر جنگ بر آمادگی نظامی آمریکا به کنگره ارائه کند.
-‏
-‏▪️این پیشنهاد به‌تدریج حمایت طیف گسترده‌تری از دموکرات‌ها، از جمله الیزابت وارن و چند سناتور دیگر را جلب کرد. با این حال، اختلاف اصلی همچنان بر سر دامنه محدودیت‌ها باقی ماند. در سوم دسامبر (۱۲ آذر) مشخص شد که جمهوری‌خواهان با اصل محدودکردن تأمین مالی عملیات تهاجمی تا حدی همراهی دارند، اما با گنجاندن محاصره دریایی در این محدودیت مخالفند. از نگاه آنها، توافق نباید ابزار فشار دریایی آمریکا علیه ایران را از بین ببرد.
-‏
-‏▪️اکنون دو موضوع به یکدیگر گره خورده‌اند: محدودیت جنگ و تصویب بودجه دولت. اعتبار بودجه فعلی در ۱۱ دسامبر (۲۰ آذر) به پایان می‌رسد و رهبران سنا در حال مذاکره درباره تمدید موقت آن، احتمالاً تا مارس ۲۰۲۷، هستند. جمهوری‌خواهان در کنار این تمدید به دنبال تأمین بودجه تکمیلی پنتاگون و بازسازی ذخایر مهمات نیز هستند. هنوز متن نهایی توافق منتشر نشده و سرنوشت پیشنهاد دموکرات‌ها برای توقف بودجه عملیات نظامی علیه ایران، به‌ویژه درباره محاصره دریایی، مشخص نیست.
-‏
-‏#اختصاصی_امریکانا
-‏🆔 @Americana_ir
-12:01
-1405/09/14
-
-
-
-
-src :@KayhanLondonChannel
-[عکس]
-‏‌‏ ‏
-‏⁠ آمریکا، بریتانیا، آلمان و فرانسه در شورای امنیت حملات رژیم ایران و حوثی‌ها به کشتی‌ها را محکوم کردند
-‏ 
-‏-جمهوری اسلامی ایران پنجشنبه ۱۲ آذر (۳ دسامبر ۲۰۲۶) در نشست شورای امنیت سازمان ملل به تلاش برای «محاصره تنگه هرمز»، «به خطر انداختن جان دریانوردان غیرنظامی» و «ایجاد اختلال بی‌سابقه در تامین انرژی و کالاهای ضروری جهان» متهم شد.
-‏ 
-‏-نماینده بریتانیا در شورای امنیت گفت که کشورش حملات بی‌ملاحظه علیه دریانوردان غیرنظامی و زیرساخت‌های دریایی را محکوم می‌کند.
-‏ 
-‏-نماینده جمهوری اسلامی در سازمان ملل مدعی شد: «اقدامات ایران ماهیتی دفاعی و قانونی دارند».
-‏ 
-‏https://kayhan.london/2026/12/04/413996/
-11:58
 1405/09/14
