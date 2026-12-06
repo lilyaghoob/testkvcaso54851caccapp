@@ -1,10 +1,112 @@
+src :@mamlekate
+‏گوگل دیپ‌مایند برای مقالات علمی «کامپایلر» ساخته و متن‌باز منتشر کرده. اسمش formal-papers ئه و کارش اینه که اثبات‌های ریاضیِ مقالات علمی واقعی رو به زبان Lean 4 ترجمه می‌کنه؛ زبانی که مثل یک کامپایلر سخت‌گیر عمل می‌کنه و تا تک‌تک گام‌های منطقی یک مقاله رو تایید نکنه، اجازه عبور نمی‌ده. 
+‏
+‏این پروژه از چند لحاظ برای دانشجوها مفیده:
+‏
+‏۱. خداحافظی با ابهام در یادگیری اثبات‌ها: در کدهای Lean هیچ پرش ذهنی و هیچ «به‌وضوح»ی وجود ندارد. اگر دانشجوی رشته‌های علوم پایه یا مهندسی هستید، با بررسی این کدها می‌تونید تمام جزئیات و فرض‌های پنهانی را که معمولاً در مقالات جا می‌افتند، خط‌به‌خط ببینید و عمیق بفهمید.
+‏
+‏۲. یادگیری عملیِ ترکیب «کدنویسی و ریاضی»: این ریپو یک آزمایشگاه واقعی برای یادگیری «راستی‌آزمایی صوری» (Formal Verification) است؛ به جای تمرین روی مثال‌های ساده کلاسی، می‌بینید چطور قضیه‌های سنگین پژوهشی به کد تبدیل می‌شوند.
+‏
+‏۳. برگ برنده برای رزومه، پژوهش و اپلای: ترکیب هوش مصنوعی و اثبات ماشینی، یکی از داغ‌ترین مرزهای تحقیقاتی دنیا برای حل مشکل «توهم #هوش_مصنوعی» است. آشنایی با Lean و تحلیل یا مشارکت در چنین پروژه‌هایی، وزن جدی به رزومه تحقیقاتی شما می‌دهد.
+‏
+‏۴. ایده‌ای ناب برای پروژه درسی و پایان‌نامه: می‌توانید با الگو گرفتن از ساختار این ریپو، بخشی از یک مقاله مرتبط با رشته خودتان را رسمی‌سازی (Formalize) کنید؛ موضوعی که هم جدید است و هم خروجی کاملاً قابل‌دفاع دارد.
+‏
+‏اگه علاقه دارید ببینید نسل بعدی پژوهش‌های علمی چطور نوشته و کامپایل میشن، این ریپو رو استفاده کنید و یاد بگیرید:
+‏
+‏https://github.com/google-deepmind/formal-papers
+01:11
+1405/09/16
+
+
+
+
+src :@Middle_East_Spectator
+[عکس]
+‏CENTCOM claims that the U.S. F-16 fighter jet which was shot down yesterday was a result of a friendly fire incident with another F-16.
+01:10
+1405/09/16
+
+
+
+
+src :@samueltarikh
+[عکس]
+‏⭕️عباس چرچیل :
+‏
+‏معمولا جنگ‌ها با مذاکره تمام می شود، ‌ولی همۀ مذاکرات ما با آمریکا به جنگ منتهی شده است؛ این واقعاً موضوعی است که آمریکا باید از آن شرمنده باشد.
+01:09
+1405/09/16
+
+
+
+
+src :@Middle_East_Spectator
+[عکس]
+‏CENTCOM claims that the U.S. F-16 fighter jet which was shot down yesterday was a result of a friendly fire incident with another F-16.
+01:09
+1405/09/16
+
+
+
+
+src :@thewarreporter
+‏🇱🇧🇱🇧 — Lebanese MP Hussein al-Hajj Hassan, a member of Hezbollah's Loyalty to The Resistance Bloc: 
+‏
+‏"Be prepared for an escalation of protests in the streets if the authorities continue with their measures".
+‏
+‏@TheWarReporter
+01:08
+1405/09/16
+
+
+
+
+src :@MilitarryWorld
+[عکس]
+‏⚡️ هیجان فوتبال رو با پیش‌بینی در یک پلتفرم حرفه ای جهانی چند برابر کن 
+‏
+‏☑️دیدار حساس آرسنال و تاتنهام را در ریتزوبت پیش‌بینی کنید 
+‏
+‏1️⃣ضرایب رقابتی با سایت های جهانی
+‏2️⃣داشتن گواهی نامه های معتبر اروپایی ریتزوبت 
+‏3️⃣ 100% بونوس اولین واریز 
+‏4️⃣ هدیه پروموکد هفتگی
+‏
+‏💳  درگاه کارت فعال برای کاربران ایرانی 
+‏
+‏🚀همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
+‏
+‏📲اپلیکیشن موبایل برای اندروید
+‏
+‏🌐 https://RitzoBet.com
+‏
+‏پشتیبان فارسی سایت ریتزوبت 👇🅰15
+‏⚡️@RitzoBetsupports
+01:08
+1405/09/16
+
+
+
+
+src :@MilitarryWorld
+[فایل]
+‏📲 اپلیکیشن اندروید سایت ریتزوبت 🔥
+‏
+‏🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 🤑
+‏#شرطبندی
+‏♦️ آموزش شارژ حساب با کریپتو
+‏♦️ آموزش شارژ حساب  ریالی در ریتزوبت
+01:08
+1405/09/16
+
+
+
+
 src :@GeoPWatch
 [عکس]
 ‏⚡️🇻🇦🇵🇸🇮🇱 – Pope Leo XIV has called for an "adequate and urgent" humanitarian response due to the floods that have struck the Gaza Strip in recent days.
 ‏
 ‏His calling comes as Israeli authorities and protesters continue to block the entrance of aid to the Strip, and days after Israeli extremists burnt down two churches in the West Bank.
-‏
-‏@GeoPWatch
 01:07
 1405/09/16
 
@@ -61,17 +163,6 @@ src :@thewarreporter
 [عکس]
 ‏🇺🇸🇮🇷 — A U.S. F-16 crashed near the Strait of Hormuz on Friday, with its pilot rescued by a Saronic Corsair drone boat.   The cause of the crash remains unknown, but the Pentagon suspects the aircraft was downed by an Iranian surface-to-air missile.  — The…
 01:02
-1405/09/16
-
-
-
-
-src :@MilitarryWorld
-[عکس]
-‏⭕️سنتکام رسماً تأیید کرد که اف ۱۶ آمریکایی توسط آتش خودی سرنگون شده است‌.
-‏
-‏@MilitarryWorld | Maverick
-01:01
 1405/09/16
 
 
@@ -1565,14 +1656,6 @@ src :@Shin_Persian
 
 
 
-src :@wfwitness
-‏⚡️🇱🇧🇱🇧🇱🇧 Footage from Hazmieh bridge in Beirut shows Hezbollah demonstrators lighting fireworks towards security forces.  Following this event the Lebanese Army sent reinforcements to the area.  @wfwitness  💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook…
-23:00
-1405/09/15
-
-
-
-
 src :@samueltarikh
 ‏🚨دولت گادی آیزنکوت در چند روز آینده به کنست (پارلمان اسرائیل) ارائه خواهد شد تا مورد رای‌گیری قرار گیرد.
 22:59
@@ -2666,18 +2749,6 @@ src :@rus_cosmos
 
 
 
-src :@MilitarryWorld
-‏🔴وزیر امور خارجه ایران:
-‏
-‏ما یک پیشنهاد منطقی برای باز کردن تنگه هرمز و آغاز مذاکرات ارائه کرده‌ایم، و اکنون توپ در زمین واشنگتن است.
-‏
-‏@MilitarryWorld | Parsa
-21:09
-1405/09/15
-
-
-
-
 src :@Farsi_Iranwire
 [عکس]
 ‏عباس عراقچی، وزیر امور خارجه جمهوری اسلامی، روز یکشنبه ۱۵ آذر در حاشیه بیست‌وچهارمین مجمع جهانی دوحه با شماری از مقام‌های سیاسی و دیپلماتیک شرکت‌کننده در این اجلاس دیدار کرد. هم‌زمان، هاکان فیدان، وزیر خارجه ترکیه، با اشاره به بن‌بست نسبی مذاکرات تهران و واشنگتن، از رایزنی آنکارا با کشورهای منطقه برای رفع موانع گفت‌وگوها خبر داد.
@@ -2802,16 +2873,6 @@ src :@GeoPWatch
 ‏
 ‏*PAID PROMOTION*
 20:52
-1405/09/15
-
-
-
-
-src :@MilitarryWorld
-‏🔴نیروی دریایی سپاه پاسداران مدعی است پس از ورود یک پهپاد شناسایی آمریکایی MQM-170 به منطقه جنوب جزیره قشم، آن را به‌صورت الکترونیکی به کنترل خود درآورده و با ایمنی فرود آورده است.
-‏
-‏@MilitarryWorld | Parsa
-20:49
 1405/09/15
 
 
@@ -3492,17 +3553,6 @@ src :@Americana_ir
 
 
 
-src :@Middle_East_Spectator
-[عکس]
-‏— 🇺🇸/🇮🇷 NEW: The flow of oil through the Strait of Hormuz has further decreased to only 5 million barrels per day, compared to 21 million barrels per day before the war
-‏
-‏@Middle_East_Spectator
-18:25
-1405/09/15
-
-
-
-
 src :@GeoPWatch
 ‏🇮🇷❌🇺🇸 - Fighter Jet activity heard over Qeshm, Hormozgan Province, Iran.
 ‏
@@ -3569,20 +3619,6 @@ src :@RASTAKHIZ_PERSIAN
 ‏
 ‏@RedLionCorps
 18:11
-1405/09/15
-
-
-
-
-src :@Middle_East_Spectator
-‏MES Groupchats:
-‏
-‏https://t.me/+OVfkRB3n3iUxN2M0 (men)
-‏
-‏https://t.me/+LhbQ4ZFRVkgwNDU0 (women)
-‏
-‏Only active people will be allowed, you will be automatically removed if you haven’t talked in 10 days so we can form a community & have discussions.
-18:10
 1405/09/15
 
 
@@ -4132,14 +4168,6 @@ src :@didarnews1
 
 src :@Mena_Live
 ‏🇵🇸 ⛓️‍💥  |  BREAK THE SIEGE CAMPAIGN: Results after the 4th round of donations.  The Break the Siege campaign has successfully got a 4th donation batch out by Ahlulhaqq and people who donated through it.  We successfully managed to distribute money to a number…
-16:38
-1405/09/15
-
-
-
-
-src :@samueltarikh
-‏پنجمین نفتکش نیز در بندر فجیره مورد اصابت موشک ایرانی قرار گرفت، لحظاتی پیش سازمان عملیات تجارت دریایی بریتانیا از حمله موشکی جدید ایران به یک نفتکش در بندر فجیره، امارات متحده عربی خبر داد.
 16:38
 1405/09/15
 
@@ -5440,24 +5468,4 @@ src :@Mena_Live
 ‏
 ‏Not in one of those countries? Please share this post.
 02:19
-1405/09/15
-
-
-
-
-src :@BellumActaNews
-[عکس]
-‏🇺🇸❌🏴⚰️ — A US military firing squad has executed Nidal Hasan, the Islamist Terrorist who shot dead 13 unarmed US military personnel at the Fort Hood army base in Texas in 2009, in accordance with Uniform Code of Military Justice and Army Regulations
-‏
-‏➡️ Hasan, a former army psychiatrist who also injured more than 30 others in the attack, is the first person to be executed by the US military since 1961.
-‏
-‏🫡 The firing squad consisted of 14 Soldiers – four live firing squad members, nine blank firing squad members, and one officer in charge – and included one female. Firing squad members volunteered to serve in this capacity. 
-‏
-‏🔫 Each firing squad member was equipped with a M110 SASS Knights Armaments 20” rifle, carrying 7.62 x 51mm 110 grain frangible round.
-‏
-‏➖➖➖➖➖➖
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom
-‏➖➖➖➖➖➖
-‏⚔️ @BellumActaNews
-01:08
 1405/09/15
