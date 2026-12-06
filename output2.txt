@@ -1,5 +1,55 @@
+src :@samueltarikh
+[عکس]
+‏⭕️سنتکام:
+‏
+‏ناو آبی خاکی ماکین آیلند وارد منطقه شد
+18:49
+1405/09/15
+
+
+
+
+src :@defence_news
+[عکس]
+‏خبرنگار فاکس نیوز گزارش کرده است که نیروی هوایی آمریکا در حال بررسی این موضوع است که آیا یک فروند جنگنده آمریکایی F-16 در نتیجه «آتش خودی» سرنگون شده است یا خیر.  فاکس نیوز گزارش کرده که این جنگنده به همراه یک جنگنده دیگر، در نزدیکی تنگه هرمز پرواز می‌کرده،…
+18:49
+1405/09/15
+
+
+
+
+src :@Shin_Persian
+‏Shin ✓ @hey_itsmyturn
+‏
+‏Missile launch from near Hara Forest, Jask
+‏
+‏18:46 Local time / 1516Z
+‏Hormozgan Province, Iran
+‏
+‏[Delayed Post via FromIran · 120-second delay]
+‏https://fromiran.sh1n.org/incidents/RfyDqHikESVGw3ORB0Lyuxf0
+‏
+‏ترجمه خودکار فارسی
+‏
+‏پرتاب موشک از نزدیکی جنگل حرا، جاسک
+‏
+‏۱۸:۴۶ به وقت محلی / 1516Z (۱۸:۴۶ به وقت تهران)
+‏استان هرمزگان، ایران
+‏
+‏[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
+‏https://fromiran.sh1n.org/incidents/RfyDqHikESVGw3ORB0Lyuxf0
+‏
+‏𝕏  ·  @shin_persian
+18:48
+1405/09/15
+
+
+
+
 src :@WAR_ROOM_NEWS
 ‏حوثی ها طی حمله پهپادی برج الفیصلیه در شهر ریاض عربستان را هدف قرار دادند
+‏
+‏🆔@WAR_ROOM_NEWS
 18:46
 1405/09/15
 
@@ -155,7 +205,8 @@ src :@wfwitness
 
 src :@WAR_ROOM_NEWS
 [عکس]
-‏فرماندهی نیروی مشترک مرکزی (سنتکام) اعلام نمود که گروه تهاجمی آبی‌خاکی «ماکین آیلند» و یگان سیزدهم تفنگداران دریایی، در راستای استقرار از پیش برنامه‌ریزی‌شده، وارد حوزه مسئولیت این فرماندهی گردیده‌اند.
+‏🔴سنتکام اعلام کرد که گروه تهاجمی آبی‌خاکی ماکین آیلند و یگان سیزدهم تفنگداران دریایی، در راستای استقرار از پیش برنامه‌ریزی‌شده، وارد حوزه مسئولیت این فرماندهی شدند
+‏🆔@WAR_ROOM_NEWS
 18:33
 1405/09/15
 
@@ -3166,21 +3217,6 @@ src :@defence_news
 
 
 
-src :@Indypersian
-[عکس]
-‏♦️روابط عمومی ارتش جمهوری اسلامی، روز یکشنبه ۱۵ آذر ماه اعلام کرد یک نفتکش پس از ورود به «محدودهٔ ممنوعه در شرق تنگهٔ هرمز» با مین دریایی برخورد کرده و دچار آتش‌سوزی شده است.
-‏
-‏در اطلاعیهٔ ارتش آمده است این نفتکش با خاموش کردن سامانه‌های رهگیری و شناسایی و بی‌اعتنایی به اخطارهای صادرشده، وارد «محدودهٔ ممنوعه» شده بود.
-‏
-‏نیروی دریایی ارتش در این بیانیه، کشتی‌های حاضر در محدود خلیج فارس را تهدید کرد: ؟«مسئولیت پیامدهای هرگونه اقدام خارج از چارچوب‌های تعیین‌شده بر عهدهٔ عوامل و متصدیان شناورهای متخلف است.»
-‏ 
-‏@indypersian
-13:39
-1405/09/15
-
-
-
-
 src :@Farsi_Iranwire
 [عکس]
 ‏«معصومه امامی خورشیدی»، زن ۴۰ ساله و مادر سه فرزند، شنبه ۱۴ آذر ۱۴۰۵ در روستای «خورشید» از توابع شهرستان نکا در مازندران با ضربات چاقو توسط همسرش کشته شد. پدر معصومه نیز هنگام میانجی‌گری با ضربات چاقو به‌شدت مجروح شد. فرمانده انتظامی نکا از بازداشت همسر این زن به اتهام قتل خبر داد.
@@ -4682,32 +4718,6 @@ src :@didarnews1
 
 
 
-src :@Shin_Persian
-‏Shin ✓ @hey_itsmyturn
-‏
-‏00:15 Local time / 2045Z
-‏2 missiles launched from Taherui, Sirik, toward the strait. An explosion was heard at the same time.
-‏Hormozgan Province, Iran
-‏
-‏[Delayed Post via FromIran · 120-second delay]
-‏https://fromiran.sh1n.org/incidents/9Lu2c4cu3FISkIy8rcKCRTjk
-‏
-‏ترجمه خودکار فارسی
-‏
-‏۰۰:۱۵ به وقت محلی / 2045Z (۰۰:۱۵ به وقت تهران)
-‏۲ موشک از طاهروی، سیریک، به سمت تنگه شلیک شد. هم‌زمان صدای انفجاری شنیده شد.
-‏استان هرمزگان، ایران
-‏
-‏[ارسال با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
-‏https://fromiran.sh1n.org/incidents/9Lu2c4cu3FISkIy8rcKCRTjk
-‏
-‏𝕏  ·  @shin_persian
-00:18
-1405/09/15
-
-
-
-
 src :@Middle_East_Spectator
 [عکس]
 ‏—❗️🇱🇧/🇮🇷 NEW: Lebanon’s Prime Minister, Nawaf Salam, and the Minister of Justice, Adel Nassar, have officially signed the decree to refer the Hezbollah explosives case to the Judicial Council
@@ -5380,15 +5390,4 @@ src :@Americana_ir
 ‏🔗 لینک منبع 
 ‏🆔 @Americana_ir
 18:56
-1405/09/14
-
-
-
-
-src :@Mena_Live
-[عکس]
-‏President Ahmed al-Sharaa met with Russian Foreign Minister Sergey Lavrov.
-‏
-‏@Mena_Live
-18:49
 1405/09/14
