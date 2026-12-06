@@ -1,3 +1,39 @@
+src :@wfwitness
+[ویدئو]
+‏⚡️🇮🇷🇮🇷🇺🇸 The IRGC says its Aerospace Force has captured a US MQM-170 reconnaissance drone over southern Qeshm Island, bringing it under control and seizing it.  @wfwitness  💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
+01:15
+1405/09/16
+
+
+
+
+src :@wfwitness
+[عکس]
+‏⚡️🇴🇲🇺🇸 UKMTO says an LPG tanker was involved in a maritime security incident with military forces off Sohar, Oman, this afternoon. No casualties have been reported, and the damage is not yet known.
+‏
+‏The report appears to refer to the US strike that disabled the tanker M/T Fogas in the Gulf of Oman earlier today.
+‏
+‏@wfwitness
+01:12
+1405/09/16
+
+
+
+
+src :@intelslava
+‏🇪🇺🇺🇦🇷🇺⚡️ — The European Union is working on a mechanism for lifting the anti-Russian sanctions as part of the Ukraine crisis settlement talks but so far EU countries have not enrolled the United States’ support on this matter, Politico Europe said, citing sources.
+‏
+‏According to Politico, Europe is working on “the protocols for gradually lifting sanctions on Russia in exchange for compliance with a peace deal.” At the same time, “Brussels officials are drafting a new regime to include the power to reimpose sanctions immediately in response to any violations.”
+‏
+‏However, the European Union intends to “keep sanctions in place until the war is over.”
+‏
+‏@IntelSlava
+01:12
+1405/09/16
+
+
+
+
 src :@mamlekate
 ‏گوگل دیپ‌مایند برای مقالات علمی «کامپایلر» ساخته و متن‌باز منتشر کرده. اسمش formal-papers ئه و کارش اینه که اثبات‌های ریاضیِ مقالات علمی واقعی رو به زبان Lean 4 ترجمه می‌کنه؛ زبانی که مثل یک کامپایلر سخت‌گیر عمل می‌کنه و تا تک‌تک گام‌های منطقی یک مقاله رو تایید نکنه، اجازه عبور نمی‌ده. 
 ‏
@@ -7,9 +43,9 @@ src :@mamlekate
 ‏
 ‏۲. یادگیری عملیِ ترکیب «کدنویسی و ریاضی»: این ریپو یک آزمایشگاه واقعی برای یادگیری «راستی‌آزمایی صوری» (Formal Verification) است؛ به جای تمرین روی مثال‌های ساده کلاسی، می‌بینید چطور قضیه‌های سنگین پژوهشی به کد تبدیل می‌شوند.
 ‏
-‏۳. برگ برنده برای رزومه، پژوهش و اپلای: ترکیب هوش مصنوعی و اثبات ماشینی، یکی از داغ‌ترین مرزهای تحقیقاتی دنیا برای حل مشکل «توهم #هوش_مصنوعی» است. آشنایی با Lean و تحلیل یا مشارکت در چنین پروژه‌هایی، وزن جدی به رزومه تحقیقاتی شما می‌دهد.
+‏۳. برگ برنده برای رزومه، پژوهش و اپلای: ترکیب هوش مصنوعی و اثبات ماشینی، یکی از داغ‌ترین مرزهای تحقیقاتی دنیا برای حل مشکل «توهم #هوش_مصنوعی» است. آشنایی با Lean و تحلیل یا مشارکت در چنین پروژه‌هایی، وزن جدی به رزومه تحقیقاتی شما میده.
 ‏
-‏۴. ایده‌ای ناب برای پروژه درسی و پایان‌نامه: می‌توانید با الگو گرفتن از ساختار این ریپو، بخشی از یک مقاله مرتبط با رشته خودتان را رسمی‌سازی (Formalize) کنید؛ موضوعی که هم جدید است و هم خروجی کاملاً قابل‌دفاع دارد.
+‏۴. ایده‌ای ناب برای پروژه درسی و پایان‌نامه: می‌توانید با الگو گرفتن از ساختار این ریپو، بخشی از یک مقاله مرتبط با رشته خودتان را رسمی‌سازی (Formalize) کنید؛ موضوعی که هم جدیده و هم خروجی کاملاً قابل‌دفاع دارد.
 ‏
 ‏اگه علاقه دارید ببینید نسل بعدی پژوهش‌های علمی چطور نوشته و کامپایل میشن، این ریپو رو استفاده کنید و یاد بگیرید:
 ‏
@@ -565,23 +601,6 @@ src :@wfwitness
 src :@samueltarikh
 ‏⭕️توییت جدید آیزنکوت :
 00:25
-1405/09/16
-
-
-
-
-src :@Indypersian
-[عکس]
-‏♦️تارنمای اماراتی «ارم‌نیوز» روز یکشنبه ۱۵ آذر به نقل از منابع دیپلماتیک مدعی شد که جمهوری اسلامی از طریق تماس با مقام‌های بریتانیایی، آمادگی خود را برای آغاز دور تازه مذاکرات با ایالات متحده درباره برنامه هسته‌ای و کاهش سطح غنی‌سازی اورانیوم اعلام کرده است.
-‏
-‏بر اساس این گزارش، پیشنهاد تهران با یک شرط اساسی همراه است: ذخایر اورانیوم غنی‌شده ایران نباید به خارج از کشور منتقل شود و باید در داخل ایران باقی بماند، با این حال، تهران آمادگی دارد نگهداری این ذخایر تحت سازوکار نظارتی آژانس بین‌المللی انرژی اتمی انجام شود.
-‏
-‏منابع دیپلماتیک مورد استناد ارم‌نیوز می‌گویند ایران برای ورود به مرحله مذاکرات هسته‌ای، خواستار دریافت تضمین‌هایی در چارچوب یک توافق اولیه است. این شروط شامل موارد زیر عنوان شده‌اند:
-‏رفع محاصره دریایی و محدودیت‌های اعمال‌شده علیه ایران، لغو تحریم‌های نفتی و محدودیت‌های مربوط به انتقال پول، دریافت تضمین برای جلوگیری از تکرار حمله نظامی علیه ایران و آزادسازی کامل دارایی‌های بلوکه‌شده ایران در چارچوب توافق نهایی.
-‏
-‏بر اساس این گزارش، طرف بریتانیایی خواستار آن شده است که ایران پیش از ارائه پیشنهاد نهایی به واشنگتن، در نشست‌هایی با آژانس بین‌المللی انرژی اتمی شرکت کند تا امکان‌پذیری نظارت بر ذخایر اورانیوم غنی‌شده در داخل ایران بررسی شود. 
-‏@indypersian
-00:24
 1405/09/16
 
 
@@ -1199,15 +1218,6 @@ src :@wfwitness
 src :@OSINTWarfare
 ‏🇾🇪🇸🇦⚡️ — Ansar Allah (Houthis) targeted Al Faisaliah Tower in Riyadh with a drone earlier, causing damage to the building and sparking fires that were later extinguished.  A day before the attack, the Houthis had threatened to target the tower in retaliation…
 23:27
-1405/09/15
-
-
-
-
-src :@wfwitness
-[عکس]
-‏⚡️🇮🇷🇮🇷🇺🇸 The IRGC Navy claims an oil tanker exploded and caught fire after hitting a naval mine in the eastern Strait of Hormuz while trying to pass through an "unauthorized" southern route.  According to the IRGC, the tanker had switched off its radar and…
-23:26
 1405/09/15
 
 
@@ -2844,6 +2854,30 @@ src :@GeoPWatch
 
 
 
+src :@Indypersian
+[عکس]
+‏♦️عباس عراقچی، وزیر امور خارجه جمهوری اسلامی، روز یکشنبه ۱۵ آذر در حاشیه بیست‌وچهارمین مجمع جهانی دوحه، مجموعه‌ای از دیدارهای دوجانبه با مقام‌های سیاسی و دیپلماتیک شرکت‌کننده در این اجلاس انجام داد.
+‏
+‏عراقچی در این دیدارها با اسپن بارت ایده، وزیر امور خارجه نروژ، هاکان فیدان، وزیر امور خارجه ترکیه و شیخ محمد بن عبدالرحمن آل ثانی، نخست‌وزیر و وزیر امور خارجه قطر گفت‌وگو کرد.
+‏
+‏او همچنین با هلگا اشمیت، رئیس هیئت‌مدیره مؤسسه اروپایی صلح و نایب‌رئیس شورای بنیاد کنفرانس امنیتی مونیخ و کارل بیلت، رئیس مشترک شورای روابط خارجی اروپا، دیدار داشت.
+‏
+‏در دیدار با وزیر خارجه ترکیه، روابط دوجانبه و تحولات منطقه‌ای و بین‌المللی، از جمله وضعیت فلسطین، غزه، کرانه باختری و لبنان مورد بحث قرار گرفت. عراقچی بر ضرورت تأمین امنیت منطقه از طریق همکاری کشورهای منطقه و تقویت اعتماد متقابل تأکید کرد.
+‏
+‏در دیدار با نخست‌وزیر و وزیر خارجه قطر نیز دو طرف درباره روابط دوجانبه و آخرین تلاش‌های دیپلماتیک برای جلوگیری از تشدید تنش در منطقه گفت‌وگو کردند. عراقچی با اشاره به نقش مجمع دوحه در تسهیل گفت‌وگوهای بین‌المللی، خواستار همکاری کشورهای منطقه برای ایجاد امنیت بر پایه احترام و منافع متقابل شد.
+‏
+‏در گفت‌وگو با اسپن بارت ایده، روابط ایران و نروژ و تحولات بین‌المللی بررسی شد. عراقچی در این دیدار از اقدامات آمریکا در خلیج فارس و تنگه هرمز انتقاد کرد.
+‏
+‏وزارت امور خارجه درباره دیدارهای عراقچی با هلگا اشمیت و کارل بیلت نیز خبر و تصاویر منتشر کرده، اما جزئیات موضوعات مطرح‌شده در این دو ملاقات را اعلام نکرده است.
+‏
+‏مجمع دوحه در روزهای ۱۴ و ۱۵ آذر با شعار «بازتعریف اعتماد در سطح جهانی» برگزار شد. 
+‏@indypersian
+20:53
+1405/09/15
+
+
+
+
 src :@intelslava
 ‏🇾🇪🇸🇦⚡️ — The Houthis have claimed to have attacked the Faisal skyscraper in Riyadh with a drone, causing "significant damage" to the building.
 ‏
@@ -2873,19 +2907,6 @@ src :@GeoPWatch
 ‏
 ‏*PAID PROMOTION*
 20:52
-1405/09/15
-
-
-
-
-src :@intelslava
-[عکس]
-‏🇷🇺🇺🇦⚡️ — Condition of the Kupyansk area, as seen from a drone.
-‏
-‏@Intelslava
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom
-20:49
 1405/09/15
 
 
@@ -3269,15 +3290,6 @@ src :@Middle_East_Spectator
 ‏
 ‏@Middle_East_Spectator
 19:39
-1405/09/15
-
-
-
-
-src :@Middle_East_Spectator
-[عکس]
-‏—❗️🇸🇦/🇾🇪 NEW: In response to Saudi airstrikes in Sanaa, the Yemeni Armed Forces announce they will strike the Faisaliyah Tower and ARAMCO Headquarters in the King Abdullah Financial Center, both located in the capital Riyadh  @Middle_East_Spectator
-19:37
 1405/09/15
 
 
