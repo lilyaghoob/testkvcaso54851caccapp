@@ -1,3 +1,54 @@
+src :@bricsnews
+[ویدئو]
+‏JUST IN: BBC journalists successfully create a real bomb using instructions from AI chatbots.
+‏
+‏@BRICSNews
+03:06
+1405/09/17
+
+
+
+
+src :@GeoPWatch
+[عکس]
+‏🇧🇪🇷🇺 The Russian Navy's Project 22350 frigate Admiral Gorshkov is seen in the sights of the Belgian Navy's P902 Pollux patrol vessel in the North Sea, having transited the English Channel.
+‏
+‏The frigate is escorting a convoy of cargo ships comprising LADY R, LADY D and MAIA-1, which is returning from the Mediterranean after failing to unload its cargo in Africa. The failed attempt came after Ukrainian naval drone strikes targeted the Russian Navy's Project 20380 corvette Mercury (734) and the cargo vessel Angara in Benghazi.
+03:03
+1405/09/17
+
+
+
+
+src :@GeoPWatch
+[عکس]
+‏🇺🇸❌🇮🇷 - 4 fresh USAF Aerial Refueling Tankers are airborne. 2 from Ben Gurion Airport, Israel and 2 from Al Udeid AB, Qatar.  @GeoPWatch
+03:03
+1405/09/17
+
+
+
+
+src :@rnintel
+‏🏳️⚡- BREAKING: Several explosions in Zaranj, capital of the Nimruz region, western Afghanistan, along Iran's border.
+03:02
+1405/09/17
+
+
+
+
+src :@thewarreporter
+‏🇺🇸🇮🇱🇮🇷 — U.S. President Trump refused to take Israeli PM Netanyahu's call last week and has no immediate plans to resume military action against Iran, despite Netanyahu's push for renewed fighting.
+‏
+‏"It sounds as though Netanyahu is trying to cook up a war," a senior Trump adviser said.
+‏
+‏— Israeli Channel 12 | @TheWarReporter
+03:02
+1405/09/17
+
+
+
+
 src :@wfwitness
 [عکس]
 ‏⚡️🇺🇸🇺🇸🇺🇦🇪🇺 WSJ: U.S. Secretary of War Hegseth drafted a memo to suspend all military support to Ukraine and withdraw thousands of American troops from Europe if Congress fails to reach a government spending agreement. 
@@ -1796,14 +1847,6 @@ src :@Americana_ir
 
 
 
-src :@GeoPWatch
-‏🇺🇸❌🇮🇷 - Locals report 3 missile launches from Jask, Hormozgan Province, Iran.
-23:20
-1405/09/16
-
-
-
-
 src :@KayhanLondonChannel
 [عکس]
 ‏‌‌‌‏ ‌‌‌‌‌‌‌‌‏ ‌‏ ‏
@@ -2815,16 +2858,6 @@ src :@WAR_ROOM_NEWS
 
 
 
-src :@GeoPWatch
-‏🇺🇸❌🇮🇷 - Explosions in Jask, Hormozgan Province, Iran. Locals report violent shaking of their windows and walls.
-‏
-‏@GeoPWatch
-21:19
-1405/09/16
-
-
-
-
 src :@naya_foriraq
 [عکس]
 ‏🇮🇷🔻الحرس الثوري: 
@@ -2835,14 +2868,6 @@ src :@naya_foriraq
 ‏هذه السفن الثلاث، التي كانت تحظى بحماية جوية من قبل مقاتلات الجيش الأمريكي، وكانت تحاول عبور مسار جنوبي مزيف وغير قانوني في مضيق هرمز، بعد وقوع الانفجار والحريق، توقفت عن المضي قدمًا وتركت في المياه في هذه المنطقة.
 ‏https://t.me/naya_foriraq
 21:17
-1405/09/16
-
-
-
-
-src :@GeoPWatch
-‏🇺🇸❌🇮🇷 - 5 USAF Aerial Refueling Tankers are airborne over the region.
-21:16
 1405/09/16
 
 
@@ -2942,19 +2967,6 @@ src :@didarnews1
 
 
 
-src :@GeoPWatch
-[عکس]
-‏🇮🇷📞🇷🇺 – Iranian Foreign Minister Seyed Abbas Araghchi and his Russian counterpart, Sergey Lavrov, spoke on the phone to "discuss the latest international and regional developments, with a focus on developments concerning Iran." 
-‏
-‏Moscow expressed its support for a diplomatic solution to the conflict.
-‏
-‏@GeoPWatch
-21:09
-1405/09/16
-
-
-
-
 src :@mamlekate
 ‏📝 آمریکا هشت نفتکش مرتبط با جمهوری اسلامی شامل یک شناور شبکه شمخانی را از فهرست تحریم‌ها خارج کرد
 ‏
@@ -2983,32 +2995,12 @@ src :@guard_warriors
 
 
 
-src :@GeoPWatch
-‏⚡️🇮🇱 – According to the same outlet, Eisenkot "rushed to announce "I succeeded" in order to prevent the possibility of a joint Israeli-American attack on Iran before the formation of the government", citing former Minister of Defence Yoav Gallant.
-‏
-‏@GeoPWatch
-21:05
-1405/09/16
-
-
-
-
 src :@defence_news
 ‏افت ۴۰ درصدی ترافیک اینترنت ایران روی کلودفلر
 ‏
 ‏🔹گزارش‌ها از کاهش ۴۰ درصدی ترافیک اینترنت ایران در شبکه کلودفلر حکایت دارند و نگرانی‌ها درباره افت کیفیت و اختلال اینترنت را افزایش داده‌اند.
 ‏
 ‏🇮🇷📝 @defence_news 📝🇮🇷
-21:04
-1405/09/16
-
-
-
-
-src :@GeoPWatch
-‏⚡️🇮🇱 – The swearing in ceremony for the new Israeli government, announced yesterday by Eisenkot, will not be held before Thursday, according to i24 News.
-‏
-‏@GeoPWatch
 21:04
 1405/09/16
 
