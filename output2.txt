@@ -1,3 +1,53 @@
+src :@OSINTWarfare
+[عکس]
+‏The Chinese FK-3000 short-range air defense (SHORAD) system, developed by the China Aerospace Science and Industry Corporation (CASIC), is on display at the 16th China International Aviation and Aerospace Exhibition in Zhuhai.
+‏
+‏The system is mounted on a Shaanxi SX2220 6×6 tactical military truck with an armored cab and combines a 30mm automatic cannon with a modular missile launcher.
+‏
+‏Its two missile launcher stations can be configured to carry up to 96 FK-3000/S miniature interceptor missiles using quad-pack canisters. These are designed to engage drones and loitering munitions at ranges of approximately 300 metres to 5–12 km. Also, the launchers can accommodate 6–12 larger FK-3000/L missiles, depending on the configuration, for engaging helicopters, fixed-wing aircraft and cruise missiles at ranges of up to 22–25 km.
+‏
+‏For close-range engagements, the system relies on its 30mm automatic cannon capable of firing programmable airburst ammunition, as well as high-explosive incendiary and armour-piercing rounds.
+‏
+‏Its sensor suite includes a multi-panel active electronically scanned array (AESA) radar providing 360-degree coverage and capable of detecting aerial targets at ranges of up to approximately 30 km. The radar is designed to track large numbers of low-altitude, slow-moving and small targets with a low radar cross-section (RCS), including small drones.
+‏
+‏The system is also equipped with an independent electro-optical/infrared (EO/IR) targeting suite comprising a daylight camera, thermal imager and laser rangefinder, allowing it to detect and track targets passively without relying on radar, including in heavily jammed environments.
+‏
+‏Depending on the configuration, the FK-3000 can also incorporate radio-frequency and microwave jamming equipment to disrupt drone navigation and command links without expending interceptor missiles.
+‏
+‏One of its more unusual features is its ability to control up to two unmanned ground vehicles (UGVs), effectively acting as robotic wingmen. Each auxiliary vehicle carries its own optical sight and up to 24 additional miniature interceptor missiles, providing additional coverage and increasing the available missile inventory by another 48 interceptors.
+04:14
+1405/09/16
+
+
+
+
+src :@IranintlTV
+[عکس]
+‏ارتش لبنان خاکریزها و موانعی را که از سوی هواداران حزب‌الله برای مسدود کردن مسیر فرودگاه بین‌المللی بیروت ایجاد شده بود، برچیده است.
+‏
+‏نواف سلام، نخست‌وزیر لبنان، در پی ادامه مسدود شدن مسیرهای اصلی بیروت از سوی هواداران حزب‌الله، بر عزم دولت برای گسترش حاکمیت خود تاکید کرد.
+‏
+‏او همچنین از نیروهای ارتش و دستگاه‌های امنیتی که در جریان درگیری با اعضای حزب‌الله مجروح شده‌اند، عیادت کرد.
+‏
+‏اعتراضات هواداران حزب‌الله از ۱۰ آذر، در پی تصمیم دولت لبنان برای ارجاع پرونده ۱۳ متهم به قاچاق مواد منفجره برای این گروه به شورای قضایی لبنان، آغاز شده است.
+‏https://iranintl.com/202612072792
+04:13
+1405/09/16
+
+
+
+
+src :@Indypersian
+[عکس]
+‏♦️به گزارش «تجارت‌نیوز»، هزینه درمان بیماری آنفلوآنزا در بخش خصوصی تنها ظرف ۲۰ روز بیش از دو برابر شده و از حدود ۲ میلیون تومان به فراتر از ۴ میلیون تومان رسیده است. این افزایش قیمت در حالی رخ می‌دهد که هزینه درمان این بیماری از سال ۱۴۰۰ تا ۱۴۰۵ نیز رشد ۴۶۵ درصدی را تجربه کرده بود. بر اساس داده‌های این گزارش و جدول مقایسه‌ای هزینه‌های بیمارستانی، در حالی که ازدحام در مراکز دولتی بیماران را به سمت بخش خصوصی سوق می‌دهد، تعرفه معاینه پزشک عمومی در مراکز خصوصی به حدود ۳۵۷ تا ۴۰۰ هزار تومان، آزمایش CBC تا ۹۰۰ هزار تومان، آزمایش CRP بین ۱۸۰ تا ۲۵۰ هزار تومان و هزینه وصل سرم تا یک میلیون و ۵۰۰ هزار تومان افزایش یافته است. از سوی دیگر، کمبود و گرانی دارو فشار مضاعفی بر خانوارها وارد کرده؛ به‌طوری که براساس این گزارش، قیمت هر بسته ۱۰ عددی داروی «اوسلتامیویر ۷۵ میلی‌گرم» از حدود ۴۲۰ هزار تومان در مهرماه، اکنون در بازار آزاد به بیش از یک میلیون تومان رسیده است.
+‏
+‏@IndyPersian
+04:12
+1405/09/16
+
+
+
+
 src :@Indypersian
 [عکس]
 ‏♦️به گزارش تجارت‌نیوز، محاسبات بر اساس تازه‌ترین داده‌های تورمی و آمار بیکاری مرکز آمار ایران نشان می‌دهد که شاخص فلاکت اقتصاد ایران در آبان‌ماه ۱۴۰۵ به ۹۸٫۸ رسیده و تنها ۱٫۲ واحد با سه‌رقمی شدن فاصله دارد. این شاخص در ۱۸ استان از ۳۰ استان دارای داده‌های کامل، از مرز ۱۰۰ عبور کرده است.
@@ -4405,14 +4455,6 @@ src :@cataphract1
 
 
 
-src :@OSINTWarfare
-‏🇸🇩🇦🇪⚡️ — The Sudanese Armed Forces (SAF) destroyed a UAE-linked Il-76 cargo aircraft as it was landing at Nyala Airport in South Darfur.  The aircraft was reportedly carrying military supplies for the Rapid Support Forces (RSF).  The strike was carried out…
-15:24
-1405/09/15
-
-
-
-
 src :@cataphract1
 [عکس]
 ‏✒️#Tesla
@@ -5259,22 +5301,4 @@ src :@warmonitors
 ‏
 ‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
 04:58
-1405/09/15
-
-
-
-
-src :@OSINTWarfare
-[عکس]
-‏🇺🇸🇶🇦⚡️ — The U.S. State Department has approved a possible $432 million Foreign Military Sale (FMS) to Qatar for 400 AIM-9X Sidewinder Block II tactical air-to-air missiles.
-‏
-‏The proposed package includes:
-‏
-‏• 400 × AIM-9X Sidewinder Block II tactical missiles;
-‏• 60 × AIM-9X Sidewinder Block II Tactical Guidance Units;
-‏• Missile containers, spare parts and support equipment;
-‏• U.S. Government and contractor engineering, technical and logistical support services.
-‏
-‏RTX Corporation, based in Arlington, Virginia, will serve as the principal contractor.
-04:40
 1405/09/15
