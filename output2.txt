@@ -1,3 +1,48 @@
+src :@GeoPWatch
+‏🇺🇸❌🇮🇷 - 5 USAF Aerial Refueling Tankers are airborne over the region.
+21:16
+1405/09/16
+
+
+
+
+src :@wfwitness
+‏⚡️🇸🇾 Initial reports of an explosion heard in the Syria capital Damascus.
+‏
+‏@wfwitness
+21:14
+1405/09/16
+
+
+
+
+src :@thewarreporter
+[عکس]
+‏🇮🇱 — Gadi Eisenkot, the Yashar leader poised to replace Netanyahu as Israel's prime minister, plans to replace Mossad chief Roman Gofman and Shin Bet chief David Zini, according to The Jerusalem Post.
+‏
+‏Eisenkot reportedly described both men as 'worthy people' but said they were not suited to their current positions. He previously served with and commanded both during his tenure as IDF Chief of Staff from 2015 to 2019.
+‏
+‏Two sources told Channel 13 that Eisenkot could replace the two within weeks, depending largely on security developments. Both officials are viewed as close to Netanyahu, who appointed Zini as Shin Bet chief in 2025 despite a legal freeze.
+‏
+‏@TheWarReporter
+21:12
+1405/09/16
+
+
+
+
+src :@tabzlive
+‏🇲🇾⚡️ — The search for missing Malaysia Airlines Flight MH370 resumed on Sunday in the southern Indian Ocean, led by marine exploration company Ocean Infinity, the Malaysian government confirmed.
+‏
+‏The Boeing 777 disappeared in 2014 while flying from Kuala Lumpur to Beijing with 239 people aboard.
+‏
+‏Despite numerous unsuccessful search efforts, victims’ families remain hopeful that the mystery will finally be resolved.
+21:12
+1405/09/16
+
+
+
+
 src :@Minas_Tirith2024
 [عکس]
 ‏به گفته والری زالوژنی فرمانده سابق ارتش اوکراین و سفیر فعلی این کشور در لندن، بریتانیا در ژانویه ۲۰۲۷ بسته جدیدی از موشک های کروز استورم شدو را به اوکراین تحویل خواهد داد 
@@ -139,6 +184,8 @@ src :@mamlekate
 ‏📝 آمریکا هشت نفتکش مرتبط با جمهوری اسلامی شامل یک شناور شبکه شمخانی را از فهرست تحریم‌ها خارج کرد
 ‏
 ‏وزارت خزانه‌داری آمریکا روز دوشنبه ۱۶ آذر، در چارچوب چهارمین مرحله بازنگری و نوسازی تحریم‌های این کشور، هشت نفتکش که با شبکه‌های تحت تحریم مرتبط با جمهوری اسلامی ارتباط داشته‌اند را از فهرست تحریم‌های خود خارج کرد. 
+‏
+‏خارج کردن این نفتکش‌ها از فهرست تحریم‌ها به‌خودی‌خود به معنای لغو تحریم‌های افراد و شرکت‌های مرتبط با آنها، از جمله محمدحسین شمخانی، نیست.
 ‏
 ‏@mamlekate
 21:06
@@ -1806,16 +1853,6 @@ src :@mohem_mat
 
 
 
-src :@IranintlTV
-[فایل]
-‏🎧نسخه صوتی اخبار عصرگاهی | دوشنبه ۱۶ آذر
-‏@iranintlTV
-18:46
-1405/09/16
-
-
-
-
 src :@GeoPWatch
 ‏💧 Rainbet is the #1 Non-KYC crypto casino & sportsbook with instant withdrawals! 
 ‏
@@ -2048,19 +2085,6 @@ src :@MilitarryWorld
 ‏♦️ آموزش شارژ حساب با کریپتو
 ‏♦️ آموزش شارژ حساب  ریالی در ریتزوبت
 18:21
-1405/09/16
-
-
-
-
-src :@ClashReport
-[عکس]
-‏Russian Firm Claims Brain-Implanted Pigeons Fly as Remote-Controlled Drones
-‏
-‏Moscow-based firm Neiry claims it can implant neural interfaces in pigeons’ brains and fly them as remote-controlled “biodrones.”
-‏
-‏READ MORE
-18:19
 1405/09/16
 
 
@@ -3108,18 +3132,6 @@ src :@OSINTWarfare
 
 
 
-src :@MilitarryWorld
-‏🔴کاتز:
-‏
-‏به دلیل محدودیت محرمانگی عملیات علیه ایران، به آیزنکوت اعلام کردیم باید فوراً جلوی ایران را بگیریم و به ایران حمله کنیم، اما آیزنکوت با شتابزدگی دولتی را معرفی کرد تا امکان حمله به ایران را تضعیف کند.
-‏
-‏@MilitarryWorld | Parsa
-16:09
-1405/09/16
-
-
-
-
 src :@Indypersian
 ‏⭕️ امنیت سایبری؛ شورای عالی فضای مجازی به دنبال حذف ویندوز
 ‏
@@ -3629,21 +3641,6 @@ src :@WAR_ROOM_NEWS
 ‏ این است حقیقت عریان بی‌پولی...
 ‏
 ‏🆔@WAR_ROOM_NEWS
-14:49
-1405/09/16
-
-
-
-
-src :@Indypersian
-[عکس]
-‏♦️حزب یاشار به رهبری گادی آیزنکوت، روز دوشنبه ۱۶ آذر و در واکنش به پیام اسرائیل کاتز، وزیر دفاع دولت بنیامین نتانیاهو اعلام کرد که مامور تشکیل کابینه اسرائیل از حمله مشترک آمریکا و اسرائیل به ایران حمایت می‌کند.
-‏
-‏اسرائیل کاتس، وزیر دفاع موقت اسرائیل ساعاتی پیش با انتشار پیامی در شبکه اجتماعی اکس نوشته بود: «آیزنکوت تنها با این هدف شتاب‌زده اعلام کرد “موفق شدم” تا هرگونه احتمال حمله مشترک اسرائیل و آمریکا علیه ایران را پیش از تشکیل کابینه از میان ببرد.»
-‏
-‏حزب «یاشار» به رهبری آیزنکوت به سرعت در بیانیه‌ای به این پیام واکنش نشان داد و نوشت: «دروغ می‌گوید! آیزنکوت به نتانیاهو گفته بود که از یک عملیات نظامی مشترک اسرائیل و آمریکا در ایران حمایت خواهد کرد و در این زمینه، آیزنکوت با دیدگاه دستگاه امنیتی اسرائیل هم‌نظر است.»
-‏
-‏@indypersian
 14:49
 1405/09/16
 
@@ -5744,14 +5741,4 @@ src :@Minas_Tirith2024
 ‏
 ‏@Minas_Tirith2024
 21:26
-1405/09/15
-
-
-
-
-src :@bricsnews
-‏JUST IN: 🇺🇸🇷🇺 US-registered government plane lands in Moscow with no official visit announced.
-‏
-‏@BRICSNews
-21:15
 1405/09/15
