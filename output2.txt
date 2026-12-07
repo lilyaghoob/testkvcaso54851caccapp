@@ -1,3 +1,18 @@
+src :@selena_updates
+[عکس]
+‏The IDF and Shin Bet revealed that Nafez Sabih, the recently eliminated commander of Hamas’s military wing, was involved in the chain of command responsible for abducting and holding the body of Israeli Staff Sgt. Oron Shaul, who was killed during the 2014 Gaza War. Shaul’s remains were recovered in a clandestine Israeli operation in January 2025.
+‏
+‏Sabih, who joined Hamas in 1993, previously commanded the Daraj-Tuffah Battalion, served as deputy commander of the Gaza City Brigade and headed the organization's military oversight department. He was also involved in planning attacks against Israeli civilians and IDF personnel.
+‏
+‏Appointed in May 2026, Sabih became the 5th commander of Hamas’s military wing since the beginning of the war. Despite Hamas’s efforts to conceal his identity, Israeli intelligence successfully located him.
+‏
+‏3 additional senior Hamas terrorists were killed alongside Sabih: Malik Shubair, head of military oversight; Mustafa Ammar, Sabih’s security chief and head of the operations department’s financial division; and Mahmoud al-Hasri, one of his aides.
+12:17
+1405/09/16
+
+
+
+
 src :@didarnews1
 ‏🔴عباس عراقچی، وزیر امور خارجه ایران:
 ‏
@@ -3048,16 +3063,6 @@ src :@Shin_Persian
 
 
 
-src :@MilitarryWorld
-‏🔴نبویان، عضو کمیسیون امنیت ملی مجلس : عده‌ای می‌گویند بدون پیش شرط مجدد مذاکره را آغاز کنیم!  اما رهبر انقلاب که بیش از همه به فکر مردم هستند فرمودند اگر: ۱.محاصره برداشته نشود، ۲.پول‌های ما آزاد نشود، ۳.تحریم‌ها برداشته نشود، ۴.اعلام پایان جنگ نشود،  مذاکره‌ای شروع نخواهد شد
-‏
-‏@MilitarryWorld | Parsa
-00:00
-1405/09/16
-
-
-
-
 src :@jangaavaran1390
 ‏اسرائیل آماده یک اقدام مستقل و ناگهانی علیه ایران است
 23:59
@@ -4603,17 +4608,6 @@ src :@Navy_Iranian
 
 
 
-src :@selena_updates
-[عکس]
-‏Lebanese Interior Minister Ahmad al-Hajjar issued a nationwide directive banning the sale of fireworks, citing exceptional security circumstances and the need to protect citizens, public safety, and public and private property.
-‏
-‏The decision follows recent clashes in which Hezbollah terrorists and their supporters used fireworks against Lebanese security forces, injuring several personnel.
-17:31
-1405/09/15
-
-
-
-
 src :@guard_warriors
 [عکس]
 ‏✪ یک یگان دیگر از نیروی هوایی ارتش خلق چین به جنگنده J-35A مجهز شد.
@@ -5459,28 +5453,4 @@ src :@thewarreporter
 src :@mwarmonitor
 ‏🔴شبکه ۱۲ اسرائیل به نقل از یک منبع:  اطلاعات اولیه حاکی از موفقیت‌آمیز بودن عملیات ترور نافع صبیح در غزه است؛ با این حال، نهادهای امنیتی اسرائیل همچنان در انتظار دریافت اطلاعات تأییدشده هستند.   @mwarmonitor
 12:41
-1405/09/15
-
-
-
-
-src :@cataphract1
-[عکس]
-‏⚜البته باید در نظر داشت اثربخشی قابلیت ضدپهپادی در خودروهای رزمی پیاده‌نظام مستلزم رادار اختصاصی برای کشف و شناسایی پهپادها در ترکیب سامانه کنترل آتش و مهمات مناسب است.
-‏
-‏⚜نمونه‌های متعددی از خودروهای رزمی پیاده‌نظام در جهان به حسگرهای اپتیکی و رادارها برای مقابله با پهپادها مجهز شده اند نمونه‌هایی از آنها پیش‌تر در پست‌های قبلی معرفی شده‌اند.
-‏
-‏⚜جدیدترین این نمونه ها معرفی برجک بدون‌سرنشین UT30 MkIII مجهز به توپ اتوماتیک 30م.م Bushmaster II همراه رادار توسط شرکت الیبت سیستمز است.
-‏
-‏⚜مهم‌ترین بخش این برجک، مهمات هوشمند M209 HEP (RF) SkyBurst با کالیبر 30x173 م.م است.
-‏
-‏⚜این گلوله شدید الانفجار ترکش‌شونده مجهز به حسگر راداری برای مقابله با پهپادها در برد 150 تا 2000 متر طراحی شده است. استفاده از مهمات با حسگر راداری دقت سامانه را در هدف قرار دادن پهپادها افزایش میدهد
-‏
-‏⚜شرکت EOD نیز در حال آزمایش خودروی زرهی استرایکر FBH مجهز برجک کنترل از راه دور R800 است.
-‏
-‏⚜این سامانه به توپ 30 م.م Mk44S و رادار EchoShield مجهز شده که برای کشف و مقابله با پهپادها از جمله اهداف کوچک در نظر گرفته شده است
-‏
-‏✒️#Crash
-‏📃@Cataphract1
-12:19
 1405/09/15
