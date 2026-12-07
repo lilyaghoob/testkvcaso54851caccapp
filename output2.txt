@@ -1,3 +1,22 @@
+src :@OSINTWarfare
+[عکس]
+‏J-35A
+03:56
+1405/09/16
+
+
+
+
+src :@GeoPWatch
+‏🇮🇱❌🇵🇸🇵🇸 – At least two people died in the attack, according to al-Mayadeen, and an unknown number were injured.
+‏
+‏@GeoPWatch
+03:56
+1405/09/16
+
+
+
+
 src :@IranintlTV
 [فایل]
 ‏🎧نسخه صوتی اخبار شبانگاهی | یکشنبه ۱۵ آذر
@@ -3058,15 +3077,6 @@ src :@WAR_ROOM_NEWS
 
 
 
-src :@GeoPWatch
-[عکس]
-‏🇾🇪❌🇸🇦 - Ansarullah are claiming to have struck Al-Faisaliah Tower in Riyadh, causing significant damage.  @GeoPWatch
-20:02
-1405/09/15
-
-
-
-
 src :@mohem_mat
 [عکس]
 ‏☑️ خواستن بمب یک چیز است و فرصت ساخت آن چیز دیگر/ پنجره ساخت بمب سال ۲۰۰۲ بسته شد/ محاصره اقتصادی به‌تنهایی واشنگتن را به اهدافش نمی‌رساند
@@ -3106,14 +3116,6 @@ src :@Minas_Tirith2024
 ‏
 ‏@Exciton_missile_program 🚀
 20:00
-1405/09/15
-
-
-
-
-src :@GeoPWatch
-‏🇾🇪❌🇸🇦 - Ansarullah have threatened to retaliate with strikes on Saudi Arabia’s iconic Al-Faisaliah Tower in Riyadh and the Saudi Aramco Tower, if the Saudi Joint Forces go ahead with their planned strikes on targets in Sana’a, Yemen.  @GeoPWatch
-19:59
 1405/09/15
 
 
@@ -5252,15 +5254,6 @@ src :@OSINTWarfare
 ‏
 ‏RTX Corporation, based in Arlington, Virginia, will serve as the principal contractor.
 04:40
-1405/09/15
-
-
-
-
-src :@OSINTWarfare
-[عکس]
-‏🇳🇱🇫🇮🇷🇺⚡️ — The Royal Netherlands Air and Space Force (RNLASF) practised taking off and landing with its F-35A multirole fighters on a highway in Finland’s North Savo region, approximately 170 km from the Russian border.
-04:30
 1405/09/15
 
 
