@@ -1,3 +1,39 @@
+src :@didarnews1
+[عکس]
+‏🔴 افزایش شهریه طلاب از ماه رجب
+‏
+‏
+‏#دیدار_نیوز
+‏didarnews.ir
+‏@didarnews1| @didarnewsir
+15:30
+1405/09/16
+
+
+
+
+src :@MilitarryWorld
+‏🔴رئیس‌جمهور آلمان: برجام می‌توانست از جنگ اخیر جلوگیری کند؛ اما به آن فرصت داده نشد
+‏
+‏@MilitarryWorld | Parsa
+15:28
+1405/09/16
+
+
+
+
+src :@intelslava
+‏🇷🇺⚡ Air defense forces and mobile fire groups are repelling an attack by enemy drones on industrial facilities in Russia's Tyumen Region
+‏
+‏- the governor reports.
+‏
+‏@IntelSlava
+15:27
+1405/09/16
+
+
+
+
 src :@intelslava
 ‏🇷🇺⚡ Russian air defenses intercepted and destroyed 210 Ukrainian fixed-wing drones over several Russian regions and the Black Sea overnight, the Defense Ministry reported.
 ‏
@@ -1530,17 +1566,6 @@ src :@mohem_mat
 ‏
 ‏@mohem_mat
 13:12
-1405/09/16
-
-
-
-
-src :@ClashReport
-[عکس]
-‏Russian companies have obtained Nvidia components worth over €100 million since February 2022, Finnish broadcaster Yle reports, with most items already under U.S. or EU sanctions when they were shipped.
-‏
-‏READ MORE
-13:10
 1405/09/16
 
 
@@ -3658,19 +3683,6 @@ src :@OSINTWarfare
 
 
 
-src :@intelslava
-[عکس]
-‏A new variant of Iran's jet-powered Shahed-238 loitering munition has been unveiled.
-‏
-‏The most noticeable difference from earlier versions is the redesigned air intake. The protruding intake has been replaced with a recessed design integrated into the fuselage to reduce the drone's radar cross-section (RCS). The nose section has also been lengthened and reshaped.
-‏
-‏These changes point to a revised aerodynamic design, with particular attention given to reducing radar visibility.
-04:19
-1405/09/16
-
-
-
-
 src :@OSINTWarfare
 [عکس]
 ‏The Chinese FK-3000 short-range air defense (SHORAD) system, developed by the China Aerospace Science and Industry Corporation (CASIC), is on display at the 16th China International Aviation and Aerospace Exhibition in Zhuhai.
@@ -4249,19 +4261,6 @@ src :@tglobaleye
 src :@samueltarikh
 ‏⭕️توییت جدید آیزنکوت :
 00:25
-1405/09/16
-
-
-
-
-src :@didarnews1
-[عکس]
-‏🔴سنتکام رسماً تأیید کرد که اف ۱۶ آمریکایی توسط آتش خودی سرنگون شده است‌.
-‏
-‏#دیدار_نیوز
-‏didarnews.ir
-‏@didarnews1| @didarnewsir
-00:21
 1405/09/16
 
 
@@ -5690,52 +5689,4 @@ src :@bricsnews
 ‏
 ‏@BRICSNews
 15:32
-1405/09/15
-
-
-
-
-src :@tglobaleye
-[عکس]
-‏🌲 - 🇱🇧⚠️‼️ Interior Minister Ahmad al-Hajjar has issued a nationwide circular banning the sale of fireworks across Lebanon, citing the country's exceptional circumstances and the need to protect public security, citizens, and public and private property amid concerns over their misuse in populated areas.
-15:30
-1405/09/15
-
-
-
-
-src :@Artemis_Force
-‏روزگاري، برخی از عزیزان دست به قلم در میلیتاری، ادعا داشتن صنایع دریایی ما نیز رقیب ترک ها هست، که نتیجه آن کاملا قابل مشاهده هست، یکی در حال صادرات محصولات دریایی خود و بازاریابی گسترده آنها ( حتی در پروژه FFG X ایالات متحده آمریکا هم شرکت دارند یا در مناقصه…
-15:29
-1405/09/15
-
-
-
-
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‏ ‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏⁠ «تایمز اسرائیل»: بازداشت شش اسرائیلی به اتهام جاسوسی برای جمهوری اسلامی
-‏ 
-‏-شش شهروند اسرائیلی، از جمله یک سرباز، به اتهام جاسوسی برای جمهوری اسلامی ایران بازداشت شدند. آنها متهم شده‌اند که در ازای دریافت رمزارز برای رژيم ایران جاسوسی می‌کرده‌اند.
-‏ 
-‏-بر اساس بیانیه مشترک پلیس اسرائیل و سازمان امنیت داخلی این کشور (شین‌بت)، بازجویی‌ها نشان داد که پنج نفر از مظنونان از طریق یک گروه تلگرامی به نام «The Agents» با عوامل جمهوری اسلامی در ارتباط بوده‌اند.
-‏ 
-‏-در بیانیه پلیس و «شین‌بت» آمده است که شماری دیگر از شهروندان و اعضای خانواده مظنونان نیز از ارتباط آنها با عوامل اطلاعاتی حکومت ایران آگاه بوده‌اند و برخی از این افراد در جریان تحقیقات پرونده مورد بازجویی قرار گرفته‌اند.
-‏ 
-‏https://kayhan.london/2026/12/06/414129/
-15:28
-1405/09/15
-
-
-
-
-src :@tglobaleye
-[عکس]
-‏#BREAKING | 🇮🇱 🇵🇸 — Israel killed Hamas' new military wing commander Nafez Sbeih in an overnight airstrike on a residential building in Gaza City.
-‏
-‏In a joint statement with Defense Minister Israel Katz, Prime Minister Benjamin Netanyahu confirmed the operation, stating Sbeih was involved in attacks against Israeli civilians and soldiers. A Hamas spokesperson confirmed Sbeih's death on X, calling it a "grave tragedy," while Hamas sources reported that senior official Malek Shubair was also killed. Hamas-run Gaza Health Ministry confirmed six fatalities in the strikes.
-‏
-‏🌐 — The Global Eye | Subscribe ✈️
-15:28
 1405/09/15
