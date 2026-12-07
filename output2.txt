@@ -1,3 +1,59 @@
+src :@ircfspace
+[عکس]
+‏سریع برین یه پروژه الکی با اسم "پنجره من" توی گیت‌هاب بسازین؛ آخه معاون فضای مجازی گفته میخواد ویندوز رو کنار بزاره، احتمالا یه پروژه شروع کنن به اسم پنجره من! حداقل خودمون بسازیمش بهتره 😁
+‏
+‏© Linuxor
+‏
+‏🔗 ᴡᴇʙꜱɪᴛᴇ • ᴠᴘɴʜᴜʙ • ɢɪᴛʜᴜʙᴍɪʀʀᴏʀ
+‏@ircfspace
+13:55
+1405/09/16
+
+
+
+
+src :@Shin_Persian
+‏Shin ✓ @hey_itsmyturn
+‏
+‏Jet activity in Jask
+‏
+‏13:50 Local time / 1020Z
+‏Hormozgan Province, Iran
+‏
+‏[Delayed Post via FromIran · 120-second delay]
+‏https://fromiran.sh1n.org/incidents/iUrtR2z9j6FK_wTGmb2Clxmv
+‏
+‏ترجمه خودکار فارسی
+‏
+‏فعالیت جت‌ها در جاسک
+‏
+‏۱۳:۵۰ به وقت محلی / 1020Z (۱۳:۵۰ به وقت تهران)
+‏استان هرمزگان، ایران
+‏
+‏[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
+‏https://fromiran.sh1n.org/incidents/iUrtR2z9j6FK_wTGmb2Clxmv
+‏
+‏𝕏  ·  @shin_persian
+13:53
+1405/09/16
+
+
+
+
+src :@ircfspace
+‏اولین تلاش‌ها برای بستن MASQUE-H2 رو شاهد هستیم، که برخی SNIها از جمله مقدار پیشفرض www.cloudflare.com بسته شده، اما در حال حاضر سایر SNIهای وایت‌لیست مانند chatgpt.com بدون مشکل کار می‌کنن.
+‏این محدودیت دسترسی فقط بر روی IPv4 اعمال شده و MASQUE-H2 روی IPv6 بدون مشکل متصل میشه.
+‏
+‏© patt_channel_x
+‏
+‏🔗 ᴡᴇʙꜱɪᴛᴇ • ᴠᴘɴʜᴜʙ • ɢɪᴛʜᴜʙᴍɪʀʀᴏʀ
+‏@ircfspace
+13:53
+1405/09/16
+
+
+
+
 src :@Shin_Persian
 ‏Shin ✓ @hey_itsmyturn
 ‏
@@ -3456,19 +3512,6 @@ src :@naya_foriraq
 
 
 
-src :@naya_foriraq
-[عکس]
-‏🏴🇱🇧🇮🇶🔻 قوموا لله | دفاعاً عن الوجود
-‏
-‏يا اخت بغداد " بيروت"  نحن معكم 
-‏
-‏https://t.me/naya_foriraq
-00:29
-1405/09/16
-
-
-
-
 src :@tglobaleye
 [عکس]
 ‏#BREAKING | 🇮🇱 — Yashar party leader Gadi Eisenkot informed Israeli President Isaac Herzog that he has formed a government ahead of his midnight deadline.
@@ -3711,22 +3754,6 @@ src :@P_raetorio
 ‏
 ‏@P_raetorio
 00:06
-1405/09/16
-
-
-
-
-src :@Shin_Persian
-‏Shin ✓ @hey_itsmyturn
-‏
-‏CENTCOM preliminarily assesses that a U.S. Air Force F-16 pilot ejected on Dec. 4 after incorrect targeting by another U.S. aircraft amid IRGC drone and missile threats near the Strait of Hormuz. The pilot is in good condition.
-‏
-‏ترجمه خودکار فارسی
-‏
-‏ارزیابی اولیه فرماندهی مرکزی ایالات متحده حاکی از آن است که یک خلبان جنگنده اف-۱۶ نیروی هوایی آمریکا در ۴ دسامبر، در پی هدف‌گیری اشتباه توسط یک هواپیمای دیگر آمریکایی و در بحبوحه تهدیدهای پهپادی و موشکی سپاه پاسداران انقلاب اسلامی در نزدیکی تنگه هرمز، اجکت کرد. حال خلبان خوب است.
-‏
-‏𝕏  ·  @shin_persian
-00:00
 1405/09/16
 
 
@@ -5614,18 +5641,4 @@ src :@rus_cosmos
 src :@Parvazdaroj
 ‏ترکیه، مذاکرات با آمریکا را برای بازگشت به برنامه جنگنده‌های F-35 تسریع کرد.  یاشار گولر، وزیر دفاع ترکیه، بازگشت کشور به برنامه F-35 را به عنوان یکی از مهم‌ترین اولویت‌های استراتژیک آنکارا معرفی کرد. این اظهارات پس از مذاکرات با پیت هگست ، وزیر جنگ ایالات…
 14:00
-1405/09/15
-
-
-
-
-src :@warmonitors
-‏Just to make things clear, I’ve never been paid to tweet a political post, I’ve never been paid not to tweet a Political post.
-‏
-‏None of my sponsors have EVER hinted that I should have a certain viewpoint. And I obviously dont get paid by Israel fuck Israel delete them yesterday.
-‏
-‏My view on Hezbollah changing has something to do with the fact that I was a little baby 18 year old when the war started. By now I have matured a bit more and can think a bit more critically. They dragged us into war and should hand in their weapons. Israel can wipe us out either way.
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-13:53
 1405/09/15
