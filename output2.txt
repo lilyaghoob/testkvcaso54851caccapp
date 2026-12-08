@@ -10,6 +10,37 @@ src :@Navy_Iranian
 
 
 
+src :@didarnews1
+‏🔴آزادی ۳ شهروند ایرانی از زندان پاکستان و بازگشت به ایران
+‏
+‏🔹سه شهروند ایرانی محبوس در زندان مرکزی ایالت سِند پس از طی مراحل قانونی آزاد و بامداد سه‌شنبه به ایران بازگشتند.
+‏
+‏#دیدار_نیوز
+‏didarnews.ir
+‏@didarnews1| @didarnewsir
+09:37
+1405/09/17
+
+
+
+
+src :@Americana_ir
+[عکس]
+‏🔻سی‌ان‌ان: فرمانده سنتکام از کارکنانش خواست سناریوهای «پیروزی» در ایران را تعریف کنند
+‏
+‏▪️برد کوپر، دریاسالار و فرمانده ستاد فرماندهی مرکزی آمریکا (سنتکام)، از کارکنان خود خواسته است مشخص کنند که «پیروزی» در ایران چه شکل و شمایلی می‌تواند داشته باشد؛ موضوعی که از افزایش تردیدها درباره راهبرد جنگی ترامپ پرده برمی‌دارد.
+‏
+‏▪️شبکه سی‌ان‌ان تاکید می‌کند بیش از ۹ ماه از آغاز این درگیری می‌گذرد، اما ایران با وجود افزایش فشارهای اقتصادی همچنان حاضر به تسلیم شدن نیست. در همین حال، مقام‌های نظامی آمریکا به‌طور فزاینده‌ای از نبود اهداف راهبردی روشن در این جنگ ابراز نارضایتی می‌کنند.
+‏
+‏▪️ارزیابی‌های اطلاعاتی آمریکا نشان می‌دهد تهران بر این باور است که می‌تواند در برابر واشنگتن مقاومت کند و در نهایت آن را پشت سر بگذارد؛ به‌ویژه آنکه قرار است دموکرات‌ها از ماه ژانویه کنترل کنگره را در دست بگیرند.
+‏
+‏🆔 @Americana_ir
+09:36
+1405/09/17
+
+
+
+
 src :@warmonitors
 ‏⚡Reuters: Two US military officials are participating in China's largest air show in Zhuhai.
 ‏
@@ -1591,15 +1622,6 @@ src :@tabzlive
 
 
 
-src :@tabzlive
-[عکس]
-‏🇨🇩🇷🇼🇧🇮⚡️ — The Congolese military (FARDC) claims it has possession of intelligence regarding Rwandan preparations for an attack against the state of Burundi using Congolese territory under Rwandan-backed FNR control as a launchpad.
-01:36
-1405/09/17
-
-
-
-
 src :@rnintel
 [عکس]
 ‏🇨🇩🇷🇼🇧🇮⚡- BREAKING: The Democratic Republic of Congo's Armed Forces say they have intelligence indicating a large-scale offensive on Burundi is imminent from DRC territory.  Note: Red Tabara, a pro-M23 Burundian military group, is currently participating in…
@@ -1625,14 +1647,6 @@ src :@Artemis_Force
 src :@rnintel
 ‏🇨🇩🇷🇼⚡- Initial reports, M23 have launched a new offensive in the Sange-Uvira direction, South Kivu region, eastern Democratic Republic of Congo.  M23 have captured Lubarika and are advancing on Luvungi. M23 / Rwandan drones are currently operating over Luvungi…
 01:27
-1405/09/17
-
-
-
-
-src :@tabzlive
-‏🇺🇦🇨🇩⚡- "Ukraine has begun talks with the Democratic Republic of Congo, as Kinshasa believes it could lose substantial territory to the M23 [now known as the FRN], which are threatening a major operation in Katanga with what it sees as Russian help," - Le Monde.
-01:25
 1405/09/17
 
 
@@ -1942,14 +1956,6 @@ src :@Shin_Persian
 ‏
 ‏𝕏  ·  @shin_persian
 00:29
-1405/09/17
-
-
-
-
-src :@tabzlive
-‏🇾🇪❌🇸🇦 — Saudi-led Coalition to Restore Legitimacy in Yemen announces the interception of a Houthi (Ansarallah) ballistic missile that was launched at Riyadh.
-00:28
 1405/09/17
 
 
@@ -3885,17 +3891,6 @@ src :@tglobaleye
 
 
 
-src :@Americana_ir
-[عکس]
-‏🔴 نیویورک‌تایمز: کَتی هوکول، فرماندار ایالت نیویورک، پیشنهاد افزایش مالیات بر شرکت‌های بزرگ و برخی از ساکنان ثروتمند نیویورک را مطرح کرده است تا منابع مالی لازم برای تأمین هزینه‌های مراقبت رایگان از کودکان فراهم شود.
-‏
-‏🆔 @Americana_ir
-20:22
-1405/09/16
-
-
-
-
 src :@tglobaleye
 [عکس]
 ‏#NEWS | 🇻🇳 🇺🇸 — Vietnam publishes $920 million ‘Trump Tower’ plans for Hanoi
@@ -4808,19 +4803,6 @@ src :@Artemis_Force
 ‏
 ‏@artemis_force
 15:25
-1405/09/16
-
-
-
-
-src :@didarnews1
-‏🔴 آیزنکوت در نامه‌ای رسمی به رئیس کنست، خواستار برگزاری جلسه عمومی برای سوگند خوردن دولت شده است؛ دولتی که باید حداکثر تا روز یکشنبه به رأی گذاشته شود
-‏
-‏
-‏#دیدار_نیوز
-‏didarnews.ir
-‏@didarnews1| @didarnewsir
-15:24
 1405/09/16
 
 
