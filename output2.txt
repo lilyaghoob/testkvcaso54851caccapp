@@ -1,3 +1,11 @@
+src :@Alibk3
+‏إعلام العدو:  عقب تقرير تم تلقيه وتحديد غير عادي على الجانب السوري مقابل وسط مرتفعات الجولان، رفع الجيش الإسرائيلي حالة التأهب وعزز ترتيبات الدفاع.
+00:41
+1405/09/19
+
+
+
+
 src :@WAR_ROOM_NEWS
 ‏شبکه «دبلیو‌اف‌وایتنس» برآورد کرده است که عراق احتمالاً خریدار سامانه‌های پدافند هوایی اس-۴۰۰ ساخت روسیه از ترکیه است. زمان‌بندی این تحولات با سفر هاکان فیدان، وزیر خارجه ترکیه، به بغداد و تماس تلفنی بعدی او با مارکو روبیو، وزیر خارجه آمریکا، هم‌زمان شده است. این احتمال در حالی مطرح می‌شود که عراق همچنان به دنبال تقویت توانمندی‌های پدافند هوایی خود است و چنین انتقالی می‌تواند با حمایت ضمنی واشنگتن نیز همراه باشد
 ‏
@@ -3603,16 +3611,6 @@ src :@RASTAKHIZ_PERSIAN
 
 
 
-src :@Alibk3
-‏الجيش الإيراني:
-‏
-‏ تعرّضت ناقلة نفط مخالفة، قبل ساعات، لحريق إثر اصطدامها بلغم بحري، ما أدى إلى توقفها عن الإبحار، بعدما دخلت المنطقة المحظورة شرقي مضيق هرمز.
-17:07
-1405/09/18
-
-
-
-
 src :@Farsi_Iranwire
 [عکس]
 ‏خبرگزاری رویترز در گزارشی تحقیقی نوشت «مهدی شمس»، شریک پیشین بابک زنجانی که در پرونده فساد نفتی به اعدام محکوم شده بود، پس از آزادی از زندان اوین دوباره وارد معاملات فرآورده‌های نفتی ایران شده است. شمس که تابعیت بریتانیا دارد و میان لندن و دبی رفت‌وآمد می‌کند، واسطه‌گری برای دولت ایران را رد کرده است.
@@ -5535,19 +5533,4 @@ src :@BellumActaNews
 ‏
 ‏🌐 — The Global Eye | Subscribe ✈️
 00:56
-1405/09/18
-
-
-
-
-src :@rnintel
-[عکس]
-‏🇺🇸⚡️- Legendary comic book writer and artist Frank Miller has passed away today at age 69.
-‏
-‏Miller who wrote landmark works such as Daredevil 1983, Batman: The Dark Knight Returns, Batman: Year One, 300, and dozens of others.
-‏
-‏Miller's work has been adapted to full films, like in the case of 300, and has been referenced by hundreds of other works in both the DC and Marvel comics/movies.
-‏
-‏His illustrations are easily recognizable as some of the best works of comic book art ever created.
-00:41
 1405/09/18
