@@ -33,16 +33,6 @@ src :@mohem_mat
 
 
 
-src :@MilitarryWorld
-‏🔴طبق گزارش ها تاکنون برگزاری دانشگاه ها و مدارس چندین استان تا پایان آذر غیر حضوری اعلام شده است.
-‏
-‏@MilitarryWorld | Parsa
-12:37
-1405/09/18
-
-
-
-
 src :@didarnews1
 [عکس]
 ‏شاخص کل بورس در پایان معاملات امروز با جهش ۱۳۸ هزار واحدی به ۹ میلیون و ۹۳۰ هزار واحد رسید.
@@ -169,16 +159,6 @@ src :@ClashReport
 
 
 
-src :@MilitarryWorld
-‏🔴ایتامار بن گویر از ایجاد یک اتاق عملیات برای سرنگونی دولت آیزنکوت خبر می دهد.
-‏
-‏@MilitarryWorld | Parsa
-12:19
-1405/09/18
-
-
-
-
 src :@IranintlTV
 [عکس]
 ‏وای‌نت، چهارشنبه ۱۸ آذر گزارش داد که ادن دیوز، شهروند اسرائیلی ساکن رمت گن، به دلیل ارتباط با یک عامل اطلاعاتی جمهوری اسلامی به چهار سال و ۱۰ ماه زندان و پرداخت ۱۰ هزار شکل جریمه نقدی محکوم شد.
@@ -266,16 +246,6 @@ src :@ClashReport
 ‏
 ‏READ MORE
 12:05
-1405/09/18
-
-
-
-
-src :@MilitarryWorld
-‏🔴زلنسکی: دولت ترامپ خواهان پیروزی اوکراین نیست
-‏
-‏@MilitarryWorld | Parsa
-11:58
 1405/09/18
 
 
@@ -433,18 +403,6 @@ src :@naya_foriraq
 
 
 
-src :@MilitarryWorld
-‏🔴رسانه‌های اسرائیلی: 
-‏
-‏رئیس کنست، فردا پنجشنبه را به‌عنوان زمان رسمی معرفی کابینه آیزنکوت برای کسب رأی اعتماد تعیین کرد
-‏
-‏@MilitarryWorld | Parsa
-11:38
-1405/09/18
-
-
-
-
 src :@IranintlTV
 [عکس]
 ‏محمد کعب‌عمیر، نایب‌رییس کمیسیون انرژی مجلس جمهوری اسلامی، با اشاره به شرایط دشوار پیش‌رو در زمستان، کمبود گاز را یکی از چالش‌های مهم کشور دانست.
@@ -537,16 +495,6 @@ src :@tabzlive
 ‏
 ‏South Korean Defense Minister Kang Shin-chul said AI would eventually become “a deterrent more powerful than nuclear weapons,” calling for a nationwide transformation to adapt to the changing nature of warfare.
 11:24
-1405/09/18
-
-
-
-
-src :@MilitarryWorld
-‏🔴عراقچی: مطمئن هستیم دوستان عراقی ما تسلیم فشارهای آمریکا برای محاصره ایران نمی‌شوند
-‏
-‏@MilitarryWorld | Parsa
-11:17
 1405/09/18
 
 
@@ -912,18 +860,6 @@ src :@IranintlTV
 
 
 
-src :@MilitarryWorld
-‏🔴عراقچی: 
-‏
-‏در امور داخلی عراق دخالت نمی‌کنیم، اما اگر توانایی کمک داشته باشیم، در ارائه آن تردید نخواهیم کرد
-‏
-‏@MilitarryWorld | Parsa
-10:48
-1405/09/18
-
-
-
-
 src :@Minas_Tirith2024
 [عکس]
 ‏۷۵ درصد تخفیف در جشنواره پاییزی لینگانو!
@@ -1089,18 +1025,6 @@ src :@didarnews1
 
 
 
-src :@MilitarryWorld
-‏🔴سلیمی:
-‏
-‏در صورت اقدام علیه ایران اروپا زمستان سختی خواهد داشت
-‏
-‏@MilitarryWorld | Parsa
-10:31
-1405/09/18
-
-
-
-
 src :@mohem_mat
 [عکس]
 ‏هشدار حزب توسعه ملی درباره طرح موسوم به «مقابله با نفوذ بیگانه»: هدف این طرح نه مقابله با نفوذ، بلکه از بین بردن باقی‌مانده آزادی‌های مدنی است
@@ -1126,35 +1050,6 @@ src :@jangaavaran1390
 [عکس]
 ‏کره جنوبی رسماً برنامه ساخت زیردریایی اتمی Jangbogo-N (KSS-III Batch-III) را تصویب کرد. پروژه در ۲۰۲۷ آغاز و نخستین واحد در اواخر دهه ۲۰۳۰ وارد خدمت می‌شود. مشخصات: وزن ۸ هزار تن، راکتور هسته‌ای ماژولار کوچک (SMR)، اورانیوم با غنای کمتر از ۲۰ درصد. ساخت بدنه به رقابت کشتی‌سازی‌های داخلی واگذار و تأمین راکتور و تسلیحات بر عهده دولت است. هدف، افزایش توان ماندگاری زیر آب و مقابله با زیردریایی‌های بالستیک کره شمالی است.
 10:30
-1405/09/18
-
-
-
-
-src :@MilitarryWorld
-[عکس]
-‏🔴پایگاه خبری اکسیوس گزارش داد که شماری از حامیان مالی و استراتژیست‌های حزب دموکرات آمریکا، در حال بررسی احتمال نامزدی عبدالسید، سناتور منتخب ایالت میشیگان، در انتخابات ریاست‌جمهوری سال ۲۰۲۸ هستند.
-‏
-‏@MilitarryWorld | Parsa
-10:27
-1405/09/18
-
-
-
-
-src :@MilitarryWorld
-[عکس]
-‏میکسمون عالی برد شد ❤️✅
-‏✈️@Tabanii_Mafia
-10:27
-1405/09/18
-
-
-
-
-src :@MilitarryWorld
-‏میکسمون عالی برد شد ❤️✅ ✈️@Tabanii_Mafia
-10:27
 1405/09/18
 
 
@@ -1332,17 +1227,6 @@ src :@USAMRYDATA
 
 
 
-src :@MilitarryWorld
-[عکس]
-‏🔴وزارت امور خارجه آمریکا برای اطلاعات مربوط به شبکه‌های مالی، نفت و حمل‌ونقل ایران، جوایزی تا ۱۵ میلیون دلار ارائه می‌دهد.
-‏
-‏@MilitarryWorld | Parsa
-09:59
-1405/09/18
-
-
-
-
 src :@Alibk3
 ‏دوي انفجار في مضيق هرمز الآن، جراء استهداف سفينة.
 09:58
@@ -1489,17 +1373,6 @@ src :@Indypersian
 ‏ساعاتی پیش ائتلاف اعلام کرده بود که  در پی حمله موشکی حوثی‌ها به برج المملکه ریاض، پایتخت عربستان سعودی، دست‌کم ۱۳ نفر زخمی‌ شدند.
 ‏
 ‏@indypersian
-09:27
-1405/09/18
-
-
-
-
-src :@MilitarryWorld
-[عکس]
-‏🔴حملات سنگین اوکراین به روسیه
-‏
-‏@MilitarryWorld | Parsa
 09:27
 1405/09/18
 
@@ -1661,16 +1534,6 @@ src :@naya_foriraq
 
 
 
-src :@MilitarryWorld
-‏🔴وزیر خزانه‌داری آمریکا به شبکه فاکس نیوز: چین نفت ایران را نخواهد خرید، زیرا هیچ محموله‌ای از آن در حال حاضر در دریا وجود ندارد.
-‏
-‏@MilitarryWorld | Parsa
-08:56
-1405/09/18
-
-
-
-
 src :@naya_foriraq
 [عکس]
 ‏🇱🇧🔻أنصار المقاومة الإسلامية حزب الله يخرجون إلى شوارع المدن اللبنانية دفاعاً عن الوجود.  https://t.me/naya_foriraq
@@ -1798,22 +1661,6 @@ src :@mohem_mat
 ‏
 ‏@TasnimNews
 07:44
-1405/09/18
-
-
-
-
-src :@mohem_mat
-‏روزنامه اطلاعات نوشت: 
-‏
-‏آمریکایی‌ها و اسرائیلی‌ها این روز‌ها با استفاده از ظرفیت‌های رسانه‌ای و تریبون‌هایی که در اختیار عوامل جنگ روانی خود قرار داده‌اند، از طرق مختلف تلاش کرده‌اند تله‌های امنیتی، حقوقی و رسانه‌ای برای جمهوری اسلامی ایران کار بگذارند؛ برخی با تعریف و تمجید از توانایی‌های نظامی و برخی نیز با نسبت دادن اقدامات نظامی و تروریستی و غیره.
-‏
-‏ گروه اول چنان غولی از ایران ساخته که جهان را از تهدید ایران به هراس انداخته است، تا افکار عمومی هر ادعا یا اتهامی را بدون بررسی و راستی آزمایی بپذیرد و گروه دوم اقدام به پرونده سازی می‌کند؛ از تشویق به ساخت بمب تا مطالبه نابود کردن کل تاسیسات کشور‌های منطقه و این اواخر هم قرار دادن اروپا در سبد اهداف نظامی؛ و همه اینها در خدمت پشتوانه حقوقی تحمیل جنگی دیگر است.
-‏
-‏آنها دارند برای پروژه خود مستندسازی می‌کنند و استناداتی برای اظهارات، مقالات، موضع گیری‌ها و رجزخوانی‌های خود می‌سازند، اما متاسفانه این دست خبر‌ها یا خبرساخته‌ها برخی افراد ساده لوح را در داخل چنان ذوق زده کرده که با آب و تاب به آن دامن می‌زنند، درحالی که به نظر می‌رسد این گونه عملیات روانی، با هدف تله سازی و پرونده سازی صورت گرفته است.
-‏
-‏@mohem_mat
-07:42
 1405/09/18
 
 
@@ -2532,14 +2379,6 @@ src :@intelslava
 
 
 
-src :@Mena_Live
-‏BREAKING: U.S. Export Controls on Syria officially Revoked/Department Commerce  @Mena_Live
-01:23
-1405/09/18
-
-
-
-
 src :@BellumActaNews
 [عکس]
 ‏The incoming Prime Minister of Israel, Gadi Eisenkot, is nearing a coalition agreement with United Torah Judaism (UTJ), offering significant concessions concerning ultra-Orthodox military conscription, religious affairs and parliamentary authority in exchange for political support. The incoming government could be sworn in as early as this Thursday. 
@@ -2563,66 +2402,6 @@ src :@BellumActaNews
 ‏
 ‏The text of the final outline will be distributed as required and as we have done until now.
 01:19
-1405/09/18
-
-
-
-
-src :@Mena_Live
-[عکس]
-‏BREAKING: U.S. Export Controls on Syria officially Revoked/Department Commerce
-‏
-‏@Mena_Live
-01:15
-1405/09/18
-
-
-
-
-src :@MilitarryWorld
-[عکس]
-‏🔴8طبقه معیشتی خانوار ایرانی اعلام شد:
-‏
-‏@MilitarryWorld | Parsa
-01:13
-1405/09/18
-
-
-
-
-src :@MilitarryWorld
-[عکس]
-‏💎سایت بین المللی ژتون بت💎
-‏
-‏🆗معتبرترین سایت روسی فعال در ایران🆗
-‏
-‏⭐️شارژ از طریق کارت بانکی،ارز،ووچر
-‏⭐️تسویه حساب سریع و امن بدون احرازهویت
-‏
-‏➡️هدایا سایت جهانی ژتون بت:
-‏واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍
-‏5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی
-‏5️⃣1️⃣🔣  شارژ اضافی برای شارژ ارزی
-‏0️⃣0️⃣1️⃣ اسپین رایگان هفتگی
-‏0️⃣2️⃣🔣 برگشت باخت روزانه برای بازی های کازینویی
-‏0️⃣2️⃣🔣برگشت باخت هفتگی برای شرط بندی ورزشی
-‏
-‏🤩دنیای هدایا بینظیر در ژتون بت🙂
-‏
-‏🖥️ادرس ورود به سایت:
-‏https://jhet0n.online/fa/?btag=2786270
-‏🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
-‏💖کانال اطلاع رسانی:👇🅰17
-‏🔔https://t.me/+wZXhBXGTHmsxMTk0
-01:13
-1405/09/18
-
-
-
-
-src :@MilitarryWorld
-‏💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت  ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣  شارژ اضافی برای…
-01:13
 1405/09/18
 
 
@@ -2797,19 +2576,6 @@ src :@intelslava
 
 
 
-src :@MilitarryWorld
-[عکس]
-‏🔴روزنامه فرانسوی لوموند: بشار اسد در انزوایی که کرملین بر او تحمیل کرده، زندگی تجملی دارد 
-‏
-‏گفته می‌شود در حال یادگیری زبان روسی است و آموزش خود در رشته چشم‌پزشکی را که پیش‌تر نیمه‌کاره رها کرده بود، از سر گرفته 
-‏
-‏@MilitarryWorld | Parsa
-00:44
-1405/09/18
-
-
-
-
 src :@rnintel
 [عکس]
 ‏🇺🇸⚡️- Legendary comic book writer and artist Frank Miller has passed away today at age 69.
@@ -2835,16 +2601,6 @@ src :@selena_updates
 ‏ “دفاعًا عن الوجود”
 ‏ (“In Defense of Existence”), taken from Secretary-General Naim Qassem’s latest speech, which signaled the launch of the ongoing unrest.
 00:40
-1405/09/18
-
-
-
-
-src :@MilitarryWorld
-‏🔴کان‌نیوز : کمک‌های مالی جمهوری‌اسلامی به شدت کاهش پیدا کرده و حزب‌الله اعلام نارضایتی کرده.
-‏
-‏@MilitarryWorld | Parsa
-00:23
 1405/09/18
 
 
@@ -2882,16 +2638,6 @@ src :@Shin_Persian
 ‏
 ‏𝕏  ·  @shin_persian
 00:20
-1405/09/18
-
-
-
-
-src :@Mena_Live
-‏—❗️🇮🇷/🇱🇧 NEW: Hezbollah has called for a general strike in all Lebanese regions starting at 09:00 AM tomorrow as part of the movement for existential defense
-‏
-‏@Middle_East_Spectator
-00:18
 1405/09/18
 
 
@@ -3350,34 +3096,12 @@ src :@intelslava
 
 
 
-src :@Mena_Live
-[عکس]
-‏On the second anniversary of liberation, the Syrian Arab Army announces the design of its new logo.
-‏
-‏@Mena_Live
-22:47
-1405/09/17
-
-
-
-
 src :@Middle_East_Spectator
 [عکس]
 ‏—❗️🇸🇦/🇾🇪 BREAKING: Yemen’s Armed Forces issue an evacuation order for Kingdom Tower, the most famous landmark in Riyadh, the capital of Saudi Arabia
 ‏
 ‏@Middle_East_Spectator
 22:40
-1405/09/17
-
-
-
-
-src :@Mena_Live
-[عکس]
-‏Houthi Yemeni Armed Forces: We call for the immediate evacuation of the Kingdom Tower, and we urge all residents in the surrounding area to stay away from it to ensure their safety.
-‏
-‏@Mena_Live
-22:28
 1405/09/17
 
 
@@ -3737,14 +3461,6 @@ src :@WAR_ROOM_NEWS
 
 
 
-src :@Mena_Live
-‏The Government Media Office in Gaza:  We have documented the flooding and damage to more than 120,000 tents, and the damage to more than 100,000 families, and more than half a million displaced people.  @Mena_Live
-20:58
-1405/09/17
-
-
-
-
 src :@thewarreporter
 [عکس]
 ‏🇦🇿🇹🇷🇦🇪 — The Azerbaijani Prosecutor General's Office says security forces have detained 16 members of a group involved in the systematic smuggling of large quantities of gold jewelry into the country through Heydar Aliyev International Airport between 2023 and 2026.
@@ -3798,29 +3514,9 @@ src :@Middle_East_Spectator
 
 
 
-src :@Mena_Live
-‏🇾🇪🇸🇦 Houthis report that 133 airstrikes have been carried out against them today by Saudis, marking the highest number in the current round of fighting so far.
-20:34
-1405/09/17
-
-
-
-
 src :@Exciton_missile_program
 ‏شما موافقید با این حرف : هوش مصنوعی در ابتدا باعث شکسته شدن ساختار های حکومت توتالیتر میشه تا حکومت های ازاد و دموکراسی ؟
 20:25
-1405/09/17
-
-
-
-
-src :@Mena_Live
-‏The Government Media Office in Gaza:
-‏
-‏We have documented the flooding and damage to more than 120,000 tents, and the damage to more than 100,000 families, and more than half a million displaced people.
-‏
-‏@Mena_Live
-20:21
 1405/09/17
 
 
@@ -3842,18 +3538,6 @@ src :@samueltarikh
 ‏
 ‏ایران به حزب‌الله دستور داده است تا برای جنگ داخلی در لبنان آماده شود.
 20:15
-1405/09/17
-
-
-
-
-src :@Mena_Live
-‏i24 Hebrew:
-‏
-‏The Israeli Defense Forces (IDF) need 12,000 soldiers.
-‏
-‏@Mena_Live
-20:10
 1405/09/17
 
 
@@ -4492,27 +4176,9 @@ src :@Artemis_Force
 
 
 
-src :@Mena_Live
-‏🇱🇧President Joseph Aoun signed Decree 4492 dated December 8, 2026, ordering the referral of the case of the explosives seized in the Dahr al-Baydar area on 10/5/2026 to the Judicial Council. 
-‏
-‏@Mena_Live
-16:31
-1405/09/17
-
-
-
-
 src :@KayhanLondonChannel
 ‏‌‌‌‌‌‌‌‌‏ ‌‏ ‏ ⁠شاهزاده رضا پهلوی خطاب به ایرانیان: به کارزار مبارزاتی علیه رژیم اهریمنی و برای آزادی و آبادی ایران بپیوندید!   شاهزاده رضا پهلوی در یک پیام ویدئوی که سه‌شنبه ۱۷ آذرماه (۸ دسامبر ۲۰۲۶) در رسانه‌های اجتماعی منتشر شد، با اشاره به امکانات فنی…
 16:18
-1405/09/17
-
-
-
-
-src :@Mena_Live
-[عکس]
-16:16
 1405/09/17
 
 
