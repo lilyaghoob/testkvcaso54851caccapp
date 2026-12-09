@@ -8,6 +8,19 @@ src :@MilitarryWorld
 
 
 
+src :@wfwitness
+[عکس]
+‏⚡️🇸🇴🏴 Al-Shabaab claims to have seized several key positions across Somalia’s Bay region, including parts of Baidoa, following three days of fighting against forces led by Adan Madobe.
+‏
+‏The group claims to have killed 273 government-aligned fighters. Al-Shabaab also claims its fighters raised their flag over captured military camps and are pursuing Adan Madobe, who it says has sought refuge with Ethiopian forces.
+‏
+‏@wfwitness
+11:17
+1405/09/18
+
+
+
+
 src :@naya_foriraq
 ‏🇮🇷🇬🇧‏بريطانيا: توجيه اتهامات لرجل تتعلق بإجراء عمليات مراقبة لصالح إيران.
 ‏
@@ -1470,16 +1483,6 @@ src :@naya_foriraq
 
 
 
-src :@jangaavaran1390
-[عکس]
-‏۱۳ نفر در اثر اصابت پهپاد که توسط حوثی‌ها به سمت برج مشهور "الملکة" در پایتخت ریاض شلیک شد، مجروح شدند. این خبر توسط سازمان دفاع مدنی عربستان سعودی اعلام شد. از جمله مجروحان، ۷ شهروند سعودی و ۶ تبعه خارجی حضور داشتند. همچنین گزارش‌هایی مبنی بر خسارت به اموال نیز منتشر شده است.
-‏این برج ۴ روز پیش مورد هدف قرار گرفت
-07:41
-1405/09/18
-
-
-
-
 src :@mohem_mat
 ‏توافق هسته‌ای ترامپ و عربستان با اختلاف یک رأی از سد سنای آمریکا گذشت
 ‏
@@ -1769,15 +1772,6 @@ src :@mwarmonitor
 ‏
 ‏@mwarmonitor
 05:07
-1405/09/18
-
-
-
-
-src :@wfwitness
-[عکس]
-‏⚡️🇸🇦🇾🇪🇾🇪 According to an on-the-ground source for WarFront Witness, Saudi authorities have cut power to lighting installations in the vicinity of the Kingdom Tower in Riyadh, Saudi Arabia, in an attempt to hide the extent of the damage inflicted by the Houthi…
-05:02
 1405/09/18
 
 
