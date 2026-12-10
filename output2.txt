@@ -1187,14 +1187,6 @@ src :@ClashReport
 
 
 
-src :@wfwitness
-‏WarFront Witness pinned a video
-01:51
-1405/09/19
-
-
-
-
 src :@OSINTWarfare
 [عکس]
 ‏🇺🇦🇺🇸⚡️ — Ukraine's defense manufacturer Ukrainian Armor is developing a domestic version of the American M712 Copperhead laser-guided artillery projectile after receiving technical documentation from the Ministry of Defense.
@@ -5789,15 +5781,4 @@ src :@rus_cosmos
 ‏
 ‏@rus_cosmos
 08:04
-1405/09/18
-
-
-
-
-src :@bricsnews
-[عکس]
-‏JUST IN: 🇨🇳 China unveils new low-cost attack drones that can be mass-produced at a rate of one every 15 minutes.
-‏
-‏@BRICSNews
-07:36
 1405/09/18
