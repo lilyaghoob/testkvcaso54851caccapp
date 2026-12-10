@@ -1,3 +1,16 @@
+src :@ClashReport
+[عکس]
+‏Ukraine could need up to $900 billion for defense in the decade after a ceasefire if it stays outside NATO, the Financial Times reports.
+‏
+‏Joining the alliance could halve the bill to about $450 billion.
+‏
+‏READ MORE
+11:55
+1405/09/19
+
+
+
+
 src :@Indypersian
 [عکس]
 ‏♦️در ادامهٔ تشدید بحران انرژی و محدودیت‌های مدیریت مصرف برق در ایران، انشعاب برق ۱۷ وزارتخانه، دستگاه اجرایی و نهاد عمومی در تهران به دلیل مصرف بالا و رعایت نکردن مصوبات مدیریت مصرف قطع شد. خبرگزاری تسنیم روز پنجشنبه ۱۹ آذر به نقل از سرپرست شرکت توزیع نیروی برق تهران گزارش داد که این اقدام در جریان نخستین مانور سراسری مقابله با بدمصرفی برق انجام شده است.
@@ -108,11 +121,9 @@ src :@rnintel
 src :@WAR_ROOM_NEWS
 ‏سنا موفق به تصویب لایحه جلوگیری از تعطیلی دولت نشد
 ‏
-‏چند ساعت پیش، مجلس سنا با کسب ۴۵ رأی موافق در مقابل ۵۰ رأی مخالف، در تصویب بسته بودجه دولت که توسط جان ثون، رهبر اکثریت جمهوری‌خواهان، ارائه شده بود، ناکام ماند.
+‏چند ساعت پیش، مجلس سنا با کسب ۴۵ رأی موافق در مقابل ۵۰ رأی مخالف، در تصویب بسته بودجه دولت که توسط جان ثون، رهبر اکثریت جمهوری‌خواهان، ارائه شده بود، ناکام ماند.اعضای دموکرات سنا که به این لایحه رأی منفی دادند، خواستار آن هستند که هرگونه بودجه دفاعی جدید، مانع دولت ترامپ از ازسرگیری حملات علیه ایران شود.با توجه به این شرایط، کمتر از دو روز تا تعطیلی دولت فدرال آمریکا باقی مانده است
 ‏
-‏اعضای دموکرات سنا که به این لایحه رأی منفی دادند، خواستار آن هستند که هرگونه بودجه دفاعی جدید، مانع دولت ترامپ از ازسرگیری حملات علیه ایران شود.
-‏
-‏با توجه به این شرایط، کمتر از دو روز تا تعطیلی دولت فدرال آمریکا باقی مانده است.
+‏🆔@WAR_ROOM_NEWS
 11:40
 1405/09/19
 
@@ -2343,18 +2354,6 @@ src :@wfwitness
 
 
 
-src :@WAR_ROOM_NEWS
-‏دونالد ترامپ : 
-‏
-‏ ما در حال پیروز شدن در جنگ با ایران هستیم و دموکرات‌ها خواستار آن شده‌اند که نیروهایمان را به خانه بازگردانیم و دست بکشیم. اما نمی‌توانیم این کار را بکنیم، چون ایران هرگز نباید سلاح هسته‌ای داشته باشد و نخواهد داشت! رئیس‌جمهور دونالد جی. ترامپ
-‏
-‏🆔@WAR_ROOM_NEWS
-03:50
-1405/09/19
-
-
-
-
 src :@wfwitness
 ‏⚡️🇾🇪🇸🇦 New Saudi-led strikes reported on the Yemeni capital, Sanaa.  @wfwitness  💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
 03:45
@@ -2442,6 +2441,8 @@ src :@ClashReport
 ‏It remains unclear whether Trump received the assessment.
 ‏
 ‏Source: NYT
+‏
+‏READ MORE
 03:16
 1405/09/19
 
@@ -2491,23 +2492,6 @@ src :@VahidOnline
 ‏
 ‏📡 @VahidOnline
 02:32
-1405/09/19
-
-
-
-
-src :@ClashReport
-[عکس]
-‏French President Emmanuel Macron is reportedly planning to build a tech business empire abroad, dubbed “Macron Corp,” after leaving office in May 2027.
-‏
-‏His plans could include a technology company, a start-up incubator and an international foundation. 
-‏
-‏Macron has ruled out working for other billionaires while keeping the door open to a presidential comeback in 2032.
-‏
-‏Source: The Telegraph
-‏
-‏READ MORE
-02:30
 1405/09/19
 
 
