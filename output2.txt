@@ -1,3 +1,15 @@
+src :@WAR_ROOM_NEWS
+‏حیف و صدها حیف 
+‏
+‏خیلی حرفا دارم حرفای سوزش دار مطالبی که وقتی بخونیش جوری آتیشت بزنه که بیس کیلو یخ اماله کنی به ماتحتت عرزشی ولی خوب...بچه های دیگه هم اینجا هستن خودم هیچ فکر اونام راضی نیستم سر من براشون مشکل پیش بیاد... به قول دوستان چنل بزرگ شده قاطی این همه آدم خوب یه ده تا بی‌شرف بی همه چیز سایبری هم هست و این بده...
+‏
+‏این نیز بگذرد...
+21:10
+1405/09/19
+
+
+
+
 src :@MilitarryWorld
 ‏🔴مدارس و دانشگاه‌های استان تهران تا پایان آذر غیرحضوری شد  @MilitarryWorld | Maverick
 21:06
@@ -277,9 +289,13 @@ src :@IranintlTV
 
 src :@wfwitness
 [عکس]
-‏⚡️🇺🇸🇰🇵 U.S. Pacific Command issued a statement regarding North Korea's missile launches on December 10:
+‏⚡️🇺🇸🇰🇵 U.S. Pacific Command on North Korea's missile launches:
 ‏
-‏“We are aware of the missile launches by the Democratic People’s Republic of Korea on Dec. 10 (KST) and are consulting closely with our allies and partners. Based on current assessments, this event does not pose an immediate threat to U.S. personnel or territory, or to our allies. The United States remains committed to the defense of the U.S. homeland and our allies in the region.”
+‏"The Democratic People’s Republic of Korea launched multiple ballistic missiles on Dec. 10 (KST).
+‏
+‏We are aware of the missile launches and are consulting closely with our allies and partners. Based on current assessments, this event does not pose an immediate threat to U.S. personnel or territory, or to our allies.
+‏
+‏The United States remains committed to the defense of the U.S. homeland and our allies in the region."
 ‏
 ‏@wfwitness
 20:47
@@ -3761,34 +3777,6 @@ src :@defence_news
 
 
 
-src :@Shin_Persian
-‏Shin ✓ @hey_itsmyturn
-‏
-‏Missile launched from Jask.
-‏
-‏17:11 local | 1341Z
-‏Hormozgan Province, Iran
-‏
-‏[Delayed Post via FromIran · 120-second delay]
-‏https://fromiran.sh1n.org/incidents/1hnI2KlqEiRhJIokeo4tWMbp
-‏
-‏ترجمه خودکار فارسی
-‏
-‏موشکی از جاسک شلیک شد.
-‏
-‏۱۷:۱۱ به وقت محلی | 1341Z (۱۷:۱۱ به وقت تهران)
-‏استان هرمزگان، ایران
-‏
-‏[پست با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
-‏https://fromiran.sh1n.org/incidents/1hnI2KlqEiRhJIokeo4tWMbp
-‏
-‏𝕏  ·  @shin_persian
-17:13
-1405/09/19
-
-
-
-
 src :@Minas_Tirith2024
 ‏در یک حمله موشکی خونین دیگر توسط انصار الله به نیروهای وابسته به سعودی در اردوگاه این نیروها در استان ضالع، ۵۰ تن کشته و زخمی شدند
 ‏https://t.me/Yemen_Fars_News/6846
@@ -3870,26 +3858,6 @@ src :@Farsi_Iranwire
 
 src :@defence_news
 ‏🇮🇷وقایع الاتفاقیه نظامی🇮🇷 pinned «#مهم   دوست عزیز و با دانش ما، که در زمینه اقتصاد و بازار های مالی تخصص دارنو سفارشی حمایت کنید     تحلیل های تخصصی اقتصادی، بنیادی و تکنیکالی میزاره 👇🏻👇🏻  https://t.me/Reza_ghanipur»
-16:49
-1405/09/19
-
-
-
-
-src :@WAR_ROOM_NEWS
-‏در تازه‌ترین تحولات سیاسی و نظامی عراق، منطقه العوجه که سال‌های زیادی منطقه بسته نظامی شده بود و ساکنانش به زور کوچانده شده بودند، از دست نیروهای مسلح شیعی خارج شده و ساکنانش اجازه بازگشت به خانه‌های خود را پیدا کرده‌اند.
-‏
-‏به همین مناسبت بد نیست به گوشه‌ای از عملکرد نظامی شبه‌نظامیان شیعه اشاره کنم.
-‏
-‏برای نمونه، شیعیان بنا بر سنت همیشگی خودشان، درباره شجاعت و حماسه‌آفرینی در جنگ بسیار اغراق می‌کنند و شکست نهایی داعش در عراق را مدیون سلحشوری شیعیان می‌دانند و همزمان ارتش را متهم به ترس و عقب‌نشینی می‌کنند. در حالی که در بسیاری صحنه‌های نبرد، شبه‌نظامیان شیعه اولین نیروهایی بودند که منطقه را خالی می‌کردند در حالی که ارتش و نیروهای ضد تروریسم، چنان تا آخرین لحظه ممکن با داعش می‌جنگیدند که کم از سناریوهای هالیوودی نداشت.
-‏
-‏در بازپس‌گیری و پاکسازی شهرها پس از شکست داعش، نیروهای شیعه فقط در عملیات مربوط به تکریت مشارکت کردند که نتیجه آن هم  گزارش‌های متعددی از قتل و غارت و جنایت‌های حقوق بشری. به عبارت دیگر، نیروهای مسلح شیعه برای گرفتن انتقام  از هم‌قبیله‌های صدام در عملیات تکریت مشارکت کردند.
-‏
-‏مناطقی هم که پس از نابودی داعش، تحت کنترل شیعیان قرار گرفتند (العوجه و جرف الصخر) تا همین امروزه، منشا بحران‌های سیاسی و اقتصادی و امنیتی بوده‌اند.
-‏
-‏#عراق #تکریت #العوجه
-‏
-‏@arabian_nights_101
 16:49
 1405/09/19
 
@@ -5682,14 +5650,6 @@ src :@GeoPWatch
 
 
 
-src :@GeoPWatch
-‏🇦🇺⚡️ - Australia's biggest banks and financial services firms have called for an emergency meeting with government regulators over wave of cyberattacks, which have targeted Woolworths, Australia Post and National Australia Bank.  @GeoPWatch
-05:49
-1405/09/19
-
-
-
-
 src :@mwarmonitor
 ‏🔴 نتانیاهو: ما با روزهایی طوفانی و پرآشوب روبرو هستیم، و به شما می‌گویم: با هم بر مشکلات غلبه خواهیم کرد و با هم پیروز خواهیم شد!
 ‏
@@ -6177,22 +6137,4 @@ src :@bricsnews
 ‏
 ‏@BRICSNews
 21:20
-1405/09/18
-
-
-
-
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‏ ‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏⁠دو عضو خانواده یکی از اعدام‌شدگان اعتراضات دی۴۰۴ به اعدام محکوم شدند
-‏ 
-‏اسماعیل دولت‌آبادی‌نژاد و یک زندانی دیگر با نام خانوادگی رمضانی‌پور، در ارتباط با اعتراضات سراسری دی‌ماه ۱۴۰۴، از سوی شعبه اول دادگاه انقلاب مشهد به اعدام محکوم شده‌اند.
-‏ 
-‏خبرگزاری «هرانا» به نقل از یک منبع مطلع گزارش داده این دو شهروند در پرونده‌ای مشترک با ابراهیم دولت‌آبادی‌نژاد، مهدی رسولی و محمدرضا میری، سه زندانی بازداشت‌شده در اعتراضات دی۴۰۴ که در اردیبهشت‌ماه امسال اعدام شدند، محاکمه شده‌اند.
-‏ 
-‏این گزارش افزوده اسماعیل دولت‌آبادی‌نژاد برادر و آقای رمضانی‌پور برادر همسر ابراهیم دولت‌آبادی‌نژاد هستند.
-‏ 
-‏با نزدیک شدن به سالگرد اعتراضات دی۴۰۴ قوه قضاییه جمهوری اسلامی در اقدامی سازمانیافته صدور احکام اعدام علیه بازداشت‌شدگان این اعتراضات را افزایش داده است.
-21:07
 1405/09/18
