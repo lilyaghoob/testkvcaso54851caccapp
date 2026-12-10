@@ -1,3 +1,57 @@
+src :@ClashReport
+[عکس]
+‏The new Israeli government led by Gadi Eisenkot has held its first cabinet meeting.
+02:41
+1405/09/20
+
+
+
+
+src :@rnintel
+‏🇺🇸🇮🇱⚡- Israel's ambassador to the US will resign tonight.
+02:41
+1405/09/20
+
+
+
+
+src :@ClashReport
+[عکس]
+‏The Iranian strike that killed six U.S. soldiers in Kuwait on March 1 also wounded at least 43 others, more than previously reported. 
+‏
+‏The U.S. military redacted the figure from its investigation, prompting bipartisan Senate scrutiny over transparency and accountability. 
+‏
+‏Survivors have accused commanders of ignoring intelligence warnings and failing to provide adequate defenses.
+‏
+‏Source: WaPo
+02:40
+1405/09/20
+
+
+
+
+src :@rnintel
+‏🇮🇱⚡- Eisenkot's government.
+02:39
+1405/09/20
+
+
+
+
+src :@Indypersian
+[عکس]
+‏♦️حمید مهاوی، عضو کمیسیون کشاورزی اتاق بازرگانی، با اشاره به افزایش ۸۰۰ تا ۹۰۰ درصدی قیمت خوراک و نهاده‌های مورد استفاده در پرورش آبزیان نسبت به مدت مشابه سال گذشته، هشدار داد که در صورت تداوم شرایط کنونی و اقدام نکردن دولت، ایران به واردکنندهٔ ماهی از چین و دیگر کشورها تبدیل خواهد شد.
+‏مهاوی گفت که قیمت هر کیلوگرم جو از ۱۰ تا ۱۵ هزار تومان در تیر و مرداد سال گذشته به ۶۰ هزار تومان رسیده و قیمت هر کیلوگرم خوراک آمادهٔ کارخانه‌ها، از جمله کنسانتره و پلت، به حدود ۱۶۰ تا ۱۷۰ هزار تومان افزایش یافته است.
+‏این عضو کمیسیون کشاورزی اتاق بازرگانی افزود که هزینهٔ تمام‌شدهٔ تولید هر کیلوگرم ماهی به ۴۰۰ تا ۴۵۰ هزار تومان رسیده است، در حالی که قیمت فروش آن در محل پرورش ماهی حدود ۳۸۰ هزار تومان است.
+‏مهاوی در ادامه هشدار داد: «اگر وضع به همین شکل ادامه پیدا کند و دولت اقدام مؤثری نکند، این صنعت در آینده منسوخ خواهد شد و ما به کشوری واردکنندهٔ ماهی از چین و دیگر کشورها تبدیل خواهیم شد.»
+‏
+‏@indypersian
+02:37
+1405/09/20
+
+
+
+
 src :@GeoPWatch
 [عکس]
 ‏⚡️🇺🇸🇮🇱 – The new Israeli Foreign Minister, Yair Lapid, has also reportedly held his first phone call with his U.S. counterpart, Marco Rubio.
@@ -2205,14 +2259,6 @@ src :@rnintel
 
 
 
-src :@rnintel
-‏🇮🇱⚡- Ra'am, one of the two Arab parties, has voted in favor of the Eisenkot government.
-23:40
-1405/09/19
-
-
-
-
 src :@MilitarryWorld
 ‏🔴فهرست مشترک عربی به دولت آیزنکوت رای منفی دادند!
 ‏
@@ -2238,14 +2284,6 @@ src :@samueltarikh
 ‏
 ‏هم اکنون رأی گیری در پارلمان اسرائیل برای تشکیل دولت آیزنکوت آغاز شد.
 23:39
-1405/09/19
-
-
-
-
-src :@rnintel
-‏🇮🇱⚡- Avigdor Lieberman of Yisrael Beiteinu votes in favor of the Eisenkot government.
-23:38
 1405/09/19
 
 
@@ -2821,22 +2859,6 @@ src :@tabzlive
 ‏
 ‏It’s all so simple. We should pay the lowest Interest Rate of any country in the World because, without us, those countries would not be elite, they would be bankrupt!
 22:49
-1405/09/19
-
-
-
-
-src :@Indypersian
-[عکس]
-‏♦️نیروی هوایی ایالات متحده دسترسی به «پلتفرم وان» (Platform One)، سامانه اصلی ارائه نرم‌افزار خود را پس از آنکه یک شرکت هوش مصنوعی کدهای ساخت چین را در برخی از برنامه‌های آن شناسایی کرد، محدود کرده است.
-‏
-‏به گفته دو منبع آگاه، شرکت هوش مصنوعی «امریکن اینتلیجنس» که در حوزه امنیت ملی فعالیت می‌کند، این موضوع را در ماه نوامبر به ارتش آمریکا اطلاع داده بود؛ موضوعی که در یادداشت وبلاگی این شرکت در ۲۷ نوامبر نیز به آن اشاره شده است. با این حال، رویترز نتوانسته به‌طور مستقل تأیید کند که اعمال این محدودیت مستقیماً ناشی از کشف کدهای چینی بوده است.
-‏
-‏این دومین بار طی دو ماه گذشته است که نیروی هوایی آمریکا به دلیل نگرانی‌های امنیت سایبری ناچار به محدود کردن دسترسی به یکی از برنامه‌های بزرگ فناوری اطلاعات خود می‌شود. ماه گذشته نیز گزارش شده بود که «کلود وان» (Cloud One)، سامانه رایانش ابری نیروی هوایی که میزبان سامانه «پلتفرم وان» است، در پی یک رخنه امنیتی مسدود شده بود.
-‏
-‏
-‏@INDYPERSIAN
-22:48
 1405/09/19
 
 
