@@ -1,3 +1,23 @@
+src :@didarnews1
+[عکس]
+‏🔴محسن رضایی: قصاب غزه شکست خورد و کنار رفت 
+‏
+‏دبیر شورای عالی امنیت ملی:
+‏🔹 ⁧قصاب غزه⁩ که رویای شکست ایران و تغییر چهره منطقه را در سر داشت، مانند حامیانش در واشنگتن شکست خورد و کنار رفت. 
+‏
+‏🔹 این عاقبت سیاست‌هایی است که بر توهم و جنایت بنا شده است. 
+‏
+‏🔹 شکست در برابر ایران، پایان رویاهای توسعه‌طلبانه‌ او و رژیم صهیونی و آغاز پاسخگویی در برابر جنایاتشان است.
+‏
+‏#دیدار_نیوز
+‏didarnews.ir
+‏@didarnews1| @didarnewsir
+10:17
+1405/09/20
+
+
+
+
 src :@guard_warriors
 [عکس]
 ‏✪ ارتش فدرال آلمان گزارش می‌دهد که در روزهای اخیر، پنجمین هواپیمای گشتی و شناسایی پایه جدید ساخت آمریکا، مدل P-8A «Poseidon»، برای نیروی دریایی آلمان، در پایگاه هوایی نوردهولتز، آلمان، تحویل داده شده است. (عکس 1)
@@ -1531,21 +1551,6 @@ src :@ClashReport
 src :@rnintel
 ‏🇺🇸🇮🇱⚡- Israel's ambassador to the US will resign tonight.
 02:41
-1405/09/20
-
-
-
-
-src :@ClashReport
-[عکس]
-‏The Iranian strike that killed six U.S. soldiers in Kuwait on March 1 also wounded at least 43 others, more than previously reported. 
-‏
-‏The U.S. military redacted the figure from its investigation, prompting bipartisan Senate scrutiny over transparency and accountability. 
-‏
-‏Survivors have accused commanders of ignoring intelligence warnings and failing to provide adequate defenses.
-‏
-‏Source: WaPo
-02:40
 1405/09/20
 
 
@@ -4095,18 +4100,6 @@ src :@Mena_Live
 
 
 
-src :@didarnews1
-‏🔴مدارس و دانشگاه های همه استان های کشور به جز قم تعطیل شد
-‏
-‏#دیدار_نیوز
-‏didarnews.ir
-‏@didarnews1| @didarnewsir
-22:03
-1405/09/19
-
-
-
-
 src :@Artemis_Force
 [عکس]
 ‏در کنگره ایالات متحده، طرح قانونی دفاعی برای سال مالی 2027 به مبلغ 1.141 تریلیون دلار توافق شد.
@@ -6644,25 +6637,4 @@ src :@RASTAKHIZ_PERSIAN
 ‏
 ‏@RASTAKHIZ_PERSIAN
 11:09
-1405/09/19
-
-
-
-
-src :@RASTAKHIZ_PERSIAN
-[عکس]
-‏🔶 سامانه Viper Shield؛ سامانه جنگ الکترونیک نسل جدید برای محافظت از جنگنده‌های F-16
-‏
-‏🔹 سامانه AN/ALQ-254(V)1 Viper Shield ساخت شرکت L3Harris، یک مجموعه یکپارچه جنگ الکترونیک دیجیتال است که برای شناسایی و مقابله با تهدیدات راداری طراحی شده است. این سامانه با دریافت و تحلیل امواج راداری، می‌تواند منابع تهدید را شناسایی کرده و با تولید پارازیت و اقدامات فریب‌دهنده، فرایند کشف و قفل راداری روی جنگنده را مختل کند.
-‏
-‏🔹 سامانه Viper Shield از فناوری DRFM (حافظه دیجیتال فرکانس رادیویی) استفاده می‌کند؛ فناوری‌ای که امکان دست‌کاری و بازتولید سیگنال‌های راداری را برای ایجاد اهداف کاذب یا گمراه‌کردن سامانه رهگیری فراهم می‌کند. معماری دیجیتال و نرم‌افزارمحور آن نیز امکان به‌روزرسانی در برابر تهدیدات راداری جدید را فراهم می‌سازد. 
-‏
-‏🔹 این سامانه برای نصب داخلی در F-16 Block 70/72 یا به‌صورت غلاف خارجی و ارتقا روی نسخه‌های قدیمی‌تر طراحی شده است. 
-‏
-‏#ViperShield 
-‏#F16 
-‏#L3Harris 
-‏
-‏@RASTAKHIZ_PERSIAN
-10:19
 1405/09/19
