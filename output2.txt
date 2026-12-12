@@ -1229,16 +1229,6 @@ src :@tabzlive
 
 
 
-src :@IranintlTV
-[فایل]
-‏🎧نسخه صوتی ۲۴ با فرداد فرحزاد: احتمال آغاز جنگ، روی میز دولت آیزنکوت
-‏@iranintlTV
-01:38
-1405/09/21
-
-
-
-
 src :@wfwitness
 [عکس]
 ‏⚡️🇺🇸🇨🇺 The Atlantic: U.S. President Donald Trump is weighing military action aimed at ousting Cuba’s senior leadership—potentially before New Year’s Day—following the collapse of secret negotiations and the regime's rejection of safe-passage exile offers.
@@ -1694,14 +1684,6 @@ src :@Shin_Persian
 ‏https://fromiran.sh1n.org/incidents/V_x6syax29d5ItSd6Ri3cSFZ
 ‏
 ‏𝕏  ·  @shin_persian
-00:39
-1405/09/21
-
-
-
-
-src :@rnintel
-‏🇺🇸☪️⚡️- "My staff and I are closely following the news of a shooting at the Milwaukee Islamic Dawah Center. As we learn more and as the first responders do their important work, we are praying for all those on the scene, their families, and everyone affected by this violence." - Tony Evers, Governor of Wisconsin, in a statement posted to X.
 00:39
 1405/09/21
 
