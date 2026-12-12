@@ -1,7 +1,74 @@
+src :@mohem_mat
+[عکس]
+‏خانم شهردار جدید لس آنجلس معاونان و مدیران ارشد شهرداری را منصوب کرد. همگی زن:
+‏
+‏🔗 بهمن كلباسى (@bbckalbasi) 
+‏
+‏@mohem_mat
+10:42
+1405/09/21
+
+
+
+
+src :@Shin_Persian
+‏Shin ✓ @hey_itsmyturn
+‏
+‏Jet activity heard over Omidiyeh.
+‏
+‏10:38 local | 0708Z
+‏Khuzestan Province, Iran
+‏
+‏[Delayed Post via FromIran · 120-second delay]
+‏https://fromiran.sh1n.org/incidents/45KkdSpNZHy7_w5Pimr7omiR
+‏
+‏ترجمه خودکار فارسی
+‏
+‏صدای فعالیت جت‌ها بر فراز امیدیه شنیده شد.
+‏
+‏۱۰:۳۸ به وقت محلی | 0708Z (۱۰:۳۸ به وقت تهران)
+‏استان خوزستان، ایران
+‏
+‏[ارسال با تأخیر از طریق FromIran · ۱۲۰ ثانیه تأخیر]
+‏https://fromiran.sh1n.org/incidents/45KkdSpNZHy7_w5Pimr7omiR
+‏
+‏𝕏  ·  @shin_persian
+10:40
+1405/09/21
+
+
+
+
+src :@WAR_ROOM_NEWS
+‏🔻سازمان عملیات تجارت دریایی بریتانیا از وقوع یک حادثه برای یک کشتی در ۱۵ مایلی شمال شرق خصب در عمان خبر داد
+10:39
+1405/09/21
+
+
+
+
+src :@MilitarryWorld
+‏🔴وال استریت ژورنال به نقل از منابع: ترامپ توافق چندمیلیارددلاری با عربستان برای ارائه فناوری هسته‌ای غیرنظامی را نهایی نخواهد کرد، مگر اینکه ریاض به پیمان ابراهیم بپیوندد.
+‏
+‏@MilitarryWorld | Parsa
+10:39
+1405/09/21
+
+
+
+
 src :@samueltarikh
 ‏نشریه آتلانتیک:
 ‏
 ‏آخرین مذاکرات محرمانه میان کوبا و آمریکا به شکست انجامیده است، به گفته منابع آگاه، رهبران کوبا پیشنهاد واشینگتن برای خروج امن و اقامت در خارج از کشور را رد کرده‌اند، ترامپ پیش از آغاز ترکیب جدید کنگره آمریکا در ماه آینده، قصد حمله فوری به کوبا را دارد.
+10:37
+1405/09/21
+
+
+
+
+src :@tabzlive
+‏🇷🇸⚡️ — Around 300 patients arrived at the Obrenovac Health Center following the large explosions, including children who were all able to receive medical care.
 10:37
 1405/09/21
 
@@ -3056,14 +3123,6 @@ src :@Navy_Iranian
 
 
 
-src :@WAR_ROOM_NEWS
-‏آژیر هشدار حملات در ریاض عربستان
-00:02
-1405/09/21
-
-
-
-
 src :@tglobaleye
 [عکس]
 ‏#BREAKING | 🇺🇸 — Shooting Reported at Milwaukee Islamic Center. Police are responding to an active shooting scene at the Islamic Dawa Center in Milwaukee, Wisconsin.
@@ -3293,34 +3352,6 @@ src :@jangaavaran1390
 ‏
 ‏https://jangaavaran.ir/t55-tank-upgrade
 23:45
-1405/09/20
-
-
-
-
-src :@Shin_Persian
-‏Shin ✓ @hey_itsmyturn
-‏
-‏Another missile launched toward the sea from Jask.
-‏
-‏23:41 local | 2011Z
-‏Hormozgan Province, Iran
-‏
-‏[Delayed Post via FromIran · 120-second delay]
-‏https://fromiran.sh1n.org/incidents/DD7gQ465U6AHh2pXZach61E2
-‏
-‏ترجمه خودکار فارسی
-‏
-‏موشک دیگری از جاسک به سوی دریا شلیک شد.
-‏
-‏۲۳:۴۱ به وقت محلی | 2011Z (۲۳:۴۱ به وقت تهران)
-‏استان هرمزگان، ایران
-‏
-‏[پست با تأخیر از طریق FromIran · ۱۲۰ ثانیه تأخیر]
-‏https://fromiran.sh1n.org/incidents/DD7gQ465U6AHh2pXZach61E2
-‏
-‏𝕏  ·  @shin_persian
-23:43
 1405/09/20
 
 
@@ -3740,17 +3771,6 @@ src :@OSINTWarfare
 
 
 
-src :@ClashReport
-[عکس]
-‏The U.S. Treasury provided Venezuela with a short-term loan to repay nearly $3 billion in debt to the Inter-American Development Bank, paying the bank directly through its Exchange Stabilization Fund.
-‏
-‏Source: Bloomberg
-22:59
-1405/09/20
-
-
-
-
 src :@Americana_ir
 [عکس]
 ‏🔻اکسیوس مدعی شد ایران پیشنهاد کمک بشردوستانه آمریکا را رد کرد
@@ -3829,17 +3849,6 @@ src :@Farsi_Iranwire
 ‏
 ‏@Farsi_Iranwire
 22:36
-1405/09/20
-
-
-
-
-src :@MilitarryWorld
-[عکس]
-‏🔴حدود ۲۰ دقیقه پیش، نیروی دریایی سپاه پاسداران انقلاب اسلامی یک موشک کروز ضد کشتی را از جاسک به سمت تنگه هرمز شلیک کرد.
-‏
-‏@MilitarryWorld | Parsa
-22:28
 1405/09/20
 
 
@@ -3924,27 +3933,6 @@ src :@Mena_Live
 ‏The new Israeli Minister of Defense, Avigdor Lieberman, held his first working meeting this morning with the Chief of Staff: Iran, Gaza, West Bank, southern Syria, southern Lebanon were discussed.
 ‏
 ‏@Mena_Live
-22:06
-1405/09/20
-
-
-
-
-src :@mohem_mat
-‏«سپر آسمان»؛ طرح غرب برای رهگیری موشک‌های روسیه بر فراز اوکرای ن
-‏
-‏
-‏اظهارات اخیر رئیس‌جمهور اوکراین درباره احتمال استفاده از جنگنده‌های کشورهای متحد برای مقابله با پهپادهای شاهد و موشک‌های کروز روسیه، بار دیگر طرحی را که پیش‌تر شماری از پژوهشگران فرانسوی پیشنهاد کرده بودند، به کانون توجه بازگردانده است.
-‏
-‏به گزارش ایلنا، روزنامه فرانسوی «لو فیگارو» به نقل از خاویر تیتلمان، مشاور امور دفاعی و از بنیان‌گذاران ابتکار «سپر آسمان فرانسه» (SkyShield France)، گزارش داد که اوکراین به‌طور رسمی خواستار اجرای این طرح برای رهگیری موشک‌های روسیه شده است؛ ابتکاری که به گفته تیتلمان، لهستان از آن حمایت می‌کند و با موافقت آمریکا نیز روبه‌رو شده است.
-‏
-‏ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، سه‌شنبه گذشته در این‌باره گفت: «شرکای ما می‌توانند از هواپیماهای خود برای انهدام پهپادهای شاهد و موشک‌های کروز استفاده کنند. این اقدامی دفاعی است و به معنای حمله به هیچ‌کس نیست.»
-‏
-‏این اظهارات در حالی مطرح شد که تنها دو هفته از سقوط سه فروند موشک کروز روسی از نوع «خا-۱۰۱» در خاک لهستان گذشته بود؛ حادثه‌ای که دونالد توسک، نخست‌وزیر لهستان، آن را اقدامی تحریک‌آمیز خواند و احتمال داد با رزمایش‌های نظامی ائتلاف «داوطلبان» در این کشور ارتباط داشته باشد.
-‏
-‏همچنین، منابع دیپلماتیک در اوایل دسامبر به خبرگزاری فرانسه گفتند که ورشو در حاشیه نشست سفیران کشورهای عضو ناتو، خواستار دریافت مجوز برای رهگیری موشک‌ها در حریم هوایی اوکراین شده است؛ درخواستی که مقام‌های لهستان آن را تکذیب کردند.
-‏
-‏@mohem_mat
 22:06
 1405/09/20
 
@@ -4257,19 +4245,6 @@ src :@tglobaleye
 ‏
 ‏🌐 — The Global Eye | Subscribe ✈️
 20:54
-1405/09/20
-
-
-
-
-src :@tabzlive
-[عکس]
-‏🇺🇸🇷🇺🇺🇦⚡️ — NEW: President Trump announced on Truth Social that Russian President Vladimir Putin agreed to holiday ceasefires in Ukraine from December 31 to January 2 and January 6 to January 8, allowing both countries to celebrate New Year’s and Orthodox Christmas in peace.
-‏
-‏An additional ceasefire from December 24 to 26 has been proposed and is being considered by both sides.
-‏
-‏Trump also announced that a prisoner exchange negotiated in Abu Dhabi had been finalized, involving the release of 3,404 prisoners, with 1,702 from each country.
-20:53
 1405/09/20
 
 
@@ -6491,17 +6466,4 @@ src :@mwarmonitor
 ‏
 ‏@mwarmonitor
 10:48
-1405/09/20
-
-
-
-
-src :@mwarmonitor
-[عکس]
-‏🔴ایران در دستور کار است؟
-‏
-‏آویگدور لیبرمن، وزیر دفاع تازه‌منصوب‌شده اسرائیل، نخستین نشست کاری خود را با ایال زامیر، رئیس ستاد کل ارتش اسرائیل، برگزار کرد.
-‏
-‏@mwarmonitor
-10:40
 1405/09/20
