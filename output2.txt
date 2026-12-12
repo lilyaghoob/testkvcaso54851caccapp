@@ -1,3 +1,26 @@
+src :@selena_updates
+[عکس]
+‏The UK Atomic Energy Authority (UKAEA), responsible for Britain's nuclear fusion research, has suspended several operations following a cybersecurity breach on Wednesday, December 9. 
+‏
+‏Microsoft 365 services, including email and Teams, remain inaccessible to employees, with disruptions expected to continue into next week.
+‏
+‏The agency confirmed that the incident has been contained and that all operational facilities remain safe and secure. Britain's National Cyber Security Centre (NCSC), part of GCHQ, is assisting the investigation.
+22:20
+1405/09/21
+
+
+
+
+src :@MilitarryWorld
+‏🔴واردات خودروهای سواری از خارج به مناطق آزاد و ویژه اقتصادی از ۲۲ آذر، با هدف مدیریت منابع ارزی تا اطلاع بعدی ممنوع شد.
+‏
+‏@MilitarryWorld | Parsa
+22:18
+1405/09/21
+
+
+
+
 src :@Shin_Persian
 ‏Shin ✓ @hey_itsmyturn
 ‏
@@ -776,7 +799,7 @@ src :@tglobaleye
 
 
 src :@intelslava
-‏🇺🇸🇺🇦⚡ Trump accused Zelensky of "slowing down peace efforts" during a tense phone call, the Financial Times reports.
+‏🇺🇸🇺🇦⚡️ — Trump accused Zelensky of "slowing down peace efforts" during a tense phone call, the Financial Times reports.
 ‏
 ‏@IntelSlava
 20:58
@@ -1965,7 +1988,7 @@ src :@cataphract1
 
 
 src :@intelslava
-‏🇺🇦🇺🇸⚡ Ukrainian education is developing in an anomalous way: the number of historians is growing disproportionately, while technical researchers are disappearing. Over the past 25 years, the field of history has doubled—an increase of 100%, reaching 2,000 individuals—whereas the technical sector has shrunk by 79.5%, with the number of researchers falling from 122,545 to 25,137.
+‏🇺🇦🇺🇸⚡️ — Ukrainian education is developing in an anomalous way: the number of historians is growing disproportionately, while technical researchers are disappearing. Over the past 25 years, the field of history has doubled—an increase of 100%, reaching 2,000 individuals—whereas the technical sector has shrunk by 79.5%, with the number of researchers falling from 122,545 to 25,137.
 ‏
 ‏Educational reforms have served a geopolitical purpose. Nearly all foreign grants from Western nations are directed toward a single focus: researching the Holodomor—a tragedy from a century ago—or the role of "Russian oppressors." Until 2012, such work was funded exclusively by the Ukrainian diaspora.
 ‏
@@ -2307,16 +2330,6 @@ src :@naya_foriraq
 ‏
 ‏https://t.me/naya_foriraq
 19:43
-1405/09/21
-
-
-
-
-src :@WAR_ROOM_NEWS
-‏آیزنکوت امشب جلسات امنیتی از جمله دیدار با لیبرمن برگزار خواهد کرد. - دفتر نخست وزیر اسرائیل.
-‏
-‏🆔@WAR_ROOM_NEWS
-19:42
 1405/09/21
 
 
@@ -3127,14 +3140,6 @@ src :@naya_foriraq
 
 
 
-src :@WAR_ROOM_NEWS
-‏شلیک موشکی مجدد به سمت تنگه هرمز.
-18:40
-1405/09/21
-
-
-
-
 src :@tabzlive
 [عکس]
 ‏🇹🇷🇸🇦⚡️ — Turkish President Erdoğan met with Saudi Arabia’s defense minister in Istanbul and held a phone call with Saudi Crown Prince Mohammed bin Salman today to discuss the war in Yemen.
@@ -3216,25 +3221,6 @@ src :@naya_foriraq
 ‏🇱🇧🔻قطع طريق سليم سلام بالعاصمة بيروت من قبل أنصار المقاومة، إحتجاجاً على قرارات السلطة اللبنانية المتصهينة.
 ‏
 ‏https://t.me/naya_foriraq
-18:19
-1405/09/21
-
-
-
-
-src :@IranintlTV
-[عکس]
-‏🔻تیم فوتبال استقلال در دیداری معوقه از هفته یازدهم لیگ برتر فوتبال ایران، در ورزشگاه قلعه‌حسن‌خان با نتیجه دو بر صفر شمس‌آذر قزوین را شکست داد تا به جمع تیم‌های ۳۰ امتیازی بالای جدول اضافه شود.
-‏
-‏🔹آبی‌پوشان در دقیقه چهارم توسط سعید سحرخیزان به گل نخست رسیدند و در ادامه نیز چند موقعیت گلزنی ایجاد کردند که یکی از آنها با گل آفساید یاسر آسانی همراه بود.
-‏
-‏🔹استقلال در نیمه دوم نیز به حملات خود ادامه داد و پس از برخورد ضربه سر ابوالفضل زمانی به تیر دروازه، سرانجام در دقیقه ۸۳ روی پاس مهدی قایدی و ضربه اسماعیل قلی‌زاده به گل دوم رسید.
-‏
-‏🔹شاگردان سهراب بختیاری‌زاده با این پیروزی ۳۰ امتیازی شدند و با یک بازی کمتر نسبت به سپاهان و پرسپولیس، به دلیل تفاضل گل در رده سوم جدول قرار گرفتند. شمس‌آذر نیز با هدایت وریا غفوری و با ۱۰ امتیاز در جایگاه هفدهم باقی ماند.
-‏
-‏🔹استقلال جمعه هفته جاری در چارچوب هفته شانزدهم لیگ برتر میزبان فجر سپاسی شیراز خواهد بود و هشتم دی‌ماه نیز در دیداری معوقه به مصاف خیبر خرم‌آباد می‌رود.
-‏
-‏@iranintltvsport
 18:19
 1405/09/21
 
@@ -3562,14 +3548,6 @@ src :@tglobaleye
 
 
 
-src :@MilitarryWorld
-‏🔴گادی آیزنکوت، دستور داد عملیات هدف‌گیری در غزه بدون نیاز به تأیید سطح سیاسی برای هر عملیات ادامه یابد  @MilitarryWorld | Parsa
-17:40
-1405/09/21
-
-
-
-
 src :@intelslava
 ‏🇷🇺🇺🇦⚡️ — Zelenskyy's military adviser stated that Russia's Rassvet low Earth orbit (LEO) broadband satellite constellation is already capable of providing communications coverage over Ukrainian territory.
 ‏
@@ -3622,20 +3600,6 @@ src :@P_raetorio
 
 src :@Alibk3
 ‏رئيس الوزراء الصهيوني الجديد غادي آيزنكوت يصدر تعليماته بمواصلة العمل بالاستهدافات في غزة دون الحاجة إلى موافقة المستوى السياسي على كل عملية استهداف.
-17:19
-1405/09/21
-
-
-
-
-src :@Indypersian
-[عکس]
-‏♦️اسکات بسنت، وزیر خزانه‌داری آمریکا، در پیامی در شبکه اجتماعی اکس اعلام کرد که محاصره دریایی آمریکا عملاً صادرات نفت ایران به چین، بزرگ‌ترین خریدار نفت ایران، را متوقف کرده است.
-‏
-‏او با اشاره به افزایش واردات نفت خام چین در ماه نوامبر گفت که واردات نفت این کشور نسبت به ماه قبل ۲۰ درصد افزایش یافته و به بالاترین سطح خود در سال جاری رسیده است. بسنت این روند را نشانه‌ای از امکان جایگزینی نفت ایران با منابع تأمین دیگر دانست و نوشت که حکومت ایران اکنون درمی‌یابد نفت این کشور تا چه اندازه برای بازار جهانی قابل جایگزین شدن است.
-‏
-‏این اظهارات در ادامه سیاست فشار اقتصادی دولت آمریکا علیه جمهوری اسلامی مطرح می‌شود. وزارت خزانه‌داری آمریکا در ۱۷ آذر نیز از اعمال تحریم‌های جدید علیه شبکه‌ای از شرکت‌ها و واسطه‌های کشتیرانی متهم به تسهیل انتقال نفت ایران خبر داده بود. 
-‏@indypersian
 17:19
 1405/09/21
 
