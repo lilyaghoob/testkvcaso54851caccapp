@@ -1,3 +1,43 @@
+src :@ClashReport
+[عکس]
+‏Belgian Prime Minister Bart De Wever will submit his government’s resignation after coalition budget talks collapsed.
+‏
+‏His party sought €10 billion in spending cuts and additional revenue, while its socialist coalition partner pushed for higher taxes on the wealthy. 
+‏
+‏King Philippe, who rejected De Wever’s previous resignation in November, could call early elections or appoint someone else to form a government.
+‏
+‏Source: POLITICO
+15:15
+1405/09/21
+
+
+
+
+src :@wfwitness
+‏⚡️🇺🇸🇱🇧🇱🇧🇮🇱🇫🇷🇩🇪🇬🇧🇨🇭🇮🇹🇪🇬🇸🇦🇶🇦🇧🇭🇲🇦🇦🇪🇯🇴 Al-Ashraq: The US administration is preparing to launch the Lebanon Sovereignty Initiative, with invitations already sent to several countries, including France, Germany, the United Kingdom, Switzerland, Italy, Egypt, Saudi…
+15:12
+1405/09/21
+
+
+
+
+src :@Indypersian
+[عکس]
+‏♦️نمایندگی جمهوری اسلامی ایران در آژانس بین‌المللی انرژی اتمی
+‏روز شنبه ۲۱ آذر با انتقاد از اظهارات رافائل گروسی، مدیرکل این آژانس، توصیف تخریب تأسیسات هسته‌ای تحت پادمان به‌عنوان یک «موفقیت نظامی» را نقض تعهدات قانونی او دانست.
+‏
+‏نمایندگی جمهوری اسلامی ایران اعلام کرد که رفتار مدیرکل می‌تواند علاوه بر مسئولیت فردی او، موجب ایجاد «مسئولیت بین‌المللی» برای آژانس شود و به عادی‌سازی حملات نظامی علیه تأسیسات هسته‌ای صلح‌آمیز کمک کند.
+‏
+‏این نمایندگی همچنین با تأکید بر لزوم پاسخگویی گروسی در قبال اختیاراتی که به او واگذار شده است، وجود اعتماد متقابل را پیش‌شرط هرگونه همکاری معنادار کشورهای عضو با آژانس بین‌المللی انرژی اتمی دانست.
+‏این بیانیه در واکنش به مصاحبهٔ رافائل گروسی با روزنامهٔ نیویورک‌تایمز در روز چهارشنبه منتشر شده است. گروسی در این مصاحبه جنگ ۱۲ روزه در خرداد ۱۴۰۴ را از نظر نظامی موفق توصیف کرد و گفت حمله‌ها برنامهٔ هسته‌ای ایران را به‌طور قابل‌توجهی به عقب راند.
+‏
+‏@indypersian
+15:12
+1405/09/21
+
+
+
+
 src :@Shin_Persian
 ‏Shin ✓ @hey_itsmyturn
 ‏
@@ -2113,15 +2153,6 @@ src :@Farsi_Iranwire
 ‏
 ‏@Farsi_Iranwire
 12:14
-1405/09/21
-
-
-
-
-src :@wfwitness
-[عکس]
-‏⚡️🇷🇸 Telegraf: At least 200 people, including 20 children, hospitalized following explosion in Barič, Serbia.  @wfwitness  💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-12:12
 1405/09/21
 
 
@@ -5739,39 +5770,4 @@ src :@mwarmonitor
 ‏
 ‏@mwarmonitor
 15:29
-1405/09/20
-
-
-
-
-src :@selena_updates
-[عکس]
-‏Israel conducted overnight raids in the villages of Jamla and Abdin in the Yarmouk Basin, near the Syria–Jordan–Israel border triangle, arresting at least 3 local residents. 
-‏
-‏The operation involved at least 5 military vehicles, supported by helicopters and UAVs. The raids took place in the same area where 6 Islamist militants attempted to infiltrate Israeli territory last Friday.
-‏
-‏*The yellow dots on the map are Israeli bases.
-15:15
-1405/09/20
-
-
-
-
-src :@RASTAKHIZ_PERSIAN
-[عکس]
-‏🔶 ونتور از سامانه هوشمند پایش فضا رونمایی کرد.
-‏
-‏🔹شرکت آمریکایی Vantor از سامانه هوشمند Space Sentry رونمایی کرده است؛ ابزاری مبتنی بر هوش مصنوعی که با ترکیب تصاویر ماهواره‌ای، اطلاعات مداری و داده‌های حسگرها، رفتار ماهواره‌ها و فضاپیماها را به‌صورت مستمر بررسی می‌کند. این سامانه قادر است تغییرات، جابه‌جایی‌ها و فعالیت‌های مشکوک را شناسایی و برای بررسی بیشتر به تحلیلگران هشدار دهد.
-‏
-‏🔹ونتور برای نمایش قابلیت‌های آن، تصاویر تازه‌ای از محفظه محموله فضا پیمای آزمایشی چین Shenlong و همچنین ماهواره جاسوسی Kosmos-2550 که یک ماهواره نظامی شناسایی دریایی روسیه است منتشر کرده است. این سامانه از ۸ دسامبر در دسترس قرار گرفته است.
-‏
-‏🔹اهمیت Space Sentry در این است که به‌جای اتکا به یک تصویر، رفتار یک هدف فضایی را در طول زمان بررسی می‌کند. و می‌تواند تغییر وضعیت اجزای یک ماهواره، باز شدن پنل‌ها یا نزدیک شدن و جدایی اجرام فضایی را با مشاهدات قبلی مقایسه کند. این قابلیت در حوزه‌ای که به آن Space Domain Awareness (SDA) گفته می‌شود، اهمیت اطلاعاتی و نظامی قابل توجهی دارد.
-‏
-‏Bravo
-‏
-‏#Vantor 
-‏#Kosmos #Shenlong
-‏
-‏@RASTAKHIZ_PERSIAN
-15:13
 1405/09/20
