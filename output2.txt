@@ -1579,16 +1579,6 @@ src :@selena_updates
 
 
 
-src :@IranintlTV
-[فایل]
-‏🎧نسخه صوتی چشم‌انداز: جیره‌بندی نان و تعطیلی کشور به خاطر بحران گاز
-‏@iranintlTV
-22:37
-1405/09/22
-
-
-
-
 src :@Navy_Iranian
 [عکس]
 ‏جالبی طرح Skjold نروژی اینه که اولین شناور  سال 1999 وارد خدمت شده !!! (شناور های بعدی که اصلاح شده هستن 2010)
@@ -5763,14 +5753,4 @@ src :@bricsnews
 ‏
 ‏@BRICSNews
 04:01
-1405/09/22
-
-
-
-
-src :@Mena_Live
-‏Opposition Leader Netanyahu: “We have only just begun.”
-‏
-‏@Mena_Live
-02:43
 1405/09/22
