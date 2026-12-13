@@ -12,6 +12,19 @@ src :@Farsi_Iranwire
 
 
 
+src :@intelslava
+[عکس]
+‏🇷🇺🇺🇦⚡️ — Russian attack on Dnipropetrovsk.
+‏
+‏Reports of a large fire.
+‏
+‏@IntelSlava
+00:12
+1405/09/23
+
+
+
+
 src :@Indypersian
 [عکس]
 ‏♦️جاسم محمد البدیوی، دبیرکل شورای همکاری خلیج فارس، روز یکشنبه ۲۲ آذر در سی‌امین نشست مشترک وزیران شورای همکاری خلیج فارس و اتحادیه اروپا در بروکسل، از کشورهای اروپایی خواست برای اجرای کامل قطع‌نامه ۲۸۱۷ شورای امنیت سازمان ملل متحد و پاسخگو کردن عاملان حملات منتسب به جمهوری اسلامی ایران علیه کشورهای عضو شورای همکاری اقدام کنند.
@@ -34,20 +47,6 @@ src :@wfwitness
 [عکس]
 ‏⚡️🇺🇸🇮🇷 U.S. CENTCOM:  🚫 CLAIM: Iran’s Islamic Revolutionary Guard Corps (IRGC) claims five commercial vessels struck naval mines today while transiting international shipping lanes in the Strait of Hormuz. This is FALSE.  ✅ FACT: NO ships have ever hit sea…
 00:06
-1405/09/23
-
-
-
-
-src :@IranintlTV
-[عکس]
-‏کایا کالاس، مسئول سیاست خارجی اتحادیه اروپا، یکشنبه ۲۲ آذر در نشست مشترک وزیران این اتحادیه و شورای همکاری خلیج فارس در بروکسل، گفت: «جمهوری اسلامی همچنان به نفتکش‌ها در تنگه هرمز حمله می‌کند و حوثی‌ها نیز از یمن به‌طور بی‌رویه عربستان سعودی را هدف قرار می‌دهند و هر دو خاورمیانه را بی‌ثبات می‌کنند.»
-‏
-‏مسئول سیاست خارجی اتحادیه اروپا گفت عملیات دریایی «آسپیدس» از کشتیرانی در دریای سرخ محافظت می‌کند و کشورهای عضو این اتحادیه نیز از توان پدافند هوایی شرکای خود در خلیج فارس حمایت می‌کنند. او همچنین بر تلاش اروپا برای حفظ آزادی کشتیرانی تاکید کرد.
-‏
-‏کالاس ادامه داد: «حزب‌الله در لبنان تضعیف شده، اما هنوز توان خود را به‌طور کامل از دست نداده است و اتحادیه اروپا در حال راه‌اندازی ماموریتی جدید برای آموزش نیروهای امنیتی لبنان و ارائه مشاوره به آن‌هاست.»
-‏https://iranintl.com/202612131192
-00:03
 1405/09/23
 
 
@@ -931,20 +930,6 @@ src :@intelslava
 
 
 
-src :@intelslava
-‏🇵🇱🇷🇺🇪🇺⚡️ — Russia has failed to capture Donbas in 13 years, let alone all of Europe. While Ukrainians are fighting, we have time to rearm
-‏
-‏— Sikorski.
-‏
-‏@IntelSlava
-‏
-‏💧Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom
-22:56
-1405/09/22
-
-
-
-
 src :@IranintlTV
 [عکس]
 ‏لی میجرز، بازیگر سرشناس آمریکایی و ستاره مجموعه‌های تلویزیونی «مرد شش میلیون دلاری» و «مرد حادثه‌جو»، در ۸۷ سالگی درگذشت.
@@ -956,20 +941,6 @@ src :@IranintlTV
 ‏میجرز پس از حضور در مجموعه‌های «دود اسلحه» و «ساعت آلفرد هیچکاک»، با ایفای نقش هیث بارکلی در مجموعه وسترن «دره بزرگ» به شهرت رسید.
 ‏https://iranintl.com/202612135329
 22:54
-1405/09/22
-
-
-
-
-src :@intelslava
-‏🇺🇦🇷🇺⚡️ — There was a pause yesterday; today there are mass launches of Ukrainian UAVs toward Russia.
-‏
-‏At the same time, the Russian Armed Forces have also been striking Ukraine with drones all day. Dnepropetrovsk and Zaporozhye are being hit the most.
-‏
-‏@IntelSlava
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom
-22:53
 1405/09/22
 
 
@@ -1100,22 +1071,6 @@ src :@IranintlTV
 ‏نماینده رهبر جمهوری اسلامی در خراسان رضوی افود: «مردم ما در این مقاومت و تجمعات مردمی، واقعا دنیا را متعجب و متحیر کرده‌اند. این مقاومت متعلق به امروز و ساخته شرایط کنونی نیست، به ما ارث رسیده است.»
 ‏https://iranintl.com/202612132871
 22:45
-1405/09/22
-
-
-
-
-src :@intelslava
-‏🇮🇷⚡️ — The Naval Corps of Iran's Islamic Revolutionary Guard Corps (IRGC) stated that since the start of today, five vessels have struck naval mines in the Strait of Hormuz while traveling along what are claimed to be "unauthorized" routes along the southern side of the strait.
-‏
-‏NASA's Fire Information for Resource Management System (FIRMS) recorded thermal radiation near the southern route off the coast of Oman at 02:08 Coordinated Universal Time (UTC) today, indicating that at least one vessel struck a mine.
-‏
-‏Many of the recent vessel damage incidents were not recorded by NASA's FIRMS system.
-‏
-‏@IntelSlava
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom
-22:44
 1405/09/22
 
 
@@ -1672,18 +1627,6 @@ src :@MilitarryWorld
 
 
 
-src :@WAR_ROOM_NEWS
-‏ترامپ و آیزنکوت در هفته آینده دیدار خواهند کرد
-‏
-‏خبرگزاری الجزیره به نقل از اکسیوس گزارش داد، به نقل از یک مقام اسرائیلی، تدارکات لازم در جریان است تا گادی آیزنکوت هفته آینده در تفریحگاهی در فلوریدا با ترامپ دیدار کند.
-‏
-‏🆔@WAR_ROOM_NEWS
-22:06
-1405/09/22
-
-
-
-
 src :@Shin_Persian
 ‏Shin ✓ @hey_itsmyturn
 ‏
@@ -2139,6 +2082,16 @@ src :@Farsi_Iranwire
 ‏
 ‏​​ @Farsi_Iranwire
 21:25
+1405/09/22
+
+
+
+
+src :@IranintlTV
+[فایل]
+‏🎧نسخه صوتی تیتراول با نیوشا صارمی: راهبرد تازه اسرائیل علیه جمهوری اسلامی؛ عملیات مخفی به جای جنگ تمام‌عیار؟
+‏@iranintlTV
+21:23
 1405/09/22
 
 
@@ -5765,18 +5718,4 @@ src :@Mena_Live
 src :@GeoPWatch
 ‏🇮🇱❌🇮🇱 — Former minister of national security Itamar Ben Gvir was sprayed with water by the police in the first opposition demonstration after the formation of the new government.  ➡️ Ben Gvir stated: We'll march in front of the Defense Ministry, block the…
 00:58
-1405/09/22
-
-
-
-
-src :@cataphract1
-‏⚜آکسیوس گزارش داد که سپاه پاسداران پیشنهاد آمریکا برای ارسال دارو و بنزین به ایران از طریق امارات متحده عربی را رد کرده است. این پیشنهاد در ازای توقف ۷۲ ساعته حملات به کشتی‌رانی در تنگه هرمز مطرح شده بود.
-‏
-‏⚜به نوشته آکسیوس، تهران در مقابل به دنبال توافقی گسترده‌تر و متقابل است که شامل کاهش تحریم‌ها و پایان محاصره دریایی آمریکا علیه ایران شود.
-‏
-‏⚜جی‌دی ونس، معاون رئیس‌جمهور آمریکا، هدایت تلاش‌ها برای پیشبرد این پیشنهاد را بر عهده داشته است.
-‏✒️#LT
-‏📃@Cataphract1
-00:13
 1405/09/22
