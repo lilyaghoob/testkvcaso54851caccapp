@@ -11,6 +11,23 @@ src :@mohem_mat
 
 
 
+src :@didarnews1
+[عکس]
+‏🔴 نتانیاهو در تظاهرات تل‌آویو خواستار سرنگونی آیزنکوت شد
+‏
+‏🔹نخست‌وزیر سابق اسرائیل در تجمع حامیان خود در تل‌آویو، کابینه گادی آیزنکوت را به فریبکاری و ائتلاف با احزاب عرب متهم کرد و خواستار اعتراض گسترده تا سرنگونی آن شد.
+‏
+‏#بین‌الملل 
+‏
+‏#دیدار_نیوز
+‏didarnews.ir
+‏@didarnews1| @didarnewsir
+08:42
+1405/09/22
+
+
+
+
 src :@WAR_ROOM_NEWS
 ‏سفیر آمریکا در اسرائیل، مایک هاکابی:
 ‏
@@ -189,20 +206,6 @@ src :@jangaavaran1390
 ‏
 ‏۴. اختلاف میان کشورهای اروپایی درباره تحریم‌ها و نحوه مقابله با روسیه و چین می‌تواند انسجام غرب را تضعیف کند.
 07:20
-1405/09/22
-
-
-
-
-src :@BellumActaNews
-‏📣 Do you want place ads on Bellum Acta and don't know how? 📣
-‏
-‏👀  We are now making a special offer, for a limited time 👀
-‏
-‏If want to buy them and for scheduling: @EmperorOfChina
-‏
-‏https://t.me/bellumactanews
-07:14
 1405/09/22
 
 
@@ -5086,24 +5089,6 @@ src :@Farsi_Iranwire
 
 
 
-src :@didarnews1
-‏🔴توییت دنیس سیترویچ تحلیلگر اسراییلی:
-‏
-‏🔹ترامپ آدم‌های پیروز را دوست دارد و نتانیاهو همین حالا شکست خورده است.
-‏
-‏🔹اما فراتر از مناسبات شخصی، ترامپ ممکن است به‌زودی دریابد که آیزنکوت شریکی به‌مراتب مؤثرتر برای پیشبرد اهداف سیاستی دولت او در سوریه، لبنان، کرانه باختری و غزه است.
-‏
-‏🔹او همچنین دیگر با فشار مداوم نخست‌وزیر اسرائیل برای آغاز یک کارزار نظامی دیگر و بی‌ثمر علیه ایران در راستای تغییر رژیم روبه‌رو نخواهد شد
-‏
-‏#دیدار_نیوز
-‏didarnews.ir
-‏@didarnews1| @didarnewsir
-14:35
-1405/09/21
-
-
-
-
 src :@BellumActaNews
 ‏🇷🇸 Serbian Defense Minister Bratislav Gašić says sabotage cannot be ruled out after a fire broke out in Block A of the Prva Iskra – Namenska factory, where explosives are dried.
 ‏
@@ -5819,15 +5804,4 @@ src :@mamlekate
 ‏Tondar
 ‏@mamlekate
 08:48
-1405/09/21
-
-
-
-
-src :@bricsnews
-[عکس]
-‏JUST IN: 🇮🇳🇨🇦 India and Canada finalize new trade agreement.
-‏
-‏@BRICSNews
-08:43
 1405/09/21
