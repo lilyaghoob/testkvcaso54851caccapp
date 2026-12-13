@@ -5578,14 +5578,6 @@ src :@tglobaleye
 
 
 
-src :@rnintel
-‏🇷🇸⚡️- Apocalyptic scenes from Barič, Serbia, after a weapons and ammunition depot exploded, causing massive damage to civilian infrastructure.
-14:38
-1405/09/21
-
-
-
-
 src :@BellumActaNews
 ‏🇷🇸 Serbian Defense Minister Bratislav Gašić says sabotage cannot be ruled out after a fire broke out in Block A of the Prva Iskra – Namenska factory, where explosives are dried.
 14:36
@@ -5599,12 +5591,4 @@ src :@BellumActaNews
 ‏
 ‏Serbia exports arms to both Israel and Ukraine, prompting speculation that hostile actors may have wanted to disrupt or stop those exports.
 14:31
-1405/09/21
-
-
-
-
-src :@rnintel
-‏🇷🇸⚡- Serbian emergency authorities fear multiple civilian deaths in Baric, southwest Belgrade.
-14:25
 1405/09/21
