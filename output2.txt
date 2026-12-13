@@ -8,6 +8,23 @@ src :@MilitarryWorld
 
 
 
+src :@IranintlTV
+[عکس]
+‏🔻سازمان لیگ فوتبال ایران زمان برگزاری صدوهشتمین دیدار استقلال و پرسپولیس را اعلام کرد. بر این اساس، دربی پایتخت روز چهارشنبه ۱۴ بهمن‌ماه ۱۴۰۵ برگزار خواهد شد، اما هنوز ورزشگاه میزبان این مسابقه مشخص نشده است.
+‏
+‏🔹در سال‌های اخیر، به دلیل بازسازی ورزشگاه آزادی تهران، استقلال و پرسپولیس ناچار شده‌اند دیدارهای خود مقابل یکدیگر را در شهرهای دیگر برگزار کنند. دربی قبلی دو تیم به میزبانی اصفهان برگزار شد و پیش از آن نیز اراک میزبان تقابل سرخابی‌های پایتخت بود.
+‏
+‏🔹قرار بود عملیات بازسازی ورزشگاه آزادی در سال ۱۴۰۵ به پایان برسد و این ورزشگاه بار دیگر آماده میزبانی از مسابقات فوتبال شود، اما با ادامه عملیات بازسازی و تعویض چمن، همچنان زمان مشخصی برای بهره‌برداری مجدد از آن اعلام نشده است.
+‏
+‏🔹با تداوم بلاتکلیفی ورزشگاه آزادی، هنوز مشخص نیست دربی ۱۰۸ در تهران برگزار خواهد شد یا استقلال و پرسپولیس بار دیگر باید برای برگزاری حساس‌ترین دیدار فوتبال باشگاهی ایران راهی شهری دیگر شوند.
+‏
+‏@iranintltvsport
+18:32
+1405/09/22
+
+
+
+
 src :@WAR_ROOM_NEWS
 ‏یعنی باید رید به آمریکایی که اسم خودش گذاشته قدرت اول جهان و هیچ کاری در مقابل یه سری تروریست خاورمیانه ای حرومی نمیکنه که اینارو جمشون کنه
 18:28
@@ -1973,20 +1990,6 @@ src :@bricsnews
 
 
 
-src :@IranintlTV
-[عکس]
-‏طرح استیضاح احمد میدری، وزیر تعاون، کار و رفاه اجتماعی جمهوری اسلامی، یک‌شنبه ۲۲ آذر با ۱۴۴ رای مخالف، ۱۱۶ رای موافق و پنج رای ممتنع در مجلس رای نیاورد و او در سمت خود باقی ماند.
-‏
-‏مسعود پزشکیان، رییس‌جمهوری، در جلسه بررسی طرح استیضاح میدری گفت: «دشمن منتظر است اختلاف‌های داخلی شکل بگیرد.»
-‏
-‏پزشکیان با بیان اینکه هر تصمیمی که مجلس بگیرد، اجرا خواهد شد، افزود که اکنون زمان مناسبی برای استیضاح نیست.
-‏https://iranintl.com/202612131247
-15:24
-1405/09/22
-
-
-
-
 src :@tglobaleye
 [عکس]
 ‏🇷🇺 🇷🇸⚡️— Russian propagandist effectively acknowledged Russia’s responsibility for the explosion at a military factory in Serbia
@@ -2055,23 +2058,6 @@ src :@thewarreporter
 ‏No further details were provided on the nature of the strike or the identities of those targeted.
 ‏
 ‏@TheWarReporter
-15:10
-1405/09/22
-
-
-
-
-src :@wfwitness
-[عکس]
-‏⚡️🇺🇸 Reuters: A federal judge has blocked President Donald Trump’s plan to close Washington’s East Potomac Park for redevelopment into a championship golf venue while litigation continues.
-‏
-‏US District Judge Ana Reyes ordered the administration to keep the park accessible and maintain and operate its public golf course.
-‏
-‏Trump proposed combining three courses into one, removing a road used by cyclists and runners. He estimated renovations would take 18 months, but a National Park Service official testified that the closure could last four years. 
-‏
-‏@wfwitness
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
 15:10
 1405/09/22
 
@@ -5239,15 +5225,4 @@ src :@Navy_Iranian
 ‏
 ‏⚓@Navy_Iranian|#zumwalt
 18:45
-1405/09/21
-
-
-
-
-src :@Middle_East_Spectator
-[عکس]
-‏✉️ The Leader of the Islamic Revolution's message, regarding the acceptance of Marja'iyyah [religious authority], issued in response to a request from a group of scholars, learned figures, and citizens, will be published shortly.
-‏
-‏💻 en.rahbar.ir | 📱 @MKhamenei_en
-18:34
 1405/09/21
