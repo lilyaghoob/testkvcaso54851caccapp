@@ -1,10 +1,33 @@
-src :@VahidOnline
+src :@Shin_Persian
 [عکس]
-‏نسیم غلامی سیمیاری، زندانی سیاسی و از بازداشت‌شدگان مرتبط با خیزش «زن، زندگی، آزادی»، پس از تحمل سه سال و هفت ماه حبس بدون برخورداری از حتی یک روز مرخصی، با تودیع وثیقه ۱۰ میلیارد تومانی از زندان اوین آزاد شد.
-‏@VahidHeadline
+‏Shin ✓ @hey_itsmyturn
 ‏
-‏📡 @VahidOnline
-18:51
+‏18:40 local | 1510Z
+‏Missile launch from Qeshm
+‏Hormozgan Province, Iran
+‏
+‏[Delayed Post via FromIran · 120-second delay]
+‏https://fromiran.sh1n.org/incidents/7M3sDskzAg2DzeyQMoprUMgg
+‏
+‏ترجمه خودکار فارسی
+‏
+‏۱۸:۴۰ به وقت محلی | 1510Z (۱۸:۴۰ به وقت تهران)
+‏شلیک موشک از قشم
+‏استان هرمزگان، ایران
+‏
+‏[پست با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
+‏https://fromiran.sh1n.org/incidents/7M3sDskzAg2DzeyQMoprUMgg
+‏
+‏𝕏  ·  @shin_persian
+18:57
+1405/09/23
+
+
+
+
+src :@MilitarryWorld
+‏🔴سخنگوی دولت: در روز ها و هفته های آینده ناچاریم میان دو وضعیت انتخاب کنیم؛ یا با تعطیلی، مصرف انرژی را بهینه کنیم یا اجازه دهیم پایداری گاز در استان‌های شمالی کشور با اختلال مواجه شود.  @MilitarryWorld | Parsa
+18:55
 1405/09/23
 
 
@@ -12,14 +35,71 @@ src :@VahidOnline
 
 src :@wfwitness
 [عکس]
-‏⚡️🇺🇸🇬🇧🇮🇷 WSJ: The US withdrew 12 B-1 bombers from RAF Fairford following a suspected IRGC-linked attack plot in September.
+‏⚡️🇬🇧🇷🇺 The UK has formally attributed, alongside Poland, the first-known offensive cyberattack against Britain by the Russian state to FSB Centre 16, a unit within Russia's domestic intelligence service.   The attack targeted Britain's energy sector in June…
+18:54
+1405/09/23
+
+
+
+
+src :@Shin_Persian
+‏Shin ✓ @hey_itsmyturn
 ‏
-‏British police found fuel barrels but no explosives in vans near the base. US officials suspected a broader operation, while British officials questioned the suspects’ ability to carry it out.
+‏Jet activity heard in Hendijan.
 ‏
-‏Washington has since strengthened counter-drone defences at European bases and moved refuelling aircraft out of RAF Mildenhall amid renewed security concerns. 
+‏18:51 local | 1521Z
+‏Khuzestan Province, Iran
 ‏
-‏@wfwitness
-18:50
+‏[Delayed Post via FromIran · 120-second delay]
+‏https://fromiran.sh1n.org/incidents/SPg8M09IF4QIY33CJLLSDr_i
+‏
+‏ترجمه خودکار فارسی
+‏
+‏صدای فعالیت جنگنده‌ها در هندجان شنیده شد.
+‏
+‏۱۸:۵۱ به وقت محلی | 1521Z (۱۸:۵۱ به وقت تهران)
+‏استان خوزستان، ایران
+‏
+‏[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
+‏https://fromiran.sh1n.org/incidents/SPg8M09IF4QIY33CJLLSDr_i
+‏
+‏𝕏  ·  @shin_persian
+18:53
+1405/09/23
+
+
+
+
+src :@IranintlTV
+[فایل]
+‏🎧نسخه صوتی اخبار عصرگاهی | دوشنبه ۲۳ آذر
+‏@iranintlTV
+18:52
+1405/09/23
+
+
+
+
+src :@selena_updates
+[عکس]
+‏A new wave of AI-assisted cyberattacks has targeted NASA, the U.S. Department of Energy, the U.S. Patent and Trademark Office and nearly 80 other federal, state and local government agencies following the disclosure of a security vulnerability in Microsoft software.
+‏
+‏The attacks, disclosed on December 14, exploited a vulnerability in Microsoft’s Internet Information Services (IIS) software. Other affected institutions include Oak Ridge National Laboratory, the Nevada National Security Site, the National Park Service and federal courts.
+‏
+‏Data indicates that hackers obtained NASA login credentials and email files. Cybersecurity firms SOCRadar, Hudson Rock and Infrawatch uncovered the campaign, with researchers estimating that more than 300 organizations may have been compromised.
+18:52
+1405/09/23
+
+
+
+
+src :@VahidOnline
+[عکس]
+‏نسیم غلامی سیمیاری، زندانی سیاسی و از بازداشت‌شدگان مرتبط با خیزش «زن، زندگی، آزادی»، پس از تحمل سه سال و هفت ماه حبس بدون برخورداری از حتی یک روز مرخصی، با تودیع وثیقه ۱۰ میلیارد تومانی از زندان اوین آزاد شد.
+‏@VahidHeadline
+‏
+‏📡 @VahidOnline
+18:51
 1405/09/23
 
 
@@ -107,6 +187,8 @@ src :@wfwitness
 ‏Policymakers must weigh the risk of higher wage demands entrenching inflation against weakening economic growth. Labour-market and inflation figures due before the decision could still influence the outcome. 
 ‏
 ‏@wfwitness
+‏
+‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
 18:45
 1405/09/23
 
@@ -175,6 +257,8 @@ src :@wfwitness
 ‏⚡️🇮🇷 Smoke plumes were reportedly observed rising in Qeshm Island, Iran.
 ‏
 ‏@wfwitness
+‏
+‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
 18:44
 1405/09/23
 
@@ -907,7 +991,7 @@ src :@IranintlTV
 
 
 src :@intelslava
-‏🇺🇸🇷🇺🇺🇦⚡ Former Biden adviser explains whether the United States had any leverage to prevent the Special Military Operation in 2022. Vladimir Putin likely made the decision for a full‑scale operation in Ukraine back in 2020. At that time, the United States had no real levers to stop it, said Jake Sullivan, former national security adviser in the Joe Biden administration, in an interview with OSINT expert and host of the “Decoding Geopolitics” podcast, Dominik Presul.
+‏🇺🇸🇷🇺🇺🇦⚡️ — Former Biden adviser explains whether the United States had any leverage to prevent the Special Military Operation in 2022. Vladimir Putin likely made the decision for a full‑scale operation in Ukraine back in 2020. At that time, the United States had no real levers to stop it, said Jake Sullivan, former national security adviser in the Joe Biden administration, in an interview with OSINT expert and host of the “Decoding Geopolitics” podcast, Dominik Presul.
 ‏
 ‏“I believe that during the 2020 pandemic, Putin came to the conclusion that he had to move into Ukraine. He did this because his meetings with Zelensky had failed and he felt that the Minsk process was leading nowhere, since Ukrainian society was drifting toward the West.
 ‏
@@ -3639,16 +3723,6 @@ src :@didarnews1
 
 
 
-src :@MilitarryWorld
-‏🔴آموزش‌وپرورش اعلام کرد: امتحانات دی‌ماه مدارس حضوری برگزار می‌شود
-‏
-‏@MilitarryWorld | Parsa
-12:52
-1405/09/23
-
-
-
-
 src :@BellumActaNews
 ‏📣 Do you want place ads on Bellum Acta and don't know how? 📣
 ‏
@@ -4339,34 +4413,6 @@ src :@Navy_Iranian
 
 
 
-src :@Shin_Persian
-‏Shin ✓ @hey_itsmyturn
-‏
-‏Jet activity heard.
-‏
-‏10:29 local | 0659Z
-‏Jask, Hormozgan Province, Iran
-‏
-‏[Delayed Post via FromIran · 120-second delay]
-‏https://fromiran.sh1n.org/incidents/13zOKFZ4G66LRKRFlbWjQzmr
-‏
-‏ترجمه خودکار فارسی
-‏
-‏صدای پرواز جت‌ها شنیده شد.
-‏
-‏۱۰:۲۹ به وقت محلی | 0659Z (۱۰:۲۹ به وقت تهران)
-‏جاسک، استان هرمزگان، ایران
-‏
-‏[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
-‏https://fromiran.sh1n.org/incidents/13zOKFZ4G66LRKRFlbWjQzmr
-‏
-‏𝕏  ·  @shin_persian
-10:32
-1405/09/23
-
-
-
-
 src :@Navy_Iranian
 [عکس]
 ‏اما ایالات متحده آمریکا به دنبال چند فریگیت است؟ 
@@ -4403,34 +4449,6 @@ src :@thewarreporter
 ‏
 ‏@TheWarReporter
 10:30
-1405/09/23
-
-
-
-
-src :@Shin_Persian
-‏Shin ✓ @hey_itsmyturn
-‏
-‏Jet activity heard over Ahvaz.
-‏
-‏10:26 local | 0656Z
-‏Khuzestan Province, Iran
-‏
-‏[Delayed Post via FromIran · 120-second delay]
-‏https://fromiran.sh1n.org/incidents/_wa1YRwpPWh4YPJpXxgmisX0
-‏
-‏ترجمه خودکار فارسی
-‏
-‏صدای جنگنده‌ها بر فراز اهواز شنیده شد.
-‏
-‏۱۰:۲۶ به وقت محلی | 0656Z (۱۰:۲۶ به وقت تهران)
-‏استان خوزستان، ایران
-‏
-‏[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
-‏https://fromiran.sh1n.org/incidents/_wa1YRwpPWh4YPJpXxgmisX0
-‏
-‏𝕏  ·  @shin_persian
-10:28
 1405/09/23
 
 
@@ -5266,38 +5284,6 @@ src :@DEJradio
 ‏#تنگه_هرمز #سنتکام #کشتیرانی
 ‏@DEJradio
 23:42
-1405/09/22
-
-
-
-
-src :@selena_updates
-[عکس]
-‏Israeli Prime Minister Gadi Eisenkot informed Supreme Court President Isaac Amit that the government intends to approve the establishment of a state commission of inquiry into the October 7 massacre at tomorrow’s Cabinet meeting.
-‏
-‏Under the draft resolution, the 5-member commission will investigate the period between August 26, 2014, following Operation Protective Edge, and January 26, 2026, when the remains of the last Israeli hostage were returned from Gaza. It will also examine the historical implications of Israel’s 2005 disengagement from Gaza and Hamas’s subsequent takeover.
-‏
-‏The investigation will encompass political and military decision-making, Israel’s security doctrine, policies toward Hamas and the Palestinian Authority, intelligence failures, military preparedness, parliamentary oversight, wartime conduct, hostage negotiations, civilian evacuations, public diplomacy and potential foreign influence.
-‏
-‏Amit will appoint the commission’s chairman and members, with the government recommending consultations with Deputy Supreme Court President Noam Sohlberg, President Isaac Herzog and the Knesset speaker. Former Supreme Court President Esther Hayut and retired justices Uzi Vogelman, Elyakim Rubinstein, Meni Mazuz and Anat Baron are reportedly among the candidates to chair the commission.
-‏
-‏The commission will have extensive investigative powers, including compelling testimony, obtaining classified documentation and issuing personal and institutional recommendations. Both former Prime Minister Benjamin Netanyahu and Eisenkot, who served as IDF Chief of Staff between 2015 and 2019, could be summoned to testify.
-‏
-‏The draft allocates NIS 25 million and 25 temporary staff positions and envisages an interim report within 1 year. 
-‏
-‏The Likud - the party of Benjamin Netanyahu - in a statement:
-‏
-‏The government's decision to establish a political and biased investigative committee tramples on the rights of more than half the population – including bereaved families, wounded soldiers, and victims of October 7th – who have no faith in this committee.
-‏
-‏This is not a genuine investigative committee whose goal is to uncover the truth.
-‏It is a political and biased committee, and its outcomes are predetermined.
-‏
-‏The court has already blocked three of the most important investigations in Israel: the investigation into the submarine deal, in which no one has been brought to justice to this day; the investigation into the illegal use of spyware against Israeli citizens; and the professional investigation of the events of October 7th, which was conducted by the State Comptroller, and before which Prime Minister Netanyahu gave comprehensive testimony as required.
-‏
-‏In order to establish an investigative committee that would enjoy the trust of the entire public, Netanyahu offered Eisenkot a series of proposals, including the appointment of a mutually agreed-upon judge. Eisenkot rejected all of the proposals.
-‏
-‏The result is yet another display of lies, deceit, and breach of trust by the "Fraudulent Government."
-23:30
 1405/09/22
 
 
@@ -6153,22 +6139,4 @@ src :@RASTAKHIZ_PERSIAN
 ‏
 ‏@RASTAKHIZ_PERSIAN
 19:00
-1405/09/22
-
-
-
-
-src :@warmonitors
-‏Tonight I met someone that works in AI security. Whatever you hear on the News it’s worse than you think.   Prepare yourself for the worst possible scenario. I’m being so serious.  💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-18:55
-1405/09/22
-
-
-
-
-src :@bricsnews
-‏JUST IN: 🇮🇱 Israel's new Prime Minister Gadi Eisenkot rejects US-backed plan to strike Iran.
-‏
-‏@BRICSNews
-18:54
 1405/09/22
