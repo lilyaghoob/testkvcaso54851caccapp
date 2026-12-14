@@ -1,3 +1,38 @@
+src :@guard_warriors
+[عکس]
+‏✪ در نمایشگاه هوایی چوهای، شرکت چینی Guangdong Hongda یک نارنجک چندمنظوره دستی با فیوز قابل تنظیم معرفی کرد.
+‏
+‏این فیوز امکان تنظیم زمان تاخیر را فراهم می‌کند و همچنین می‌تواند به حالت فعال‌سازی توسط سنسور تغییر کند.
+‏
+‏پایینه‌ی بدنه دارای رزوه است: دو نارنجک را می‌توان به صورت متوالی به هم متصل کرد تا قدرت انفجار افزایش یابد، و چندین نارنجک را می‌توان به زنجیر متصل کرد و به عنوان یک زنجیره خرج انفجاری استفاده کرد.
+‏
+‏@Guard_Warriors | Mmd
+09:01
+1405/09/23
+
+
+
+
+src :@Artemis_Force
+[عکس]
+‏صبح همگی بخیر
+‏
+‏@artemis_force
+09:00
+1405/09/23
+
+
+
+
+src :@wfwitness
+[عکس]
+‏There have also been reports of Hezbollah supporters raising the Hezbollah flag on the flagpole located outside the Central Bank.
+08:59
+1405/09/23
+
+
+
+
 src :@samueltarikh
 ‏⭕️ترامپ در مورد ایران: ممکن است به سمت حمله برویم
 ‏
@@ -2049,17 +2084,6 @@ src :@MilitarryWorld
 
 
 
-src :@tabzlive
-[عکس]
-‏🇮🇷❌🇺🇸 — Iran's IRGC Aerospace Force announces intercepting a U.S. Army MQ-1C Gray Eagle UCAV equipped with an extended range kit south of Qeshm Island.
-‏
-‏The interception likely occured ~64 minutes ago by Iranian air defenses in the Ramkan/Zirang area, eastern Qeshm Island.
-23:28
-1405/09/22
-
-
-
-
 src :@P_raetorio
 [عکس]
 ‏سنتکام در بیانیه‌ای ادعای سپاه پاسدران مینی بر یرخورد 5 کشتی به مین دریایی را رد کرد.
@@ -2166,35 +2190,6 @@ src :@WAR_ROOM_NEWS
 ‏واقعیت: هیچ کشتی‌ای تا به حال در حین عبور از مسیرهای ترافیکی بین‌المللی شناخته‌شده در تنگه هرمز، مورد اصابت مین‌های دریایی قرار نگرفته است. تمام مسیرهای اصلی عبوری از این تنگه، در اوایل امسال توسط نیروهای آمریکایی از مین‌های دریایی پاکسازی شده‌اند و امروز نیز همچنان پاک هستند.
 ‏﻿
 23:13
-1405/09/22
-
-
-
-
-src :@tabzlive
-[عکس]
-‏🇺🇸🇮🇷⚡️ — U.S. Central Command:
-‏NO ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz. 
-‏
-‏All primary transit routes through the strait were cleared of sea mines by U.S. forces earlier this year and remain clear today.
-23:12
-1405/09/22
-
-
-
-
-src :@wfwitness
-[عکس]
-‏⚡️🇺🇸🇮🇷 U.S. CENTCOM:
-‏
-‏🚫 CLAIM: Iran’s Islamic Revolutionary Guard Corps (IRGC) claims five commercial vessels struck naval mines today while transiting international shipping lanes in the Strait of Hormuz. This is FALSE.
-‏
-‏✅ FACT: NO ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz. All primary transit routes through the strait were cleared of sea mines by U.S. forces earlier this year and remain clear today.
-‏
-‏@wfwitness
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-23:11
 1405/09/22
 
 
@@ -3438,14 +3433,6 @@ src :@tglobaleye
 ‏
 ‏✅ @balkanspectator — the leading Balkan news channel in English
 20:42
-1405/09/22
-
-
-
-
-src :@BellumActaNews
-‏🇧🇪🇰🇳 Belgian crypto billionaire Olivier Janssens decided to create his own country with an independent jurisdiction within the Caribbean nation of St Kitts.
-20:36
 1405/09/22
 
 
@@ -5705,21 +5692,6 @@ src :@Parvazdaroj
 
 
 
-src :@Artemis_Force
-[عکس]
-‏همانطور که اطلاع دارید یحتمل، سپاه اعلام کرد که کنترل سه پهپاد آمریکایی به نام رد دراگون را به دست گرفته و اختیار آنها را بدون آسیب رساندن به دست آورده است.
-‏
-‏رد دراگون محصول شرکت آمریکایی ایروویرونمنت است که برای اولین بار در سال 2025 معرفی شد. طبق اطلاعات منتشر شده، این پهپاد از فناوری‌های هوش مصنوعی استفاده می‌کند و قادر است بدون استفاده از سیستم‌های ناوبری ماهواره‌ای، مسیریابی کند.
-‏
-‏این پهپادها می‌تواند برای مطالعه فناوری‌های کنترل مستقل و ارزیابی قابلیت‌های سیستم‌های پهپادی مدرن آمریکایی، جالب باشد
-‏
-‏@artemis_force
-10:00
-1405/09/22
-
-
-
-
 src :@USAMRYDATA
 [عکس]
 ‏اگه توی پمپ بنزین، نازل هی قطع می‌شد و بهتون گفتن فیلتر بنزینت کثیفه و باید شوینده و اکتان و فلان بریزی، ماجرا اینه که یه چسب نواری کوچیک روی این سوراخ زیر نازل زدن، و وقتی اکتان رو ریختن، یواشکی چسب رو می‌کنن بعد نازل رو می‌ذارن.
@@ -5784,13 +5756,4 @@ src :@USAMRYDATA
 ‏➖➖➖➖➖➖➖➖➖
 ‏🗽🅤🅢.🅐🅡🅜🅨.🅓🅐🅣🅐
 09:03
-1405/09/22
-
-
-
-
-src :@rnintel
-[عکس]
-‏🇺🇸⚡️- NFL star Travis Kelce's wife Taylor turns 37 years old today.
-08:57
 1405/09/22
