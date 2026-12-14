@@ -1,3 +1,29 @@
+src :@wfwitness
+[عکس]
+‏⚡️🇯🇵🇺🇳 Japan called for stronger international cooperation to protect critical infrastructure from cyber threats during UN cybersecurity talks in New York on December 7–11.
+‏
+‏Tokyo urged practical discussions on how existing international law, including state responsibility, applies in cyberspace, alongside clearer norms and effective assistance to strengthen countries’ cyber capabilities.
+‏
+‏The meeting brought together governments and private-sector experts under the UN Global Mechanism on Cybersecurity. 
+‏
+‏@wfwitness
+15:40
+1405/09/23
+
+
+
+
+src :@ManotoTV
+[عکس]
+‏روزنامه وال‌استریت ژورنال در گزارشی اختصاصی از ورود عملیات مخفیانه منتسب به جمهوری اسلامی علیه اهداف غربی به مرحله‌ای تازه خبر داده است. به نوشته این روزنامه، دستگاه‌های اطلاعاتی آمریکا در ماه سپتامبر طرح احتمالی حمله به پایگاه هوایی فیرفورد در بریتانیا را شناسایی کردند؛ پایگاهی که میزبان بمب‌افکن‌های آمریکایی بود. در پی این تهدید، تدابیر امنیتی تشدید شد و آمریکا شماری از هواپیماهای نظامی خود را از پایگاه خارج کرد.
+‏
+‏به گزارش وال‌استریت ژورنال، مقام‌های آمریکایی این پرونده را بخشی از شبکه گسترده‌تری از عملیات منتسب به عوامل مرتبط با سپاه پاسداران می‌دانند. با این حال، مقام‌های بریتانیایی درباره توانایی مظنونان برای اجرای حمله تردید داشته‌اند. دو نفر در ارتباط با این پرونده با اتهامات امنیتی روبه‌رو هستند، اما چهار مظنون دیگر بدون طرح اتهام آزاد شده‌اند. جمهوری اسلامی هرگونه دخالت در این طرح را رد کرده است.
+15:39
+1405/09/23
+
+
+
+
 src :@BellumActaNews
 ‏🇮🇱🇸🇾🇮🇷 — A drone shot down by Israeli air defenses over southern Syria last week, just hours before Israel's new government was sworn in on Thursday.
 ‏
@@ -1449,19 +1475,6 @@ src :@didarnews1
 ‏#دیدار_نیوز
 ‏didarnews.ir
 ‏@didarnews1| @didarnewsir
-13:27
-1405/09/23
-
-
-
-
-src :@ClashReport
-[عکس]
-‏NATO Cyber Centre Chief Urges Governments and Citizens to Go Offline
-‏
-‏He says AI lets criminals pull off hacks and scams that once needed “an army,” and he questions always-online devices such as fridges.
-‏
-‏READ MORE
 13:27
 1405/09/23
 
@@ -4374,21 +4387,6 @@ src :@P_raetorio
 
 
 
-src :@ManotoTV
-[عکس]
-‏یادبود جان‌باختگان و روایت آنچه در دی‌ماه ۱۴۰۴ گذشت
-‏۲۶ آذر
-‏
-‏Remembering those killed and the events of January 2026 in Iran.
-‏17 December
-‏
-‏#Dey1404
-01:26
-1405/09/23
-
-
-
-
 src :@mamlekate
 ‏📞 درود به شما، تعطیلی‌ها فقط مربوط به دانشگاه‌ها نیستند. همونطور که مطلع هستید نمایشگاه کتاب تهران اردیبهشت امسال به صورت حضوری برگزار نشد. آقایون تصمیم گرفتن دوم دی ماه نمایشگاه حضوری برگزار بشه و طی یک هفته که مهلت ثبت نام بود اعلام کردند بیش از ۲ هزار ناشر ثبت نام هم کردن و امروز خبر دادن که به علت مسائل مختلف از جمله بحران انرژی نمایشگاه به زمان دیگری (اردیبهشت ۱۴۰۶) موکول شد! 
 ‏
@@ -6191,22 +6189,4 @@ src :@Artemis_Force
 ‏
 ‏@artemis_force| | 𝐀.𝐆𝐇
 16:00
-1405/09/22
-
-
-
-
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‏ ‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏پیش‌بینی «خوش‌بینانه»ی اقتصاددانان: دلار ۵۰۰ هزار تومانی و تورم سه رقمی تا نوروز!
-‏ 
-‏- محمدرضا یزدی‌زاده، اقتصاددان، در پیش‌بینی نگران‌کننده‌ای از آینده بازار ارز، نرخ ۵۰۰ هزار تومانی دلار تا شب عید را «خوش‌بینانه‌ترین» سناریو دانست و در عین حال مدعی شد که با اصلاح سیاست‌های اقتصادی، امکان مهار بحران در مدت دو هفته وجود دارد!
-‏ 
-‏- مرتضی افقه، اقتصاددان، پیش‌بینی کرده: «در صورت تداوم محاصره، احتمال دارد تورم ایران پیش از پایان سال به سطح سه‌رقمی برسد.»
-‏ 
-‏-مرتضی افقه گفته است: «اقتصاد ایران با سرعت به سمت تشدید بحران حرکت می‌کند و تصمیم‌گیری‌های اشتباه نیز شدت این بحران را افزایش داده‌اند. اگر چالش‌ها و موانع بیرونی حل نشوند، روند جهش قیمت‌ها در سال ۱۴۰۶ نیز ادامه خواهد یافت و بحران اقتصادی کشور عمیق‌تر می‌شود.»
-‏ 
-‏https://kayhan.london/2026/12/13/414537/
-15:37
 1405/09/22
