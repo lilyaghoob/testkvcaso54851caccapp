@@ -1,3 +1,47 @@
+src :@WAR_ROOM_NEWS
+‏شب بر همرهان عزیز خوش✨
+00:04
+1405/09/24
+
+
+
+
+src :@Shin_Persian
+[عکس]
+‏USAbehFarsi ✓ @USABehFarsi
+‏
+‏هشدار امنیتی: ایران 
+‏۱۱ دسامبر ۲۰۲۶  
+‏https://ir.usembassy.gov/fa/security-alert-iran-december-11-2026/
+‏رویداد: 
+‏
+‏شهروندان آمریکایی در خاورمیانه باید به دلیل افزایش تهدید حملات مسلحانه از سوی حوثی‌های مورد حمایت ایران و تلاش‌های ایران برای هدف قرار دادن مقامات و تأسیسات دولت آمریکا در منطقه، هوشیاری خود را به حداکثر برسانند. نسبت به هشدارهای احتمالی، لغو پروازها، بسته شدن حریم هوایی و اختلال در سفرها آگاه باشید. 
+‏
+‏به هیچ دلیلی به ایران سفر نکنید. شهروندان آمریکایی باید هم‌اکنون ایران را ترک کنند. 
+‏
+‏وضعیت خروج پرواز خود را مستقیماً از طریق شرکت هواپیمایی یا از طریق لینک زیر بررسی کنید: 
+‏
+‏تهران: https://ikac.ir/intro/intro-shahre-forodgahi-en.html
+‏
+‏English translation in comments
+‏
+‏𝕏  ·  @shin_persian
+00:04
+1405/09/24
+
+
+
+
+src :@IranintlTV
+[فایل]
+‏🎧نسخه صوتی ۲۴ با فرداد فرحزاد: سایه جنگ با ایران بر سر نشست گروه ۲۰
+‏@iranintlTV
+00:02
+1405/09/24
+
+
+
+
 src :@MilitarryWorld
 ‏🔴فیلد مارشال رضایی : به‌جای فروش نفت خام، فرآورده‌های نفتی را با ۵۰ درصد ارزش بیشتر صادر می‌کنیم!
 ‏
@@ -149,7 +193,7 @@ src :@bricsnews
 
 
 src :@intelslava
-‏🇺🇳🇱🇾🇺🇦⚡ The UN International Maritime Organization condemns Ukraine's attack on the port of Benghazi in Libya, its Secretary-General Arsenio Dominguez said.
+‏🇺🇳🇱🇾🇺🇦⚡️ — The UN International Maritime Organization condemns Ukraine's attack on the port of Benghazi in Libya, its Secretary-General Arsenio Dominguez said.
 ‏
 ‏"No country has any reason to attack innocent merchant seafarers. They need to be protected, regardless of where they’re operating, or which conflict is raging there," he stressed.
 ‏
@@ -224,7 +268,7 @@ src :@MilitarryWorld
 
 
 src :@intelslava
-‏🇺🇦⚡ Ukraine is ready to cease fire for Christmas, New Year, and Orthodox Christmas. The American side confirms Russia's readiness for such a step. This is good, — Zelensky.
+‏🇺🇦⚡️ — Ukraine is ready to cease fire for Christmas, New Year, and Orthodox Christmas. The American side confirms Russia's readiness for such a step. This is good, — Zelensky.
 ‏
 ‏@IntelSlava
 23:49
@@ -435,7 +479,7 @@ src :@mohem_mat
 
 
 src :@intelslava
-‏🇪🇺🇷🇺⚡ The EU foreign ministers have decided not to hold negotiations with Russia until there is a ceasefire, said Kaja Kallas, the European Union's top diplomat.
+‏🇪🇺🇷🇺⚡️ — The EU foreign ministers have decided not to hold negotiations with Russia until there is a ceasefire, said Kaja Kallas, the European Union's top diplomat.
 ‏
 ‏“On the diplomatic track, ministers reaffirmed the right sequence: first, full and unconditional ceasefire and then we can discuss everything else,” she said at a press conference.
 ‏
@@ -568,7 +612,7 @@ src :@wfwitness
 
 src :@intelslava
 [عکس]
-‏🇫🇷🇺🇦⚡ The French newspaper Le Monde reported that, according to available data, Ukraine has already lost two Mirage 2000-5F fighter jets in service with its Air Force. In both cases, the cause was "technical malfunctions in flight." Previously, only one loss of an aircraft of this type was known.
+‏🇫🇷🇺🇦⚡️ — The French newspaper Le Monde reported that, according to available data, Ukraine has already lost two Mirage 2000-5F fighter jets in service with its Air Force. In both cases, the cause was "technical malfunctions in flight." Previously, only one loss of an aircraft of this type was known.
 ‏
 ‏@IntelSlava
 23:22
@@ -777,7 +821,7 @@ src :@MilitarryWorld
 
 
 src :@intelslava
-‏🇩🇪🇷🇺🇺🇦⚡ German Chancellor Merz in an address to Russia at the G20:
+‏🇩🇪🇷🇺🇺🇦⚡️ — German Chancellor Merz in an address to Russia at the G20 Summit:
 ‏
 ‏You are not fighting Nazis in Ukraine, and we are not Nazis. Please do not look back at that part of our history that we have already left behind.
 ‏
@@ -821,7 +865,7 @@ src :@jangaavaran1390
 
 
 src :@intelslava
-‏🇬🇧⚡ The UK is ready to defend the Baltic states on its own, without waiting for NATO.
+‏🇬🇧⚡️ — The UK is ready to defend the Baltic states on its own, without waiting for NATO.
 ‏
 ‏The commander of the Joint Expeditionary Force (JEF), British General Oliver Brown, told the Lithuanian TV channel LRT that military operations are being planned before the alliance's collective defense mechanisms are activated.
 ‏
@@ -850,25 +894,6 @@ src :@P_raetorio
 ‏ستاد کل نیروهای مسلح اولین دستور شکست محاصره را صادر کرده و اگر ناوهای آمریکا از فاصله ای نزدیک تر شوند قطعا انها را می‌زنیم.
 ‏نتایج انتخابات در آمریکا و رژیم صهیونیستی یک پیروزی سیاسی برای ما بود.
 ‏آمریکا باید به بلبشوی موجود در کاخ سفید پایان دهد و اعلام کند که طرف ما چه کسی است؛ هرروز یکی می‌گوید من از طرف ترامپ هستم.
-23:08
-1405/09/23
-
-
-
-
-src :@ClashReport
-[عکس]
-‏📸 Journalists covering the G20 summit at Trump National Doral in Miami are being charged for food and drinks at the venue's "Media Café".
-‏ 
-‏The à la carte menu, which carries the Trump National Doral crest, lists coffee, tea, soft drinks and bottled water at $3 each, and bottled fruit juice at $4. 
-‏
-‏A piece of fruit costs $2, a bagel with cream cheese $5 and a yogurt $5. 
-‏
-‏Wraps and salads, including a chipotle chicken wrap and a Caesar salad, are $8, and a "café combo" of a wrap or salad with chips and a drink is $12. 
-‏
-‏Cookies, brownies and granola bars are $2. 
-‏
-‏The summit is being held at a resort owned by the host president's family business.
 23:08
 1405/09/23
 
@@ -938,7 +963,7 @@ src :@Mena_Live
 
 
 src :@intelslava
-‏🇺🇸⚡ The Trump administration plans to open more than 19,000 hectares of federal land to tech companies, including military bases and former nuclear energy sites, for building data centers that use artificial intelligence.
+‏🇺🇸⚡️ — The Trump administration plans to open more than 19,000 hectares of federal land to tech companies, including military bases and former nuclear energy sites, for building data centers that use artificial intelligence.
 ‏
 ‏@IntelSlava
 23:01
@@ -1124,21 +1149,6 @@ src :@jangaavaran1390
 ‏
 ‏ در حال حاضر، بخش عمده تجهیزات باقی‌مانده شامل نفربرهای زرهی قدیمی BTR-60 و هویتزرهای خودکششی ۱۵۲ میلی‌متری Dana است.
 22:45
-1405/09/23
-
-
-
-
-src :@wfwitness
-[عکس]
-‏⚡️🇩🇪🇷🇺 German Chancellor Friedrich Merz said Vladimir Putin had been invited but did not attend, accusing him of talking without listening and playing for time.
-‏
-‏Merz said they were ready for serious negotiations and were waiting for Russia to come to the table.
-‏
-‏@wfwitness
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-22:44
 1405/09/23
 
 
@@ -3014,32 +3024,6 @@ src :@Shin_Persian
 
 
 
-src :@Shin_Persian
-‏Shin ✓ @hey_itsmyturn
-‏
-‏Missile launched from Jask
-‏19:28 local | 1558Z
-‏Hormozgan Province, Iran
-‏
-‏[Delayed Post via FromIran · 120-second delay]
-‏https://fromiran.sh1n.org/incidents/5XzRob0_NzZKQhJOAETE9lGK
-‏
-‏ترجمه خودکار فارسی
-‏
-‏موشک از جاسک شلیک شد
-‏۱۹:۲۸ به وقت محلی | 1558Z (۱۹:۲۸ به وقت تهران)
-‏استان هرمزگان، ایران
-‏
-‏[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
-‏https://fromiran.sh1n.org/incidents/5XzRob0_NzZKQhJOAETE9lGK
-‏
-‏𝕏  ·  @shin_persian
-19:30
-1405/09/23
-
-
-
-
 src :@Alibk3
 [عکس]
 ‏إطلاق صواريخ نحو سفن مخالفة في مضيق هرمز الآن.
@@ -3198,14 +3182,6 @@ src :@cataphract1
 ‏✒️#LT
 ‏📃@Cataphract1
 19:09
-1405/09/23
-
-
-
-
-src :@Alibk3
-‏سماع دوي انفجارات في مضيق هرمز نتيجة استهداف سفن مخالفة
-19:08
 1405/09/23
 
 
@@ -4438,24 +4414,6 @@ src :@Artemis_Force
 ‏
 ‏@artemis_force
 14:34
-1405/09/23
-
-
-
-
-src :@WAR_ROOM_NEWS
-‏شهر غارت رفته از چنگیز می‌ترسد مگر شاخه بی برگ از پاییز می‌ترسد مگر
-‏
-‏ بر طناب دار می‌رقصیم در هنگام مرگ سر به کف از قاضی و از میز می‌ترسد مگر
-‏
-‏ما قیامت را همین‌جا در زمینت دیده‌ایم روح ما از روز رستاخیز می‌ترسد مگر
-‏
-‏ نسخه دنیای ما بر اه و غم پیچیده است جان ز تن بگذشته از تجویز می‌ترسد مگر
-‏
-‏ زهر را چون باده می‌نوشم بیاور جام را تلخ کام از جرعه ای ناچیز می‌ترسد مگر...
-‏
-‏🆔@WAR_ROOM_NEWS
-14:29
 1405/09/23
 
 
