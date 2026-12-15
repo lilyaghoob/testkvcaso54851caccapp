@@ -1,3 +1,31 @@
+src :@bricsnews
+[عکس]
+‏JUST IN: 🇨🇳🇺🇸 Chinese President Xi Jinping meets with US President Donald Trump to discuss trade deal.
+‏
+‏@BRICSNews
+02:57
+1405/09/25
+
+
+
+
+src :@intelslava
+[عکس]
+‏🇺🇸🇨🇳⚡️ — Nvidia has suspended shipments to China of several AI accelerators that are still permitted under current U.S. export restrictions.
+‏
+‏The move affects four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, which Chinese companies use to run trained AI models and, due to shortages of more powerful chips, train smaller models.
+‏
+‏Nvidia has also cancelled planned December trial shipments of the RTX Pro 5500 and development of a server system equipped with 256 of these accelerators, which would have exceeded U.S. computing-power limits.
+‏
+‏The decision comes amid growing pressure from U.S. lawmakers and investigations into suspected shipments of advanced AI chips to China through intermediaries.
+‏
+‏@IntelSlava
+02:57
+1405/09/25
+
+
+
+
 src :@IranintlTV
 [عکس]
 ‏ترامپ در فلوریدا به خبرنگاران گفت: «من کوه کلنگ‌گزلا را هدف قرار خواهم داد. اگر لازم باشد می‌توانم این را به آنها بگویم، ولی هیچ کاری از دستشان برنمی‌آید.»
@@ -29,6 +57,10 @@ src :@wfwitness
 
 src :@naya_foriraq
 [عکس]
+‏🇮🇶رئيس لجنة الامن والدفاع النيابية:
+‏نؤكد أن حالة الأمن والاستقرار التي ينعم بها العراق اليوم لم تأت من فراغ، بل هي نتاج تضحيات جسيمة ودماء زكية سطّرها الشهداء الأبرار، وثمرة لتلاحم وجهود استثنائية بذلتها مختلف صنوف وتشكيلات قواتنا الأمنية الباسلة وأبطال الحشد الشعبي، الذين وقفوا جنباً إلى جنب للذود عن سيادة الوطن وصون كرامة مواطنيه.
+‏
+‏https://t.me/naya_foriraq
 02:53
 1405/09/25
 
@@ -5203,14 +5235,4 @@ src :@warmonitors
 src :@rnintel
 ‏🇸🇾⚡- BREAKING: Heavy clashes have erupted between the Syrian government forces and Druze separatist factions in western As Suwaida region, southern Syria.
 03:13
-1405/09/24
-
-
-
-
-src :@bricsnews
-‏JUST IN: 🇺🇸🇻🇳 President Trump officially signs US trade deal with Vietnam at G20 summit.
-‏
-‏@BRICSNews
-03:08
 1405/09/24
