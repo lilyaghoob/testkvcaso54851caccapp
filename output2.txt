@@ -990,17 +990,6 @@ src :@Indypersian
 
 
 
-src :@Indypersian
-[عکس]
-‏♦️به گزارش تجارت‌نیوز، برآورد ۱۲ نوع هزینه زندگی یک خانواده دو نفره در تهران نشان می‌دهد که تامین حداقل‌های ضروری زندگی بدون در نظر گرفتن اجاره خانه، دست‌کم ۴۶ میلیون تومان هزینه دارد. این سبد هزینه‌های حداقلی شامل خوراک و پرداخت قبوض و رفت و آمد است که حذف آن ممکن نیست.
-‏
-‏@indypersian
-02:30
-1405/09/24
-
-
-
-
 src :@ClashReport
 [عکس]
 ‏Turkish President Erdogan told Trump during their meeting in Miami that talks on Türkiye’s return to the F-35 program were progressing positively.
