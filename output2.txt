@@ -1,3 +1,95 @@
+src :@GeoPWatch
+[عکس]
+‏⚡️🇸🇦 – Multiple intense fires were spotted by FIRMS imagery around the Ghawar oil field in Saudi Arabia. Similar patterns were visible before following Houthi attacks, although a large fire does not confirm major damage, and could be related to emergency flaring.
+‏
+‏@GeoPWatch
+00:25
+1405/09/25
+
+
+
+
+src :@Artemis_Force
+‏صدای انفجار در جاسک شنیده شد
+‏
+‏ساعاتی پیش صدای انفجار در جاسک به گوش رسید که منشأ آن نامشخص است.
+‏
+‏پ ن : به احتمال زیاد حملات ضدکشتی در جریان بوده است 
+‏
+‏@artemis_force
+00:25
+1405/09/25
+
+
+
+
+src :@Shin_Persian
+‏Shin ✓ @hey_itsmyturn
+‏
+‏Tehran Municipality says it temporarily disabled its systems and online services following cyberattacks. #Tehran, #Iran
+‏
+‏ترجمه خودکار فارسی
+‏
+‏شهرداری تهران اعلام کرد که در پی حملات سایبری، سامانه‌ها و خدمات آنلاین خود را موقتاً غیرفعال کرده است. #تهران، #ایران
+‏
+‏𝕏  ·  @shin_persian
+00:24
+1405/09/25
+
+
+
+
+src :@tglobaleye
+[عکس]
+‏#NEWS | 🇪🇺 🇮🇱 — EU to withdraw proposed Horizon Europe restrictions on Israel after Lapid-Kallas meeting. Restrictions, proposed July 2025, targeted Israeli dual-use tech (cybersecurity, AI). Source: N12
+‏
+‏🌐 — The Global Eye | Subscribe ✈️
+00:24
+1405/09/25
+
+
+
+
+src :@OSINTWarfare
+[عکس]
+‏🇺🇸⚡️ — Lockheed Martin has announced the first test launch of the PrSM (Precision Strike Missile) Increment 4, the latest addition to the PrSM family.
+‏
+‏Despite sharing the same dimensions as earlier variants, Increment 4 is essentially an entirely new missile, featuring a ramjet engine.
+‏
+‏It is expected to have a range of at least 1,000 km and the capability to engage moving ground and maritime targets.
+00:23
+1405/09/25
+
+
+
+
+src :@MilitarryWorld
+‏🔴شهرداری تهران:
+‏
+‏در پی حملات سایبری، سامانه ها و خدمات آنلاین را به طور موقت غیر فعال کردیم.
+‏
+‏@MilitarryWorld | Parsa
+00:23
+1405/09/25
+
+
+
+
+src :@wfwitness
+[عکس]
+‏⚡️🇺🇸The G20s Doral Declaration opened with appreciation for the return of a ‘back-to-basics’ approach focused on reducing regulatory burden, and encouraging private investment. 
+‏
+‏They stressed the importance of safe navigation through strategic waterways, specifically the Strait of Hormuz, Bab el-Mandab and the Black Sea, amid continuing disruptions to energy and agricultural trade.
+‏
+‏In terms of AI, they called for secure and trustworthy deployment, stronger intellectual property protections, workforce training and cooperation on innovation, and national sovereignty over technology policy.
+‏
+‏@wfwitness
+00:23
+1405/09/25
+
+
+
+
 src :@wfwitness
 ‏⚡️🇷🇴🇷🇺🇺🇦 3 hours ago, an air raid alert was issued in Romania.  A Russian spy balloon reportedly flew over all of Ukraine and into Romania.  @wfwitness  💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
 00:20
@@ -757,6 +849,8 @@ src :@GeoPWatch
 ‏
 ‏🔗 Free entry is open for the next 100 members only:
 ‏👉 https://t.me/+MX90SKVBfSJkZWY1
+‏
+‏*Paid promotion*
 23:07
 1405/09/24
 
@@ -1867,34 +1961,6 @@ src :@samueltarikh
 
 
 
-src :@Shin_Persian
-‏Shin ✓ @hey_itsmyturn
-‏
-‏2 UAVs launched from the 5th Fighter Base in Omidiyeh.
-‏
-‏21:44 local | 1814Z
-‏Khuzestan Province, Iran
-‏
-‏[Delayed Post via FromIran · 120-second delay]
-‏https://fromiran.sh1n.org/incidents/gJmm8v-SzFutXuVZ-z46oADx
-‏
-‏ترجمه خودکار فارسی
-‏
-‏۲ پهپاد از پایگاه پنجم شکاری در امیدیه به پرواز درآمدند.
-‏
-‏۲۱:۴۴ به وقت محلی | 1814Z (۲۱:۴۴ به وقت تهران)
-‏استان خوزستان، ایران
-‏
-‏[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
-‏https://fromiran.sh1n.org/incidents/gJmm8v-SzFutXuVZ-z46oADx
-‏
-‏𝕏  ·  @shin_persian
-21:47
-1405/09/24
-
-
-
-
 src :@naya_foriraq
 [عکس]
 ‏ليوث حيدر هل التصدت شرعت ذرعانها 
@@ -2693,15 +2759,6 @@ src :@VahidOnline
 
 
 
-src :@wfwitness
-[عکس]
-‏⚡️🇾🇪 UKMTO update: Military authorities confirm 4 unauthorised persons were observed on the bulk carrier attacked 98NM south of Nishtun, Yemen, along with a skiff equipped with boarding equipment.  The incident has been reclassified as an illegal boarding.…
-19:41
-1405/09/24
-
-
-
-
 src :@MilitarryWorld
 ‏🔴حمید رسایی : اقا مجتبی خامنه‌ای باید فوراً به من پیام بدهد مسئله‌ی قالیباف جدی است.
 ‏
@@ -2792,18 +2849,6 @@ src :@OSINTWarfare
 [عکس]
 ‏🇺🇦🇷🇺⚡️ — Ground crew of the Ukrainian Air Force's 39th Tactical Aviation Brigade prepare Su-27 and Su-27UB fighter aircraft for combat sorties at Ozerne Air Base in Zhytomyr Oblast.
 19:12
-1405/09/24
-
-
-
-
-src :@MilitarryWorld
-‏🔴مخبر: 
-‏
-‏به‌زودی شاهد اخراج آمریکا از منطقه توسط جمهوری اسلامی خواهیم بود
-‏
-‏@MilitarryWorld | Parsa
-19:09
 1405/09/24
 
 
