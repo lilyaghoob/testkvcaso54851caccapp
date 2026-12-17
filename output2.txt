@@ -887,16 +887,6 @@ src :@BellumActaNews
 
 
 
-src :@IranintlTV
-[فایل]
-‏🎧نسخه صوتی ۲۴ با فرداد فرحزاد: حمایت آیزنکوت از عملیات مشترک آمریکا و اسرائیل علیه جمهوری اسلامی
-‏@iranintlTV
-01:17
-1405/09/26
-
-
-
-
 src :@tglobaleye
 [عکس]
 ‏#BREAKING | 🇺🇸 🤖 — Anthropic and Arm Partner to Bring AI Agents into the Physical World
