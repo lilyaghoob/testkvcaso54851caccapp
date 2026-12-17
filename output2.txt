@@ -1,3 +1,18 @@
+src :@wfwitness
+[عکس]
+‏⚡️🇺🇸🇮🇷 UKDJ: Four US Air Force B-1B Lancers flew the type’s first combat four-ship in more than a decade, providing overhead fires to protect the rescue of an isolated American service member, according to the service.
+‏
+‏The account follows the April 4–5 recovery of an F-15E weapons systems officer downed over Iran, an operation President Donald Trump said involved 155 aircraft, including four bombers.
+‏
+‏The Air Force has not publicly confirmed that the B-1 four-ship took part in that recovery, although its account describes the bombers protecting a rescue in hostile airspace with no friendly casualties.
+‏
+‏@wfwitness
+01:16
+1405/09/27
+
+
+
+
 src :@Mena_Live
 ‏Syria’s Chief of the General Staff, Major General Ali Al-Naasan, met with a group of officer cadets and officers ahead of their departure to Russia, Türkiye and Qatar to participate in various military training courses. (Future lieutenants/captains/majors…
 01:11
@@ -64,11 +79,14 @@ src :@VahidOnline
 
 src :@VahidOnline
 [عکس]
-‏پارلمان فرانسه روز پنجشنبه ۲۶ آذر، قانون پایان دادن به «وظیفۀ زناشویی»، به معنای الزام به برقراری رابطۀ جنسی میان همسران، را به تصویب نهایی رساند. این قانون پس از تصویب در سنای فرانسه و موافقت پیشین مجلس ملی در روز چهارشنبه ۱۸ آذر، به‌صراحت در مادۀ ۲۱۵ قانون مدنی این کشور مشخص می‌کند که تعهد متقابل همسران به زندگی مشترک از طریق ازدواج، هیچ الزامی برای برقراری روابط جنسی میان آنان ایجاد نمی‌کند.
+‏پارلمان فرانسه روز پنجشنبه ۲۶ آذر، قانون پایان دادن به «وظیفۀ زناشویی»، به معنای الزام به برقراری رابطۀ جنسی میان همسران، را به تصویب نهایی رساند. 
+‏
+‏این قانون پس از تصویب در سنای فرانسه و موافقت پیشین مجلس ملی در روز چهارشنبه ۱۸ آذر، به‌صراحت در مادۀ ۲۱۵ قانون مدنی این کشور مشخص می‌کند که تعهد متقابل همسران به زندگی مشترک از طریق ازدواج، هیچ الزامی برای برقراری روابط جنسی میان آنان ایجاد نمی‌کند.
+‏
 ‏به گزارش فرانس ۲۴، این اصلاح قانونی پس از آن صورت گرفت که دادگاه اروپایی حقوق بشر، فرانسه را محکوم کرد و اعلام کرد که امتناع زن از برقراری رابطۀ جنسی با همسرش نباید در جریان رسیدگی به طلاق، به‌عنوان تقصیر او تلقی شود.
+‏
 ‏اگرچه مفهوم «وظیفۀ زناشویی» به‌صراحت در قوانین فرانسه ذکر نشده است، قانون مدنی این کشور همسران را به زندگی مشترک متعهد می‌داند؛ بندی که برخی دادگاه‌ها آن را به‌معنای الزام به برقراری روابط جنسی تفسیر کرده و بر همین اساس حکم طلاق به‌دلیل تقصیر یکی از همسران صادر کرده‌اند.
 ‏@VahidOOnLine
-‏
 ‏📡 @VahidOnline
 01:08
 1405/09/27
@@ -5954,33 +5972,4 @@ src :@BellumActaNews
 ‏﻿
 ‏🌐 — The Global Eye | Subscribe ✈️
 01:17
-1405/09/26
-
-
-
-
-src :@tglobaleye
-[عکس]
-‏#BREAKING | 🇺🇸 🤖 — Anthropic and Arm Partner to Bring AI Agents into the Physical World
-‏
-‏Anthropic and chip designer Arm—alongside HHMI Janelia Research Campus—have announced a partnership to co-develop the Model Hardware Standard (MHS), an open framework designed to let AI agents like Claude safely interact with physical machinery, lab instruments, and robotics.
-‏
-‏Key Takeaways:
-‏• Standardized Integration: Rather than requiring custom code for each machine, MHS creates a unified protocol for AI agents to read sensors and operate equipment across networks.
-‏• Built-In Guardrails: The framework relies on hardware-enforced safety limits, strict permission controls, and human-readable audit logs.
-‏• Early Adoption: Roughly 200 organizations are already testing the research preview across life sciences, aerospace, and manufacturing, with chipmakers like Infineon and partners like AWS and Universal Robots building support.
-‏
-‏The standard is currently in research preview, with open-source releases and broader updates expected in early 2027.
-‏
-‏﻿
-‏🌐 — The Global Eye | Subscribe ✈️
-01:16
-1405/09/26
-
-
-
-
-src :@rnintel
-‏🇫🇷⚡️- Tens of thousands of French retired boomers (who contributed little to France or the West as a generation) have been complaining on Facebook because municipalities reduced the value of their yearly Christmas gifts. Each year, French town halls send free goods worth up to €100 to retirees. This year, as France nears a complete budget collapse with a debt equal to 119% of its GDP, local town halls cut back on the gifts to allow municipal services to keep functioning. During the week, dozens, if not hundreds, of town halls were swarmed by boomers complaining about receiving around 20% fewer free goods for Christmas.
-01:13
 1405/09/26
