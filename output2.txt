@@ -1,3 +1,12 @@
+src :@Alibk3
+[عکس]
+‏مقتل عدد من جنود وضباط سعوديين إثر هجوم يمني استهدف موقعاً على الحدود السعودية اليمنية.
+00:38
+1405/09/27
+
+
+
+
 src :@Shin_Persian
 ‏Shin ✓ @hey_itsmyturn
 ‏
@@ -1555,34 +1564,6 @@ src :@didarnews1
 
 
 
-src :@Shin_Persian
-‏Shin ✓ @hey_itsmyturn
-‏
-‏2 missile launches heard from around Omidiyeh.
-‏
-‏22:37 local | 1907Z
-‏Khuzestan Province, Iran
-‏
-‏[Delayed Post via FromIran · 120-second delay]
-‏https://fromiran.sh1n.org/incidents/IEYL4gLgme7_pHRXvCoeqfWg
-‏
-‏ترجمه خودکار فارسی
-‏
-‏صدای ۲ پرتاب موشک از حوالی امیدیه شنیده شد.
-‏
-‏۲۲:۳۷ به وقت محلی | 1907Z (۲۲:۳۷ به وقت تهران)
-‏استان خوزستان، ایران
-‏
-‏[ارسال با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
-‏https://fromiran.sh1n.org/incidents/IEYL4gLgme7_pHRXvCoeqfWg
-‏
-‏𝕏  ·  @shin_persian
-22:39
-1405/09/26
-
-
-
-
 src :@mohem_mat
 ‏👤 Masoumeh Naseri (@mimnoon)
 ‏اروپا تیک تاک را به دلیل طراحی اعتیادآورش نزدیک به دو میلیارد دلار جریمه کرد
@@ -2919,19 +2900,6 @@ src :@MilitarryWorld
 
 
 
-src :@Alibk3
-[عکس]
-‏إعلام العدو: 
-‏
-‏وزير الدفاع ليبرمان وقائد سنتكوم التقى وناقشا التهديد الإيراني.
-‏
-‏بالإضافة إلى أن  إيزنكوت سيلتقي الليلة مع قائد سنتكوم ومن المتوقع أن يشارك رئيس الأركان زامير في الاجتماع، الذي سيتناول بين أمور أخرى، القضية الإيرانية.
-20:56
-1405/09/26
-
-
-
-
 src :@intelslava
 ‏🇺🇸⚡️ — U.S. President Donald Trump has vetoed a bill requiring the release of additional files related to Jeffrey Epstein. The legislation passed the Senate unanimously and the House by an overwhelming majority.  Trump called the bill unconstitutional, arguing…
 20:56
@@ -3684,14 +3652,6 @@ src :@rnintel
 
 
 
-src :@Alibk3
-‏إطلاق صاروخين نحو سفن مخالفة في مضيق هرمز الآن.
-19:18
-1405/09/26
-
-
-
-
 src :@GeoPWatch
 [عکس]
 ‏❗️🇺🇸 - President Trump has vetoed a bill ordering the Department of Justice to disclose additional Epstein files, despite bipartisan support for the bill in Congress.  The House of Representatives intends to vote on overriding this veto on Thursday, while…
@@ -3964,17 +3924,6 @@ src :@didarnews1
 ‏didarnews.ir
 ‏@didarnews1| @didarnewsir
 18:28
-1405/09/26
-
-
-
-
-src :@Alibk3
-[عکس]
-‏‏رويترز:
-‏
-‏ إيران استهدفت 8 ناقلات نفطية خلال الـ24 ساعة الماضية
-18:26
 1405/09/26
 
 
