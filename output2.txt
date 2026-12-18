@@ -1,9 +1,60 @@
+src :@MilitarryWorld
+‏🔴آمریکا هشت نهاد و یک فرد را به دلیل ارتباط با تجارت محصولات نفتی و پتروشیمی با منشأ ایرانی تحریم کرد
+‏
+‏@MilitarryWorld | Parsa
+00:19
+1405/09/28
+
+
+
+
+src :@Shin_Persian
+‏Shin @hey_itsmyturn
+‏
+‏2 missiles launched from near Hendijan
+‏
+‏00:17 local | 2047Z
+‏Khuzestan Province, Iran
+‏
+‏[Delayed Post via FromIran · 120-second delay]
+‏https://fromiran.sh1n.org/incidents/jft2ZBIZC4jq7zLxNqRDM23x
+‏
+‏ترجمه خودکار فارسی
+‏
+‏۲ موشک از نزدیکی هندیجان شلیک شد
+‏
+‏۰۰:۱۷ به وقت محلی | 2047Z (۰۰:۱۷ به وقت تهران)
+‏استان خوزستان، ایران
+‏
+‏[پست با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
+‏https://fromiran.sh1n.org/incidents/jft2ZBIZC4jq7zLxNqRDM23x
+‏
+‏𝕏  ·  @shin_persian
+00:19
+1405/09/28
+
+
+
+
+src :@wfwitness
+‏⚡️🇮🇷 Initial reports of an explosion in Jask, Iran.
+‏
+‏@wfwitness
+00:18
+1405/09/28
+
+
+
+
 src :@naya_foriraq
 [عکس]
-‏‏حتى بعض جنود أمريكا أنفسهم لم يعودوا قادرين على تحمل جرائم الحرب التي ارتكبتها - من مونيز، الذي رفض مواصلة الخدمة، إلى باجاكوفسكي، الذي كانت كلماته الأخيرة قبل أن ينهي حياته:
+‏‏🇮🇷محسن رضائي: 
+‏حتى بعض جنود أمريكا أنفسهم لم يعودوا قادرين على تحمل جرائم الحرب التي ارتكبتها - من مونيز، الذي رفض مواصلة الخدمة، إلى باجاكوفسكي، الذي كانت كلماته الأخيرة قبل أن ينهي حياته:
 ‏‏"نحن لا ندافع عن أي شيء. نحن نقتل الأطفال."
 ‏
 ‏‏سيدفع المسؤولون عن هذه الجرائم ثمنها.
+‏
+‏https://t.me/naya_foriraq
 00:16
 1405/09/28
 
@@ -40,7 +91,7 @@ src :@Shin_Persian
 
 src :@IranintlTV
 [عکس]
-‏امیرحسین ثابتی، نماینده تهران در مجلس شورای اسلامی، جمعه ۲۷ آذر در شبکه ایکس نوشت که نتیجه شعار «نه غزه نه لبنان»، کشته شده حسن نصرالله و سقوط دولت اسد در سوریه، شروع حملات هوایی اسرائیل به ایران بود و امروز هم خلع سلاح جبهه مقاومت در عراق با هماهنگی الزیدی مقدمه حمله زمینی «تجزیه‌طلبها» به ایران است. 
+‏امیرحسین ثابتی، نماینده تهران در مجلس شورای اسلامی، جمعه ۲۷ آذر در شبکه ایکس نوشت که نتیجه شعار «نه غزه نه لبنان»، کشته شدن حسن نصرالله و سقوط دولت اسد در سوریه، شروع حملات هوایی اسرائیل به ایران بود و امروز هم خلع سلاح جبهه مقاومت در عراق با هماهنگی الزیدی مقدمه حمله زمینی «تجزیه‌طلبها» به ایران است. 
 ‏
 ‏ثابتی در ادامه افزود که «مگر ورق برگردد و قدرت جبهه مقاومت در عراق احیا شود.»
 ‏
@@ -1205,34 +1256,6 @@ src :@wfwitness
 
 
 
-src :@Shin_Persian
-‏Shin ✓ @hey_itsmyturn
-‏
-‏Missile launched toward the sea from Jask.
-‏
-‏22:18 local | 1848Z
-‏Hormozgan Province, Iran
-‏
-‏[Delayed Post via FromIran · 120-second delay]
-‏https://fromiran.sh1n.org/incidents/YBIFTLwzrxNOXqsEH06ymf_e
-‏
-‏ترجمه خودکار فارسی
-‏
-‏شلیک موشک به سوی دریا از جاسک.
-‏
-‏۲۲:۱۸ به وقت محلی | 1848Z (۲۲:۱۸ به وقت تهران)
-‏استان هرمزگان، ایران
-‏
-‏[پست با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
-‏https://fromiran.sh1n.org/incidents/YBIFTLwzrxNOXqsEH06ymf_e
-‏
-‏𝕏  ·  @shin_persian
-22:20
-1405/09/27
-
-
-
-
 src :@bricsnews
 ‏JUST IN: 🇷🇺 Russian President Putin pledges to strengthen border with NATO.
 ‏
@@ -1723,23 +1746,6 @@ src :@WAR_ROOM_NEWS
 ‏خبرگزاری تاس گزارش داد در پی اختلال در شبکه برق، قطعی‌های گسترده برق در  کریمه اشغالی و مناطق تحت اشغال روسیه در استان‌های خرسون و زاپوریژیا رخ داده است. مقام‌های محلی علت این اختلال را «دخالت خارجی» اعلام کرده‌اند و عملیات اضطراری برای رفع مشکل در جریان است. هم‌زمان قطعی‌های برنامه‌ریزی‌شده برق در این مناطق نیز گسترش یافته است
 ‏
 ‏🆔@WAR_ROOM_NEWS
-21:27
-1405/09/27
-
-
-
-
-src :@wfwitness
-[عکس]
-‏⚡🇦🇷🇺🇸 Argentina has received the first two of four Sikorsky UH-60L Black Hawk multirole helicopters acquired from the United States, arriving at Ezeiza International Airport on December 17 aboard an Antonov An-124 transport aircraft.
-‏
-‏The helicopters, designated AE-530 and AE-531, are intended to modernize Argentine Army Aviation and replace its aging Bell UH-1H fleet.
-‏
-‏The $28 million Foreign Military Sales (FMS) agreement includes spare parts, additional equipment, training and technical support.
-‏
-‏@wfwitness
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
 21:27
 1405/09/27
 
@@ -2831,18 +2837,6 @@ src :@Artemis_Force
 ‏
 ‏@artemis_force
 19:01
-1405/09/27
-
-
-
-
-src :@MilitarryWorld
-‏🔴عضو کمیسیون امنیت ملی مجلس:
-‏ترامپ باید بداند آنچه تحت عنوان کوه کلنگ مطرح می‌کنند و در ذهن خود تصور دارند که اورانیوم غنی‌شده در آنجا قرار دارد،
-‏حتی در صورت حمله با بمب اتم نیز آسیب‌پذیر نیست و جایگاه آن کاملا محفوظ است.
-‏
-‏@MilitarryWorld | Parsa
-18:52
 1405/09/27
 
 
@@ -5261,15 +5255,4 @@ src :@bricsnews
 ‏
 ‏@BRICSNews
 00:30
-1405/09/27
-
-
-
-
-src :@GeoPWatch
-[عکس]
-‏🇮🇱🤝🇺🇸 — Commander of the U.S. Central Command, Brad Cooper, met with the Israeli defense minister Avigdor Lieberman.
-‏
-‏@GeoPWatch
-00:16
 1405/09/27
