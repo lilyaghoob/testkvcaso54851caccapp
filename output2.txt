@@ -1,3 +1,88 @@
+src :@ircfspace
+‏بدلیل اختلال در آپ‌لینکهای زیرساخت، دیتاسنترهای داخلی با اختلال گسترده و پکت‌لاس شدید مواجه شدن، که اپراتورهای تحت تأثیر شامل مخابرات در شهرهای غربی، رسیپنا، مبین‌نت، آسیاتک و برخی از روت‌های ایرانسل هستن.
+‏بر اساس بررسی‌های انجام‌شده، منشأ این اختلال به سرورهای واسط IXP (شبکه ملی اطلاعات) و فیلترینگ رنج‌های 10.201 و 10.202 مربوط میشه.
+‏
+‏© irnetmonitor
+‏
+‏🔗 ᴡᴇʙꜱɪᴛᴇ • ᴠᴘɴʜᴜʙ • ɢɪᴛʜᴜʙᴍɪʀʀᴏʀ
+‏@ircfspace
+17:11
+1405/09/27
+
+
+
+
+src :@ClashReport
+[عکس]
+‏U.S. Secretary of State Marco Rubio is leaning against a 2028 presidential run if JD Vance seeks the Republican nomination.
+‏
+‏Despite donor pressure and strong polling, Rubio believes 2032 could offer a more favorable political climate.
+‏
+‏Source: Bloomberg
+17:10
+1405/09/27
+
+
+
+
+src :@intelslava
+‏🇷🇺⚡️ — The Bank of Russia has kept its key interest rate unchanged at 14%.
+‏
+‏@IntelSlava
+17:10
+1405/09/27
+
+
+
+
+src :@MilitarryWorld
+‏🔴پرچم های گروه کتائب حزب‌الله عراق در منطقه حساس و حیاتی جرف الصخر توسط ارتش عراق پاکسازی شد   @MilitarryWorld | Parsa
+17:10
+1405/09/27
+
+
+
+
+src :@IranintlTV
+[عکس]
+‏🔻هفته یازدهم لیگ برتر فوتبال زنان جمعه ۲۸ آذر با پیروزی خاتون بم و پرسپولیس تهران به پایان رسید. خاتون با شکست استقلال صدرنشینی خود را تثبیت کرد و پرسپولیس نیز با پیروزی مقابل ملوان در رده دوم باقی ماند.
+‏
+‏🔹خاتون بم در مهم‌ترین دیدار این هفته با نتیجه یک بر صفر استقلال تهران را شکست داد و با ۲۹ امتیاز در صدر جدول ماند.
+‏
+‏🔹پرسپولیس نیز در دیداری خانگی با نتیجه دو بر یک ملوان بندرانزلی را شکست داد و با ۲۷ امتیاز جایگاه دوم را حفظ کرد.
+‏
+‏🔹گل‌گهر سیرجان و پالایش گاز ایلام به تساوی یک بر یک رسیدند. سپاهان اصفهان با چهار گل وارش نوشهر را شکست داد و ایستا البرز نیز با نتیجه دو بر یک مقابل آوا تهران به پیروزی رسید.
+‏
+‏@iranintltvsport
+17:09
+1405/09/27
+
+
+
+
+src :@wfwitness
+‏⚡️🇮🇱🇸🇾 The IDF’s initial investigation into the deadly strike on a UN compound in southern Syria found that an artillery shell deviated approximately 1.3 km from its intended target for reasons that remain unclear.  The shell was fired by a reserve artillery…
+17:08
+1405/09/27
+
+
+
+
+src :@ircfspace
+[عکس]
+‏تانل HopGuard یه ابزار متن‌باز برای ساخت اتصال پایدار بین سرورهای داخلی و خارجیه، که برای مقابله با فیلترینگ، محدودیت‌های DPI و قطعی‌های ناگهانی طراحی شده و با پشتیبانی از ۴ نوع ترنسپورت رمزنگاری‌شده، جابجایی خودکار هنگام اختلال، پورت‌هاپینگ و اتصال به سرور پشتیبان، تلاش می‌کنه اتصال رو تا حد ممکن پایدار نگه داره.
+‏این ابزار از حالت دو ‌سرور (ایران به خارج) پشتیبانی می‌کنه، اما می‌تونین بدون سرور داخلی، مستقیماً از کامپیوتر یا روتر به سرور خارج وصل بشین. امکان راه‌اندازی پروکسی SOCKS5 و HTTP، استفاده از سرویس‌هایی مثل Xray، WireGuard و Hysteria 2، پشتیبانی از پنل وب و داشبورد ترمینال هم از جمله امکاناتش هستن.
+‏
+‏👉 github.com/SamNet-dev/hopguard
+‏
+‏🔗 ᴡᴇʙꜱɪᴛᴇ • ᴠᴘɴʜᴜʙ • ɢɪᴛʜᴜʙᴍɪʀʀᴏʀ
+‏@ircfspace
+17:08
+1405/09/27
+
+
+
+
 src :@Shin_Persian
 ‏Shin ✓ @hey_itsmyturn
 ‏
@@ -2537,35 +2622,6 @@ src :@Minas_Tirith2024
 
 
 
-src :@wfwitness
-[عکس]
-‏⚡️🇮🇱🇵🇸 Israeli forces say they arrested around 230 people affiliated with Hamas and Palestinian Islamic Jihad during a week-long campaign across the West Bank.
-‏
-‏According to a joint IDF, Shin Bet and police statement, over 1,000 suspects were questioned during the operation, which coincided with Hamas’ anniversary of its founding.
-‏
-‏@wfwitness
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-13:49
-1405/09/27
-
-
-
-
-src :@IranintlTV
-[عکس]
-‏علی امینی، فرماندار زیرکوه جمعه ۲۷ آذر اعلام کرد تیراندازی پس از برگزاری نماز جمعه در این شهرستان ۱۱ نفر را زخمی کرد.
-‏
-‏او گفت فرد ضارب بازداشت و برای طی مراحل قانونی به نیروی انتظامی تحویل داده شده است.
-‏
-‏فرماندار زیرکوه افزود فرد بازداشت‌شده «مشکلات روانی» داشته است.
-‏https://iranintl.com/202612182500
-13:47
-1405/09/27
-
-
-
-
 src :@MilitarryWorld
 ‏🔴تیر اندازی یه مرد تو نماز جمعه حاجی‌آباد زیرکوه خراسان جنوبی باعث مجروح شدن ۱۱نفر شد
 ‏
@@ -2588,14 +2644,6 @@ src :@Indypersian
 ‏
 ‏@indypersian
 13:44
-1405/09/27
-
-
-
-
-src :@WAR_ROOM_NEWS
-‏فوری  🔴در پی شلیک به نمازگزاران در نماز جمعه خراسان جنوبی؛۱۱ نفر تا به این لحظه زخمی شدند.  🆔@WAR_ROOM_NEWS
-13:42
 1405/09/27
 
 
@@ -5630,15 +5678,4 @@ src :@bricsnews
 ‏
 ‏@BRICSNews
 17:35
-1405/09/26
-
-
-
-
-src :@defence_news
-[عکس]
-‏در حدود تقریبا یک ماه قبل در جریان یک آزمایش تیراندازی در روسیه ، با استفاده از اسلحه NL745 ساخت شرکت خصوصی روسی CGNL ، یک هدف ثابت در فاصله 1424 متری مورد اصابت قرار گرفت. این سلاح از نوع نیمه اتوماتیک بر پایه مکانیزم کلی AR 15 بوده و در این آزمایش از لوله 24 اینچی به همراه صدا خفه کن بهره می برد. این سلاح نیمه اتوماتیک از مهمات 308 استفاده می کند.
-‏
-‏🇮🇷📝 @defence_news 📝🇮🇷
-17:09
 1405/09/26
