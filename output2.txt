@@ -1,3 +1,40 @@
+src :@P_raetorio
+[عکس]
+‏حملات هوایی به جنوب لبنان
+‏
+‏@P_raetorio
+10:11
+1405/09/27
+
+
+
+
+src :@P_raetorio
+[عکس]
+‏پنتاگون ماموریت ناو هواپیمابر جورج دبلیو بوش در خاورمیانه را برای سومین بار تمدید کرد.
+‏
+‏@P_raetorio
+10:10
+1405/09/27
+
+
+
+
+src :@ClashReport
+[عکس]
+‏Zelensky has given up on trying to win over Trump, alarming Ukraine’s European allies. 
+‏
+‏He increasingly accuses Trump of siding with Russia and seeking peace at Ukraine’s expense. 
+‏
+‏Rubio has reportedly stopped answering Zelensky’s calls, while European officials fear his confrontational approach could jeopardize crucial U.S. military and intelligence support.
+‏
+‏Source: POLITICO
+10:09
+1405/09/27
+
+
+
+
 src :@MilitarryWorld
 ‏🔴تسنیم به نقل از سپاه:
 ‏
@@ -1557,23 +1594,6 @@ src :@P_raetorio
 ‏دیدار گادی ایزنکوت و برد کوپر در تل اویو
 ‏
 ‏@P_raetorio
-01:16
-1405/09/27
-
-
-
-
-src :@wfwitness
-[عکس]
-‏⚡️🇺🇸🇮🇷 UKDJ: Four US Air Force B-1B Lancers flew the type’s first combat four-ship in more than a decade, providing overhead fire to protect the rescue of an isolated American service member.
-‏
-‏The 4 bombers were used during April 4–5 recovery of an F-15E weapons systems officer downed over Iran, an operation President Trump said involved 155 aircraft.
-‏
-‏The Air Force has not publicly confirmed that a B-1 four-ship took part in that recovery.
-‏
-‏@wfwitness
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
 01:16
 1405/09/27
 
@@ -3690,32 +3710,6 @@ src :@GeoPWatch
 
 
 
-src :@P_raetorio
-‏گسترش عملیات نفوذ و ارعاب فرامرزی ایران با استفاده از شبکه‌های مجرمانه؛ از استرالیا و بریتانیا تا کانادا
-‏
-‏رئیس سرویس اطلاعات امنیتی کانادا (CSIS)، دن راجرز، در سخنرانی سالانه خود در 16 دسامبر 2026 اعلام کرد که تیراندازی‌های زنجیره‌ای به کنیسه‌ها، کسب‌وکارهای متعلق به یهودیان و کنسولگری آمریکا در تورنتو، از نظر او دارای نشانه‌هایی از شگردهای عملیاتی ایران هستند. او تأکید کرد که تحقیقات همچنان ادامه دارد و هنوز جزئیات بیشتری درباره عاملان و ارتباط احتمالی آن‌ها با حکومت ایران ارائه نکرد.
-‏
-‏این اظهارات در چارچوب نگرانی گسترده‌تر غرب از استفاده ایران از شبکه‌های مجرمانه برای پیشبرد عملیات‌های فرامرزی مطرح شده است. در استرالیا، افرادی با ارتباطات ایرانی در تلاش‌هایی برای جاسوسی و ارعاب اعضای جامعه یهودیان دخیل دانسته شده‌اند. در بریتانیا نیز مقام‌های امنیتی از خنثی‌سازی توطئه‌هایی با حمایت ایران خبر داده‌اند که در آن‌ها از مجرمان به‌عنوان واسطه برای هدف قرار دادن روزنامه‌نگاران، مخالفان حکومت و دیگر افراد مورد نظر تهران استفاده می‌شده است.
-‏
-‏در ادبیات امنیتی این الگو عنوان Violence as a Service شناخته می‌شود، که به استفاده از مجرمان محلی و شبکه‌های واسطه برای اجرای عملیات‌هایی مانند تهدید، ارعاب، جاسوسی و خشونت در خاک کشورهای دیگر اشاره دارد؛ روشی که پیش‌تر در ارتباط با عملیات‌های ترکیبی روسیه مطرح شده بود.
-‏
-‏منابع:
-‏
-‏سرویس اطلاعات امنیتی کانادا (CSIS) _ متن سخنرانی رئیس سازمان
-‏
-‏آسوشیتدپرس _ گزارش درباره احتمال نقشایران در تیراندازی‌های کانادا
-‏
-‏
-‏رویترز – ارزیابی سرویس اطلاعاتی کانادا
-‏
-‏
-‏@P_raetorio
-21:15
-1405/09/26
-
-
-
-
 src :@defence_news
 ‏گزارش تکان‌دهنده: بیش از ۷۷ درصد مدل‌های هواگردهای نظامی آمریکا به آمادگی عملیاتی موردنظر پنتاگون نرسیده‌اند.
 ‏
@@ -3739,16 +3733,6 @@ src :@defence_news
 ‏منبع: Defense News / GAO
 ‏#آمریکا #پنتاگون #نیروی_هوایی #F35 #F22 #جنگاوران
 21:08
-1405/09/26
-
-
-
-
-src :@P_raetorio
-‏مجلس نمایندگان آمریکا با اکثریت قاطع آرا وتوی دونالد ترامپ مبنی بر عدم انتشار باقی مانده پرونده جفری اپستین را شکست و این پرونده برای انتشار کامل تنها به رای سنا لازم دارد.
-‏
-‏@P_raetorio
-21:05
 1405/09/26
 
 
