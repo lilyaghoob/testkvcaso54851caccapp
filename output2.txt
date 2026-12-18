@@ -1,3 +1,47 @@
+src :@ClashReport
+[عکس]
+‏The Pentagon has extended the USS George H.W. Bush aircraft carrier’s deployment for a third time amid the Iran war. 
+‏
+‏The carrier has already spent more than eight months at sea, exceeding the standard six-to-seven-month deployment. 
+‏
+‏Navy leadership warns that prolonged deployments are likely to continue due to ship shortages.
+‏
+‏Source: CBS News
+10:13
+1405/09/27
+
+
+
+
+src :@IranintlTV
+[عکس]
+‏حمیدرضا عزیزی فارسانی، عضو کمیسیون انرژی مجلس، جمعه ۲۷ آذر گفت تعطیلی ادارات و مراکز آموزشی تنها در کوتاه‌مدت مصرف برق و سوخت را کاهش می‌دهد و راهکاری پایدار برای حل کمبود انرژی نیست.
+‏
+‏عزیزی فارسانی در گفت‌وگو با خبرگزاری خانه ملت افزود تعطیلی‌ها زیان‌های سنگینی به اقتصاد و بهره‌وری کشور وارد می‌کنند.
+‏
+‏عزیزی فارسانی همچنین گفت بیش از ۸۰ درصد ظرفیت تولید برق کشور به گاز وابسته است و افزایش مصرف خانگی در زمستان می‌تواند شبکه برق را نیز با مشکل روبه‌رو کند.
+‏https://iranintl.com/202612188467
+10:13
+1405/09/27
+
+
+
+
+src :@ClashReport
+[عکس]
+‏The U.S. is conducting high-level military planning for a potential operation in Cuba, though its objectives and timing remain unclear. 
+‏
+‏Washington has also discussed relocating Cuban leaders to a third country, such as Türkiye, but Havana rejected the proposal. 
+‏
+‏Cuba has vowed to respond “with all our strength” to any military intervention.
+‏
+‏Source: CNN
+10:12
+1405/09/27
+
+
+
+
 src :@P_raetorio
 [عکس]
 ‏حملات هوایی به جنوب لبنان
@@ -1096,16 +1140,6 @@ src :@bricsnews
 ‏
 ‏@BRICSNews
 04:22
-1405/09/27
-
-
-
-
-src :@IranintlTV
-[فایل]
-‏🎧نسخه صوتی فریدون: در اسرائیل چه کسی حرف آخر را میزند؟
-‏@iranintlTV
-04:10
 1405/09/27
 
 
