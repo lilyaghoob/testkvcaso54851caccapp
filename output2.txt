@@ -1578,32 +1578,6 @@ src :@GeoPWatch
 
 
 
-src :@Shin_Persian
-‏Shin @hey_itsmyturn
-‏
-‏22:40 local | 1910Z
-‏Missile launch from Ramkan, Qeshm.
-‏Hormozgan Province, Iran
-‏
-‏[Delayed Post via FromIran · 120-second delay]
-‏https://fromiran.sh1n.org/incidents/EStY8sp34oRaxunfY6XzGdOw
-‏
-‏ترجمه خودکار فارسی
-‏
-‏۲۲:۴۰ به وقت محلی | 1910Z (۲۲:۴۰ به وقت تهران)
-‏شلیک موشک از رمکان، قشم.
-‏استان هرمزگان، ایران
-‏
-‏[انتشار با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
-‏https://fromiran.sh1n.org/incidents/EStY8sp34oRaxunfY6XzGdOw
-‏
-‏𝕏  ·  @shin_persian
-22:43
-1405/09/28
-
-
-
-
 src :@didarnews1
 ‏🔴باراک راوید، خبرنگار آکسیوس: یک مقام آمریکایی گفت «در تمام گفت‌وگوهایی که ترامپ با او (بنیامین نتانیاهو) داشت، بی‌بی می‌گفت که باید به ایران حمله کنیم.»
 ‏
