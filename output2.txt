@@ -1400,19 +1400,6 @@ src :@naya_foriraq
 
 
 
-src :@intelslava
-[عکس]
-‏🇧🇪🇺🇦⚡ An F-16A Block 20 MLU fighter jet intended for the Ukrainian Air Force was spotted some time ago at the Belgian Charleroi airport. The serial number 87-0051 is visible on the airframe, with the letters “UA” painted over.
-‏
-‏The image of the trident is also concealed: on top of it, the Belgian Air Force roundel and the tail number FA-107 have been applied.
-‏
-‏@IntelSlava
-23:10
-1405/09/28
-
-
-
-
 src :@rnintel
 ‏🇺🇸⚡️- Crowd is gathering at Turning Point USA's AmFest for JD Vance who is scheduled to speak soon. Protests and crowd heckling is expected for the Vice Presidents speech.   Photo taken by Karlyn Borysenko
 23:10
@@ -1512,6 +1499,15 @@ src :@mohem_mat
 ‏
 ‏@mohem_mat
 22:53
+1405/09/28
+
+
+
+
+src :@naya_foriraq
+[عکس]
+‏🇮🇶🔻ملت عراق با صدای بلند حمایت و پشتیبانی خود از مقاومت را اعلام کرد.  https://t.me/naya_foriraq
+22:48
 1405/09/28
 
 
