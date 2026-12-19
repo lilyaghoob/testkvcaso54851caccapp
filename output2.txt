@@ -30,6 +30,12 @@ src :@mamlekate
 ‏📞 اصفهان ۲۹ آذر الان ساعت ۱ بامداد ما از ساعت ۹ شب برق نداریم معلوم هم نیست کی وصل بشه... تو مغازه مون هم از ساعت ۳ ظهر که برق رفت تا ساعت ۸ شب برق نداشتیم این وضعیتی که آخوند بی پدر برامون ساخته واقعا فرسوده شدیم دیگه... 
 ‏
 ‏📞 اصفهان برق شهرک نگین از ۳ ظهر تا ۱۱ شب قطع بود. آب نداشتیم، برف شدید و سرمای شدید تر، خونه ها یخ زده بود، و اصلا پاسخگویی هم نبود.
+‏
+‏📞 ۲۸ آذر منطقه ناژوان و میرزاطاهر اصفهان، از ساعت ۱۵:۳۰ به بعد برق قطع شده و تا یازده شب هم وصل نشده بود. این حکومت و عواملش فشل‌تر از این حرفان، ۱۰ سانت برف اومده تو اصفهان، یه منطقه‌ش کلا برق نداره، من سه راه سیمین و ارتش و حکیم نظامی و توحید و انقلاب و... دور زدم هر ۵۰ متر یه درخت افتاده تو خیابون یکی نیست اینارو جمع کنه، باید زیگزاک رانندگی کنی، اصلا یه وضع اسف‌باری تو این شهر حاکمه که حد نداره، این حرومیای پرچم به دست هم که همچنان رو مخ ملتن
+‏
+‏📞 اصلا یک فاجعه‌ای شدن درخت‌ها که نگو. خیلی درخت شکسته. درخت‌های پوک و خشک چند ده ساله که در اثر بی‌توجهی به زور فقط نمرده بودن، شکستن روی سیم برق
+‏
+‏@mamlekate
 01:23
 1405/09/29
 
@@ -1316,23 +1322,6 @@ src :@IranintlTV
 
 
 
-src :@intelslava
-[عکس]
-‏🇺🇦🇨🇿⚡ Ukraine has signed a contract for the supply of four Czech L‑39 Skyfox aircraft (formerly known as the L‑39NG) in a special modification for countering drones. This was reported by Ukraine’s ambassador to the Czech Republic, Vasyl Zvarych.
-‏
-‏According to the diplomat, the aircraft will receive special equipment for detecting and engaging aerial targets. “This will be a special modification — drone hunters. They will have special equipment for detecting and engaging aerial targets,” Zvarych noted.
-‏
-‏As the main anti‑drone weapon, the manufacturer Aero Vodochody plans to use Belgian 70‑mm laser‑guided FZ275 rockets from Thales, launched from underwing FZ800 pods with seven rockets each.
-‏
-‏To destroy drones at close range, the aircraft can also carry suspended pods with machine guns or automatic cannons of 12.7‑mm or 20‑mm caliber, and, if necessary, use lightweight infrared‑guided air‑to‑air missiles.
-‏
-‏@IntelSlava
-23:09
-1405/09/28
-
-
-
-
 src :@Navy_Iranian
 [عکس]
 ‏سپاه تفنگداران دریایی ایالات متحده آمریکا به شرکت Epirus قراردادی را برای سیستم ماکروویو HAVOC منعقد کرد.
@@ -1478,29 +1467,6 @@ src :@didarnews1
 
 
 
-src :@intelslava
-[عکس]
-‏🇷🇺⚡ Western satellites continue to monitor repair work on the Crimean Bridge.
-‏
-‏@IntelSlava
-22:45
-1405/09/28
-
-
-
-
-src :@intelslava
-‏🇪🇺🇺🇸⚡ NATO is calling on major corporations to prepare for a possible conflict, said James Appathurai, Deputy Assistant Secretary General of the alliance for innovation, hybrid threats and cybersecurity.
-‏
-‏By the way, he said it outright: "prepare for war."
-‏
-‏@IntelSlava
-22:45
-1405/09/28
-
-
-
-
 src :@GeoPWatch
 [عکس]
 ‏#NEW 🇸🇦❌🇾🇪🇾🇪 - The Saudi-Coalition Joint Forces has announced striking 3 vessels in Yemen's 'Ras Isa' Port for allegedly transporting "vital recourses" without "entry permits".  @GeoPWatch
@@ -1582,16 +1548,6 @@ src :@Shin_Persian
 ‏https://fromiran.sh1n.org/incidents/HmTL5usZttiKSBbuOJMSplBy
 ‏
 ‏𝕏  ·  @shin_persian
-22:41
-1405/09/28
-
-
-
-
-src :@naya_foriraq
-‏🇮🇶🔻خروج عدد كبير من مناصري كتائب حزب الله من وسط منطقة السيدية بالعاصمة بغداد.
-‏
-‏https://t.me/naya_foriraq
 22:41
 1405/09/28
 
@@ -2076,16 +2032,6 @@ src :@Middle_East_Spectator
 
 
 
-src :@intelslava
-‏Again American propaganda against Russia 
-‏
-‏https://t.me/MaxOsintIntel/28068
-21:33
-1405/09/28
-
-
-
-
 src :@Indypersian
 [عکس]
 ‏♦️ پس از ناکامی شورای امنیت سازمان ملل در توافق بر سر انتخاب جانشین آنتونیو گوترش، پنج عضو دائم این شورا بر سر معرفی کاترین پولارد، دیپلمات اهل گویان و از مقام‌های ارشد سازمان ملل، برای سرپرستی موقت این سازمان به مدت دو ماه به توافق رسیده‌اند.
@@ -2403,49 +2349,6 @@ src :@didarnews1
 
 
 
-src :@intelslava
-[عکس]
-‏🇷🇺 On the Kamerton hypersonic missile
-‏
-‏It has emerged that Kamerton ("Камертон") is a ground-based operational-tactical strike missile system (see arbitration case A40-313689/2024).
-‏
-‏The new system is being developed under state contract No. 1420187320922010120001200/ЕГ1/1/06/Н/2431/20141 of 06.12.2014. The lead developer is OKB Novator ("ОКБ Новатор"), part of the Almaz-Antey ("Алмаз-Антей") Aerospace Defence Concern. The missile's index is 9M730. The 9P702 self-propelled launcher and the 9T257 transporter-loader are being built by FNPTs Titan-Barrikady ("Титан-Баррикады").
-‏
-‏The case: at the end of 2024 the Russian Ministry of Defence sued OKB Novator in the Moscow Arbitration Court for penalties under that contract. The ministry asked for 865,237,100 roubles in penalties for missed deadlines on stages of the work between 03.08.2021 and 22.11.2024.
-‏
-‏The court partially upheld the claim in case No. А40-313689/24-107-2112. Novator was ordered to pay the ministry 648,249,000 roubles in penalties for the period from 26.11.2021 to 22.11.2024. The rest of the claim was rejected.
-‏
-‏The court did not award penalties for the period before 26.11.2021 because the limitation period had expired, and it also excluded the moratorium period from 01.04.2022 to 01.10.2022.
-‏
-‏What might the missile itself look like?
-‏
-‏The invention relates to missile technology, specifically hypersonic missiles for manoeuvring flight in the Earth's atmosphere. The missile has a detachable warhead with jettisonable weights, plus an upper and a lower stage. The stage modules share the same aerodynamic contours, and in the lower stage the charges are arranged in two tiers, with their tapers facing each other.
-‏
-‏The closest analogue is the 53T6 missile of the A-135 Amur ("Амур") missile defence system (TsNPO Vympel).
-‏
-‏The single-stage layout, with the solid-fuel modules arranged in tandem, makes the launch vehicle mobile. The sharp conical airframe has no parts sticking out into the oncoming hypersonic flow, which keeps heating of the body and onboard equipment as low as possible.
-‏
-‏The technical goal of the invention is to increase speed, manoeuvrability and range, so that the hypersonic missile can be used more effectively within the limited bounds of the Earth's atmosphere, and to make it easier to transport during ground operation.
-‏
-‏It works as follows.
-‏
-‏After launch from the transport-launch canister, the missile is accelerated by the lower-stage motor modules. Once the lower stage separates, the upper stage fires and separates in turn. The warhead, now at maximum hypersonic speed, continues in passive inertial flight in the upper atmosphere. Hypersonic flight in the atmosphere is more efficient with a fast active boost followed by a long passive cruise towards the target. The weights slightly reduce the warhead's initial speed, but increase its speed and manoeuvrability at the end of the trajectory and its average hypersonic speed overall.
-‏
-‏The weights are rigidly attached to or built into the body. They can be dropped at the last moment on approach to the target, which sharply cuts the warhead's mass and so increases its available lateral g-load, that is, its manoeuvrability.
-‏
-‏A solid-fuel grain can serve as a weight, with its mass expelled at the right moment as a jet of combustion products.
-‏
-‏The weights in the warhead are not simple ballast but a way of controlling its inertia. A heavier warhead is slowed less by the oncoming flow during the passive phase. So although it gets a slightly lower initial speed after the boost, it holds that speed for longer, and with the right mass it gains in average and terminal speed and in range. Some of the weights are made to be dropped before the target, for example as a solid-fuel grain expelled as a jet of combustion products. The warhead's mass then drops sharply while its high speed and dynamic pressure are kept... (see patent application No. 2025110589)
-‏
-‏#info
-‏#Hypersonic
-‏#ICBM #Ballistic
-21:13
-1405/09/28
-
-
-
-
 src :@Alibk3
 [عکس]
 ‏سي إن إن:
@@ -2476,17 +2379,6 @@ src :@IranintlTV
 src :@tabzlive
 [عکس]
 ‏🇷🇸⚡️ — The death toll from the explosions at the Prva Iskra-Namenska explosives factory in Barič, Serbia, has risen to 13 after rescue teams recovered two more bodies from nearby homes.
-21:11
-1405/09/28
-
-
-
-
-src :@intelslava
-[عکس]
-‏🇷🇺🇺🇦⚡ A truck carrying drones was destroyed in Odesa Oblast.
-‏
-‏@IntelSlava
 21:11
 1405/09/28
 
@@ -2617,16 +2509,6 @@ src :@MilitarryWorld
 ‏
 ‏@MilitarryWorld | Parsa
 20:46
-1405/09/28
-
-
-
-
-src :@intelslava
-‏⚡Sky News Arabia correspondent reports: Three Hamas members were killed in an Israeli airstrike targeting a security checkpoint in Khan Younis, southern Gaza Strip.
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-20:38
 1405/09/28
 
 
