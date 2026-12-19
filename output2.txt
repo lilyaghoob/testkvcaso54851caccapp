@@ -1,3 +1,76 @@
+src :@OSINTWarfare
+[عکس]
+‏🇬🇧🇺🇸 The UK is purchasing American ballistic missiles
+‏
+‏The British Ministry of Defence has approved the purchase of the US-made Precision Strike Missile (PrSM), which will be used with M270A1 Multiple Launch Rocket System (MLRS).
+‏
+‏The first deliveries are expected to begin in 2027. The UK is purchasing the missile's 500 km-range variant, the first version of the PrSM (Increment 1).
+16:21
+1405/09/28
+
+
+
+
+src :@MilitarryWorld
+‏🔴معاون بنیاد بازی‌ها: عرضه GTA VI در ایران ممنوع است
+‏
+‏@MilitarryWorld | Parsa
+16:21
+1405/09/28
+
+
+
+
+src :@wfwitness
+[عکس]
+‏⚡️🇦🇺🇺🇸 Boeing Australia has completed construction of its new MQ-28 Ghost Bat production facility in Toowoomba, Queensland, with production expected to begin in early 2027.
+‏
+‏The 10,000 m² facility will feature robotic assembly, component manufacturing and aircraft testing. The program involves over 80 Australian suppliers and A$2.3 billion in government investment.
+‏
+‏The MQ-28 has successfully tested AIM-120 AMRAAM missiles and GBU-39 Small Diameter Bombs, alongside joint flights with the U.S. F-15EX Eagle II. 
+‏
+‏@wfwitness
+16:20
+1405/09/28
+
+
+
+
+src :@guard_warriors
+[عکس]
+‏✪ ناتو قصد دارد ظرف یک ماه، امکان استقرار ۳۰۰ هزار نظامی را در مرز روسیه فراهم کند و ظرف شش ماه، این تعداد را تا ۸۰۰ هزار نفر افزایش دهد. این اظهارات توسط والری گراسیموف مطرح شد.
+‏
+‏همچنین، رئیس ستاد کل ارتش روسیه اعلام کرد که متخصصان ناتو به طور مستقیم در برنامه‌ریزی حملات به اهداف در خاک روسیه مشارکت دارند، و اوکراین از غرب، کمک‌های مالی، تسلیحات و همچنین حمایت در زمینه جذب مزدوران دریافت می‌کند. در این شرایط، چشم‌انداز از سرگیری مذاکرات برای توافق‌های جدید در زمینه کنترل تسلیحات، بسیار کم است. گراسیموف این را اضافه کرد.
+‏
+‏دیروز، وزیر دفاع، آندری بِلُوسُف، اعلام کرد که کشورهای عضو ناتو برای یک جنگ تمام‌عیار آماده می‌شوند تا یک شکست استراتژیک را به روسیه در دهه ۲۰۳۰ وارد کنند.
+‏
+‏@Guard_Warriors | Mmd
+16:20
+1405/09/28
+
+
+
+
+src :@didarnews1
+‏🔴 اکسیوس به نقل از مقامات:
+‏
+‏🔹 هدف ترامپ از دیدار با آیزنکوت، آغاز تدوین یک نقشه راه مشترک برای خاورمیانه در ماه‌های آینده است
+‏
+‏🔹 موضوع ایران در اولویت شماره یک این ملاقات قرار دارد
+‏
+‏🔹 ترامپ همچنان در حال بررسی ازسرگیری عملیات نظامی گسترده علیه ایران در سال جدید میلادی است
+‏
+‏🔹 آیزنکوت خواهان راه‌حلی بلند مدت برای تهران است، نه دوره‌های مکرر درگیری؛ او گفته اگر ترامپ حملات گسترده را ضروری بداند، از آن‌ها حمایت خواهد کرد
+‏
+‏#دیدار_نیوز
+‏didarnews.ir
+‏@didarnews1| @didarnewsir
+16:19
+1405/09/28
+
+
+
+
 src :@mohem_mat
 ‏بیانیه مجلس خبرگان علیه اظهارات خاتمی
 ‏
@@ -624,19 +697,6 @@ src :@Shin_Persian
 
 
 
-src :@ClashReport
-[عکس]
-‏A U.S. Air Force sergeant who texted his father “we are killing KIDS” died by suicide weeks after coming home from the Iran War. 
-‏
-‏The death of Staff Sgt. Nigel Pajakowski, 24, is the first known case among returning airmen, according to The Intercept.
-‏
-‏READ MORE
-15:25
-1405/09/28
-
-
-
-
 src :@tabzlive
 [عکس]
 ‏🇮🇱🇵🇸🇦🇪⚡️ — Israel has approved the entry of more than 200 Egyptian workers and supervisors into Gaza to construct a UAE-funded temporary housing complex for displaced Palestinians in Rafah, dubbed “Emirates City,” Bloomberg reports.
@@ -752,19 +812,6 @@ src :@tabzlive
 ‏“AI is going too fast,” he wrote. “We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time.”
 ‏
 ‏He becomes the second senior Google engineer to resign in recent months over AI safety concerns.
-15:17
-1405/09/28
-
-
-
-
-src :@ClashReport
-[عکس]
-‏A Palestinian woman with terminal cancer has spent two months in Israeli custody, reportedly over headphones.
-‏
-‏Israel decided to free her, but she is still held.
-‏
-‏READ MORE
 15:17
 1405/09/28
 
@@ -1037,21 +1084,6 @@ src :@WAR_ROOM_NEWS
 ‏
 ‏
 ‏﻿🆔@WAR_ROOM_NEWS
-14:50
-1405/09/28
-
-
-
-
-src :@ClashReport
-[عکس]
-‏The researcher who led Google DeepMind’s effort to see inside AI models has quit, saying the technology is “going too fast.” 
-‏
-‏Neel Nanda does not believe his field is on track to solve AI safety in time.
-‏
-‏The industry should worry more about causing “some AI Chernobyl,” Nanda told The Guardian. 
-‏
-‏READ MORE
 14:50
 1405/09/28
 
@@ -3412,20 +3444,6 @@ src :@Farsi_Iranwire
 
 
 
-src :@MilitarryWorld
-[فایل]
-‏📲 اپلیکیشن اندروید سایت ریتزوبت 🔥
-‏
-‏🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 🤑
-‏#شرطبندی
-‏♦️ آموزش شارژ حساب با کریپتو
-‏♦️ آموزش شارژ حساب  ریالی در ریتزوبت
-10:18
-1405/09/28
-
-
-
-
 src :@Americana_ir
 [عکس]
 ‏🔻حمایت بی‌سابقه آمریکایی‌ها از نظام درمانی دولتی
@@ -4511,22 +4529,6 @@ src :@P_raetorio
 ‏
 ‏@P_raetorio
 22:04
-1405/09/27
-
-
-
-
-src :@didarnews1
-‏🔴ایلان ماسک:
-‏
-‏ تا ۴-۵ سال دیگر اصلا نیازی نیست درس پزشکی بخوانید
-‏
-‏تا ۵ سال دیگر ربات‌ها به کمک هوش مصنوعی، خیلی بهتر از پزشکان فعلی کارشان را انجام خواهند داد.
-‏
-‏#دیدار_نیوز
-‏didarnews.ir
-‏@didarnews1| @didarnewsir
-22:03
 1405/09/27
 
 
