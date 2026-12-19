@@ -1,6 +1,32 @@
 src :@Shin_Persian
 ‏Shin @hey_itsmyturn
 ‏
+‏00:01 local | 2031Z
+‏Missile launched from Ramkan, Qeshm, toward the Persian Gulf.
+‏Hormozgan Province, Iran
+‏
+‏[Delayed Post via FromIran · 120-second delay]
+‏https://fromiran.sh1n.org/incidents/vZNrk_ZztP-M8vJTmqbeCX-N
+‏
+‏ترجمه خودکار فارسی
+‏
+‏۰۰:۰۱ به وقت محلی | 2031Z (۰۰:۰۱ به وقت تهران)
+‏موشکی از رمکان، قشم، به سمت خلیج فارس شلیک شد.
+‏استان هرمزگان، ایران
+‏
+‏[پست با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
+‏https://fromiran.sh1n.org/incidents/vZNrk_ZztP-M8vJTmqbeCX-N
+‏
+‏𝕏  ·  @shin_persian
+00:06
+1405/09/29
+
+
+
+
+src :@Shin_Persian
+‏Shin @hey_itsmyturn
+‏
 ‏Missile launched toward oil tankers in the Larak area.
 ‏
 ‏23:59 local | 2029Z
@@ -26,8 +52,10 @@ src :@Shin_Persian
 
 
 
-src :@naya_foriraq
-‏إغلاق مداخل ومخارج شارع فلسطين من جهة النهضة وسط العاصمة بغداد
+src :@IranintlTV
+[عکس]
+‏نظر شما درباره حجاب اجباری چیست؟
+‏در نظرسنجی پوشش، کار و وضع اقتصادی زنان شرکت کنید و نتیجه را همان لحظه ببینید.
 00:01
 1405/09/29
 
@@ -560,17 +588,6 @@ src :@jangaavaran1390
 
 
 
-src :@naya_foriraq
-[عکس]
-‏🇮🇶🔻دعوة إلى جماهير المقاومة الإسلامية في محافظة المثنى.
-‏
-‏https://t.me/naya_foriraq
-23:14
-1405/09/28
-
-
-
-
 src :@IranintlTV
 [عکس]
 ‏پس از گزارش اولیه درباره محبوس شدن یک معدنکار در معدن زغال‌سنگ گمانه در شهرستان آزادشهر در استان گلستان در پی ریزش معدن، فرماندار این شهرستان اعلام کرد که پس از پایان عملیات آواربرداری معدن، این کارگر ۳۸ ساله از اهالی روستای رحیم آباد به علت شدت جراحات وارده جان خود را از دست داده بود.
@@ -935,6 +952,16 @@ src :@Shin_Persian
 
 
 
+src :@naya_foriraq
+‏🇮🇶🔻خروج عدد كبير من مناصري كتائب حزب الله من وسط منطقة السيدية بالعاصمة بغداد.
+‏
+‏https://t.me/naya_foriraq
+22:41
+1405/09/28
+
+
+
+
 src :@jangaavaran1390
 ‏یک یادی هم بکنیم از برخی از رسانه‌های داخلی که تا همین دو ماه پیش در پی اعتراضات فرانسه و برخی از کشورهای اروپایی،یک جوری صحبت می‌کردند که عنقریب،جمهوری فرانسه تبدیل به جمهوری اسلامی فرانسه خواهد شد
 22:41
@@ -961,6 +988,17 @@ src :@selena_updates
 src :@jangaavaran1390
 ‏طرفداران نتانیاهو و مخالفین ایزنکوت به مدت ۲ ساعت رئیس پارلمان اسرائیل را در خانه‌اش محاصره کرده بودند تا اینکه پلیس وارد عمل شد و وی را نجات داد 
 ‏تل آویو تقریباً هر شب شاهد اعتراض مخالفین ایزنکوت به تحریک نتانیاهو و دارودسته اش می‌باشد
+22:39
+1405/09/28
+
+
+
+
+src :@naya_foriraq
+[عکس]
+‏🇮🇶🔻الراية الصفراء ترفرف عاليا في سماء العاصمة للعراقية بغداد.
+‏
+‏https://t.me/naya_foriraq
 22:39
 1405/09/28
 
@@ -1848,34 +1886,6 @@ src :@IranintlTV
 
 
 
-src :@Shin_Persian
-‏Shin @hey_itsmyturn
-‏
-‏Explosion heard toward the sea from Jask.
-‏
-‏21:25 local | 1755Z
-‏Hormozgan Province, Iran
-‏
-‏[Delayed Post via FromIran · 120-second delay]
-‏https://fromiran.sh1n.org/incidents/NvxyvJzBNaudzbPBUZJj26yY
-‏
-‏ترجمه خودکار فارسی
-‏
-‏صدای انفجاری از سمت دریا در جاسک شنیده شد.
-‏
-‏۲۱:۲۵ به وقت محلی | 1755Z (۲۱:۲۵ به وقت تهران)
-‏استان هرمزگان، ایران
-‏
-‏[پست با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
-‏https://fromiran.sh1n.org/incidents/NvxyvJzBNaudzbPBUZJj26yY
-‏
-‏𝕏  ·  @shin_persian
-21:28
-1405/09/28
-
-
-
-
 src :@jangaavaran1390
 [عکس]
 ‏گوانتانامو؛ تکه‌ای از خاک کوبا که بیش از ۱۲۰ سال در اختیار آمریکاست!
@@ -1996,15 +2006,6 @@ src :@WAR_ROOM_NEWS
 ‏#محور_مقاومت
 ‏
 ‏@arabian_nights_101
-21:18
-1405/09/28
-
-
-
-
-src :@wfwitness
-[عکس]
-‏⚡️🇷🇸 New footage shows the moment of the explosion at the Prva Iskra explosives plant in Barič, Serbia.  @wfwitness  💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
 21:18
 1405/09/28
 
@@ -2256,15 +2257,6 @@ src :@Artemis_Force
 ‏نیرو دریایی ایالات متحده جدیدترین زیر دریایی هسته ای تهاجمی ( چند منظوره) ،کلاس ویرجینیا با نام USS Arkansas (SSN800) را تحویل گرفت
 ‏
 ‏@artemis_force
-21:04
-1405/09/28
-
-
-
-
-src :@wfwitness
-[عکس]
-‏⚡️🇮🇳 Reuters:⁠ The death toll from an underground coal mine explosion in Asansol, West Bengal, has risen to at least 50, with around eight workers still missing.  Rescue operations continue six days after the explosion, hampered by flooding and toxic gases…
 21:04
 1405/09/28
 
