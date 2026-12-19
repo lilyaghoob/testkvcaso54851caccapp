@@ -1,3 +1,16 @@
+src :@wfwitness
+[عکس]
+‏⚡️🇺🇦🇷🇺 New satellite imagery, taken by VantorTech, shows repair work underway on the damaged Kerch Bridge following reported Ukrainian missile and drone attacks. 
+‏
+‏A new installed section appears to be positioned near the road and railway and construction vehicles are also visible at the site, indicating ongoing repair activity.
+‏
+‏@wfwitness
+21:49
+1405/09/28
+
+
+
+
 src :@Farsi_Iranwire
 [عکس]
 ‏مرتضی پروین، هنرمند، نقاش و فعال مدنی آذربایجانی که روز چهارشنبه ۲۵ آذر به‌اجبار از زندان اوین به زندان تهران بزرگ منتقل شد، همچنان در اعتراض به نحوه انتقال و شرایط نگهداری خود در اعتصاب غذا به‌سر می‌برد.
@@ -946,15 +959,6 @@ src :@Shin_Persian
 
 
 
-src :@naya_foriraq
-[فایل]
-‏وما اعرفه عن العراقيين وعن فصائل المقاومة العراقية
-20:49
-1405/09/28
-
-
-
-
 src :@MilitarryWorld
 ‏🔴وزارت خزانه‌داری ایالات متحده تحریم‌های جدیدی را بر تجارت نفت و محصولات پتروشیمی ایران اعمال کرد.
 ‏
@@ -1605,23 +1609,6 @@ src :@defence_news
 
 
 
-src :@wfwitness
-[عکس]
-‏⚡️🇧🇩 Reuters:⁠ At least five people were killed and more than 60 injured in clashes between Bangladeshi security forces and supporters of ousted Prime Minister Sheikh Hasina.
-‏
-‏The unrest erupted in Gopalganj and Madaripur amid demonstrations supporting Hasina’s planned return from exile in India.
-‏
-‏Hasina faces a death sentence over the 2024 crackdown on anti-government protests that ended her 15-year rule.
-‏
-‏@wfwitness
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-19:40
-1405/09/28
-
-
-
-
 src :@Alibk3
 ‏سماع دوي انفجارات في قشم الإيرانية نتيجة إطلاق صواريخ جديدة نحو سفن مخالفة في مضيق هرمز.
 19:39
@@ -1767,34 +1754,6 @@ src :@OSINTWarfare
 ‏
 ‏The IRGC says it maintains intelligence surveillance across the entire maritime area it claims under Iranian sovereignty, warning that vessels accused of violating its regulations will face action regardless of their location, flag or military escort.
 19:32
-1405/09/28
-
-
-
-
-src :@Shin_Persian
-‏Shin @hey_itsmyturn
-‏
-‏Missile launched toward oil tankers from Larak.
-‏
-‏19:29 local | 1559Z
-‏Hormozgan Province, Iran
-‏
-‏[Delayed Post via FromIran · 120-second delay]
-‏https://fromiran.sh1n.org/incidents/1qewbpkzr-_-kFQcTEilYnXG
-‏
-‏ترجمه خودکار فارسی
-‏
-‏موشکی از لارک به سوی نفت‌کش‌ها شلیک شد.
-‏
-‏۱۹:۲۹ به وقت محلی | 1559Z (۱۹:۲۹ به وقت تهران)
-‏استان هرمزگان، ایران
-‏
-‏[پست با تأخیر از طریق FromIran · تأخیر ۱۲۰ ثانیه‌ای]
-‏https://fromiran.sh1n.org/incidents/1qewbpkzr-_-kFQcTEilYnXG
-‏
-‏𝕏  ·  @shin_persian
-19:31
 1405/09/28
 
 
@@ -4777,14 +4736,6 @@ src :@Navy_Iranian
 ‏
 ‏⚓️@Navy_Iranian|#zumwalt
 10:56
-1405/09/28
-
-
-
-
-src :@Alibk3
-‏إعلام العدو:   في أعقاب التحذير الاستخباراتي غير المعتاد، تشارك طائرات هليكوبتر وطائرات مسيّرة في عمليات بحث وتفتيش بالضفة الغربية
-10:55
 1405/09/28
 
 
