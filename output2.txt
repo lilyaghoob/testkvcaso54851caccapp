@@ -2870,17 +2870,6 @@ src :@Americana_ir
 
 
 
-src :@Alibk3
-[عکس]
-‏المتحدث باسم القوات المسلحة اليمنية، العميد يحيى سريع:
-‏
-‏تعلن القوات المسلحة أن ميناء جدة وجميع موانئ العدو السعودي في ساحل البحر الأحمر ستكون هدفا لقواتنا ردا على استهداف العدو السعودي ميناء رأس عيسى. ونحذر الموظفين والعاملين فيها والمتواجدين بالقرب منها بإخلائها فورا والابتعاد عنها وندعو جميع الشركات الملاحية لإخلاء سفنها من تلك الموانئ فورا.
-22:19
-1405/09/28
-
-
-
-
 src :@selena_updates
 [عکس]
 ‏The UN Security Council adopted Resolution 2844 on December 18, approving the gradual withdrawal of UNIFIL from Lebanon after nearly 5 decades of deployment. The French-drafted resolution passed with 13 votes in favor, none against, and abstentions from Russia and China. UNIFIL’s mandate will expire on December 31, 2026, with its withdrawal scheduled for completion by the end of 2027.
