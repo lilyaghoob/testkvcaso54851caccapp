@@ -1734,14 +1734,6 @@ src :@WAR_ROOM_NEWS
 
 
 
-src :@Alibk3
-‏السيارة المستهدفة جنوب العراق.
-00:03
-1405/10/01
-
-
-
-
 src :@tglobaleye
 [عکس]
 ‏#BREAKING | 🇺🇸 🤖 — Anthropic launched Claude Opus 5.6 (alongside Sonnet 5.6), keeping API pricing flat at $4 per million input tokens and $20 per million output tokens while adding major coding, vision, and safeguard updates.
@@ -6385,14 +6377,4 @@ src :@mwarmonitor
 ‏
 ‏@mwarmonitor
 05:04
-1405/09/30
-
-
-
-
-src :@warmonitors
-‏⚡#BREAKING Saudi Civil Defense: Alert issued in the Riyadh region to warn of danger
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-03:08
 1405/09/30
