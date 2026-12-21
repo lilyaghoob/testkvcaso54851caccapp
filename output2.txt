@@ -1,3 +1,36 @@
+src :@samueltarikh
+‏⭕️یک مقام آمریکایی به شبکه اسرائیلی «i24 News» گفت که نیروهای ایالات متحده مسئول حمله ترور انجام‌شده در عراق در اوایل امروز بوده‌اند.
+22:47
+1405/09/30
+
+
+
+
+src :@Alibk3
+[عکس]
+‏السيارة المستهدفة جنوب العراق.
+22:46
+1405/09/30
+
+
+
+
+src :@Artemis_Force
+‏استونی برنامه توسعه نیروهای مسلح خود را تا سال 2035 بازنگری کرد.  وزارت دفاع استونی، ، نسخه به‌روز شده بخش نظامی برنامه توسعه دفاع ملی برای سال‌های 2026 تا 2035 را ارائه کرد که شامل اختصاص حدود 27 میلیارد یورو به مقاصد نظامی است.  حجم سالانه هزینه‌های دفاعی…
+22:45
+1405/09/30
+
+
+
+
+src :@samueltarikh
+‏⭕️کنسول‌عامل ایران در بصره تأیید کرد که سه تبعه ایرانی، احتمالاً از نیروهای قدس سپاه پاسداران انقلاب اسلامی، بر اثر جراحات ناشی از انفجار خودرو در منطقه البثا که امروز عصر رخ داد،کشته شدند
+22:45
+1405/09/30
+
+
+
+
 src :@MilitarryWorld
 ‏🔴خبرگزاری بین المللی وابسته به سپاه : به زودی پاسخ ایران به عملیات ترور آمریکا در عراق،آغاز خواهد شد.
 ‏
@@ -870,6 +903,13 @@ src :@VahidOnline
 ‏
 ‏شبکه آی۲۴نیوز دوشنبه ۳۰ آذر به نقل از یک مقام آمریکایی گزارش داد آمریکا عامل انفجاری در عراق بود که در آن چهار نفر، از جمله دو ایرانی، کشته شدند.
 ‏VahidOnLive
+‏سرکنسول جمهوری اسلامی در بصره: سه ایرانی در پی انفجار خودرو در جنوب عراق کشته شدند
+‏
+‏الجزیره دوشنبه ۳۰ آذر به نقل از سرکنسول جمهوری اسلامی در بصره گزارش داد سه ایرانی بر اثر جراحات ناشی از انفجار یک خودرو در منطقه بطحاء در استان ذی‌قار در جنوب عراق کشته شدند.
+‏
+‏پیش‌تر یکی از فرماندهان کتائب حزب‌الله عراق گفته بود دو نفر از چهار کشته حمله به خودرو در جاده بغداد به بصره ایرانی بودند.
+‏ اما مدیر دفتر شبکه المیادین در بغداد شمار ایرانیان کشته‌شده را سه نفر اعلام کرده بود.
+‏@VahidOnLive
 ‏
 ‏📡 @VahidOnline
 21:24
@@ -1797,15 +1837,6 @@ src :@MilitarryWorld
 
 
 
-src :@Alibk3
-[عکس]
-‏السيادة التي تريدها لنا أميركا في كل بلدٍ من بلدان العالم الإسلامي.
-20:14
-1405/09/30
-
-
-
-
 src :@wfwitness
 ‏⚡️🇮🇶🇮🇷 Nasiriyah News Network: The strike has allegedly killed a PMF Commander, Abu Saleh al‑Halfi, his Iraqi escort/bodyguard, and two Iranian nationals travelling with him.   The driver of the vehicle was injured and transferred to Nasiriyah Hospital.  @wfwitness…
 20:14
@@ -1877,14 +1908,6 @@ src :@selena_updates
 ‏The Knesset approved the legislation on May 11, 2026, with 93 votes in favor and none opposed, authorizing the tribunal to impose the death penalty. In June, the previous government allocated over NIS 1 billion to fund the proceedings and supporting infrastructure, with total costs potentially reaching NIS 2 billion.
 ‏
 ‏Trials will be organized according to massacre locations, including Be’eri, Nir Oz and the Nova music festival. The first indictments are expected in the first half of 2027, although the final number of defendants and commencement date remain undetermined.
-20:10
-1405/09/30
-
-
-
-
-src :@Alibk3
-‏الناجي الوحيد من استهداف السيارة على طريق بغداد – البصرة وضعيته حرجة.
 20:10
 1405/09/30
 
@@ -2011,14 +2034,6 @@ src :@tabzlive
 ‏
 ‏It is possible that IRGC-aligned militias in Iraq and perhaps also Iran will retaliate for this attack, which occurs within an already highly tense environment between the U.S.-backed Iraqi government and the resistance factions in the country.
 20:03
-1405/09/30
-
-
-
-
-src :@Alibk3
-‏مصادر عراقية:  4 شهداء بينهم 3 إيرانيين في انفجار سيارة على طريق بغداد البصرة الدولي جنوب العراق
-20:02
 1405/09/30
 
 
@@ -5517,36 +5532,6 @@ src :@didarnews1
 
 
 
-src :@Artemis_Force
-[عکس]
-‏قرارداد مربوط به سامانه‌های توپخانه‌ای برای فریگیت های سوئدی از پروژه FDI
-‏
-‏شرکت BAE Systems BOFORS اعلام کرده که قراردادی را از شرکت کشتی‌سازی فرانسوی Naval Group برای تأمین هشت توپ دریایی برای چهار ناوچه/فریگیت در حال ساخت از کلاس لولئو نیروی دریایی سوئد، دریافت کرده است
-‏
-‏بر اساس این قرارداد، موارد زیر تأمین خواهند شد:
-‏
-‏چهار توپ 57 میلی‌متری Bofors 57 Mk3
-‏
-‏چهار توپ 40 میلی‌متری Bofors 40 Mk4
-‏
-‏ساخت اولین ناو لولئو در تاریخ 1 اکتبر در کارخانه کشتی‌سازی شهر لوریان آغاز شده و تحویل آن به مشتری در سال 2030 و تحویل سه ناو دیگر به نام‌های نورکوپینگ، ترلبورگ و هالمستاد، در سال‌های 2032 تا 2034 برنامه‌ریزی شده است.
-‏
-‏تجهیزات و سیستم‌های تسلیحاتی این ناوهای شامل موارد زیر نیز خواهند بود:
-‏
-‏ موشک‌های پدافندی Aster 30 و CAMM-ER
-‏موشک‌های ضدکشتی RBS15
-‏اژدر های سبک Torped 47؛ ماژول‌های رزمی کنترل از راه دور Trackfire
-‏رادار Sea Giraffe 1X.
-‏
-‏علاوه بر این، در ماه نوامبر، شرکت سوئدی Saab قراردادی را برای تأمین تجهیزات تسلیحاتی و الکترونیکی برای این فریگیت ها به ارزش تقریبی 2 میلیارد کرون سوئد، دریافت کرد.
-‏
-‏@artemis_force
-10:02
-1405/09/30
-
-
-
-
 src :@cataphract1
 [عکس]
 ‏⚜️ یک فروند جنگنده AV-8B Harrier II+ که در عملیات نجات جسیکا لینچ نقش داشت، به موزه هوانوردی کنتاکی پیوست 
@@ -6154,12 +6139,4 @@ src :@Mena_Live
 ‏
 ‏@Mena_Live
 22:52
-1405/09/29
-
-
-
-
-src :@Navy_Iranian
-‏Iranian Naval Force pinned a photo
-22:46
 1405/09/29
