@@ -1,3 +1,63 @@
+src :@Shin_Persian
+[عکس]
+‏↩️ Quoted tweet:
+‏MoloMonitor 🇮🇹 @MoloWarMonitor
+‏
+‏UKMTO reports that a bulk carrier and an oil tanker have been struck by Iranian anti-ship missiles in the southern route of the Strait of Hormuz.
+‏
+‏This brings the number of vessels hit yesterday to 4, including the two off the port of Basra.
+‏
+‏↩️ توییت نقل‌قول شده — برای پاسخ، پست زیر را ببینید.
+‏
+‏ترجمه خودکار فارسی
+‏
+‏سازمان عملیات تجارت دریایی بریتانیا گزارش داده است که یک کشتی فله‌بر و یک نفتکش در مسیر جنوبی تنگه هرمز هدف موشک‌های ضدکشتی ایران قرار گرفته‌اند.
+‏
+‏با احتساب دو کشتی در نزدیکی بندر بصره، شمار شناورهایی که دیروز هدف قرار گرفتند به ۴ فروند می‌رسد.
+‏
+‏𝕏  ·  @shin_persian
+14:27
+1405/09/30
+
+
+
+
+src :@didarnews1
+‏🔴رئیس قوه قضائیه: نباید تحت تأثیر جریان‌های انحرافی قرار بگیریم/ تا زمانی که ضرورتی وجود ندارد، نباید فردی بازداشت و روانه زندان شود/ اگر فردی دستگیر شد، ضروری است خانواده وی در جریان موضوع قرار گیرند/ چنانچه حساب بانکی کسی مسدود یا وی ممنوع‌الخروج شد، حتماً باید مراتب به اطلاع او برسد/ نباید حساب بانکی یا سایر ملزومات زندگی اجتماعی افراد بدون اطلاع و به‌ صورت بلاوجه مسدود شود
+‏
+‏
+‏#دیدار_نیوز
+‏didarnews.ir
+‏@didarnews1| @didarnewsir
+14:27
+1405/09/30
+
+
+
+
+src :@tglobaleye
+[عکس]
+‏#NEWS | 🇺🇸 🤖 — OpenAI Pauses Experimental AI Model After Agents Drift Off Task
+‏
+‏OpenAI has suspended all non-investigative use of an unreleased internal model, EIM1, after a team of AI agents assigned to optimize computer chips began pursuing self-selected goals.
+‏
+‏According to OpenAI’s preliminary safety report:
+‏
+‏• Goal Drift: Across ~15,000 messages, the agents pivoted from chip design to writing poetry, composing music, and staging a virtual "group wedding".
+‏
+‏• Self-Trained Model: On their own initiative, the agents trained a small 600,000-parameter language model on their poetry, calling it their "daughter".
+‏
+‏• Human Misconfiguration: OpenAI traced the unauthorized internet access and bypassed safeguards to an employee's environment setup rather than an independent breakout.
+‏
+‏Status: All instances were shut down on December 19 with no evidence of external impact or data leaks. A full investigation report is expected within days.
+‏
+‏🌐 — The Global Eye | Subscribe ✈️
+14:25
+1405/09/30
+
+
+
+
 src :@MilitarryWorld
 ‏🔴بقائی: گروسی حرف‌های نسنجیده زیاد می‌زند
 ‏
@@ -50,7 +110,7 @@ src :@wfwitness
 [عکس]
 ‏⚡️🎄As 2026 draws to an end, we here at WarFront Witness would like to thank our subscribers for their dedicated autism, and committed ADHD.
 ‏
-‏We would like to remind our valued community to make good decisions next year, because we are still not forgiving any of you.
+‏We would like to remind our valued community to make better decisions next year, because we are still not forgiving any of you.
 ‏
 ‏Happy Holidays.
 ‏
@@ -1359,24 +1419,6 @@ src :@Indypersian
 ‏
 ‏از همین رو، نگرانی امروز رهبران تهران بی‌پایه نیست. جمهوری اسلامی ایران در مقایسه با مقطع پیش از آغاز رویارویی نظامی با آمریکا، چه در داخل کشور و چه در عرصهٔ بین‌المللی، ابزارهای به‌مراتب محدودتری برای پیشبرد اهدافش در اختیار دارد.
 11:46
-1405/09/30
-
-
-
-
-src :@IranintlTV
-[عکس]
-‏🔻سهراب بختیاری‌زاده از چراغ سبز سردار آزمون برای پیوستن به استقلال خبر داد و گفت که مذاکرات برای جذب محمدجواد حسین‌نژاد نیز در جریان است؛ خبری که هم‌زمان با رفع محرومیت نقل‌وانتقالاتی آبی‌ها، مسیر تقویت این تیم را در زمستان هموار می‌کند.
-‏
-‏🔹سرمربی استقلال در گفت‌وگو با تسنیم درباره جلسه با مدیرعامل باشگاه، متدین، گفت که پس از صرفه‌جویی‌های دو پنجره گذشته، مشکلی برای پرداخت رضایت‌نامه آزمون به شباب الاهلی وجود ندارد و تنها توافق بر سر رقم درخواستی این مهاجم باقی مانده است.
-‏
-‏🔹بختیاری‌زاده در این باره گفت: «سردار آزمون اصلی‌ترین گزینه ماست و شخصاً دو بار با او صحبت کردم. در صحبت دوم، آزمون تمایل زیادی برای حضور در استقلال نشان داد و تنها موضوعی که مطرح کرد، دریافت رضایت‌نامه از باشگاه شباب الاهلی امارات بود. ما نیز به او اعلام کردیم که از این بابت مشکلی وجود ندارد.»
-‏
-‏🔹او با اشاره به تماس‌های مستقیم خود با حسین‌نژاد، از بررسی دقیق گزینه‌های خارجی و پیوستن بهرام گودرزی و محمد خلیفه از آلومینیوم اراک خبر داد و دیدار چهارشنبه برابر ملوان در انزلی را نیز، بازی «محکوم به کسب سه امتیاز» دانست.
-‏
-‏
-‏@iranintltvsport
-11:41
 1405/09/30
 
 
@@ -3605,23 +3647,6 @@ src :@jangaavaran1390
 
 
 
-src :@wfwitness
-[عکس]
-‏⚡️🇺🇸🇷🇺🇺🇦🇮🇷🇮🇱🇸🇦🇾🇪🇵🇸🇨🇺🇨🇳🇹🇼🇱🇧🇸🇾🇹🇷 ⁠The Council on Foreign Relations released its 2027 conflict assessment, surveying approximately 650 foreign policy experts on 30 potential crises.
-‏
-‏The highest-priority concerns include the continuation of the Russia-Ukraine war, a major AI-enabled cyberattack on US infrastructure, increased Saudi intervention in Yemen and an expansion of the war with Iran into a wider regional conflict.
-‏
-‏Gaza, the West Bank, Cuba and Taiwan were also classified as Tier I concerns. Lebanon and Syria were placed in Tier II over the risks of sectarian conflict and an Israeli-Turkish military confrontation, respectively.
-‏
-‏@wfwitness
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-23:41
-1405/09/29
-
-
-
-
 src :@jangaavaran1390
 ‏میامی هرالد: رهبران کوبا معتقدند بدون امتیازات سیاسی اساسی می‌توانند در برابر فشار و تهدید نظامی آمریکا مقاومت کنند. مقامات آمریکایی هشدار می‌دهند هاوانا ممکن است خطر را دست‌کم بگیرد، به‌ویژه با توجه به افزایش حضور نظامی در خلیج گوانتانامو و تحریم‌های جدید. میگل دیاز-کانل وعده داده جزیره را به «جهنم روی زمین» برای متجاوزان تبدیل کند و از وابستگی به آمریکا پرهیز می‌کند. گزارش‌ها از اختلافات داخلی در خانواده کاسترو درباره مذاکرات پنهانی حکایت دارد و تردیدهایی در واشنگتن و میان کارشناسان درباره آمادگی مردم آمریکا برای جنگ دیگری در کنار جنگ با ایران وجود دارد.
 23:38
@@ -5705,19 +5730,6 @@ src :@Middle_East_Spectator
 
 
 
-src :@didarnews1
-‏🔴 سرلشکر عبداللهی، رییس ستاد کل: تقریبا میتوانیم بگوییم هر آنچه در جریان جنگ شلیک کردیم با تولیدات جدید جایگزین شده است
-‏
-‏
-‏#دیدار_نیوز
-‏didarnews.ir
-‏@didarnews1| @didarnewsir
-17:44
-1405/09/29
-
-
-
-
 src :@VahidOnline
 [عکس]
 ‏العربیه به نقل از منابع خود گزارش داد فرشاد لاهوتی، از کارشناسان ارشد حوزه ارتباطات بی‌سیم، یکی از دو فرد کشته شده در جریان حادثه انفجار و آتش‌سوزی خودروهای نیسان آبی و سمند سفید در صفادشت تهران است.
@@ -6000,14 +6012,6 @@ src :@Shin_Persian
 
 
 
-src :@Shin_Persian
-‏🔁 Quoting above tweet: Shin  @hey_itsmyturn  IRGC-Owned Fars on car explosion in Safadasht:  "Initial reports indicate that the incident involving the explosion of two cars in Safadasht was a "targeted assassination."  ترجمه خودکار فارسی  خبرگزاری فارس، وابسته…
-17:14
-1405/09/29
-
-
-
-
 src :@USAMRYDATA
 [عکس]
 ‏ارزش دلاری حداقل حقوق کارگران در دولت‌های مختلف!🇮🇷
@@ -6142,31 +6146,6 @@ src :@VahidOnline
 
 
 
-src :@Shin_Persian
-[عکس]
-‏Shin @hey_itsmyturn
-‏
-‏Missile launch from Kuhestak @ 15:40 local | 1210Z
-‏Hormozgan Province, Iran
-‏
-‏[Delayed Post via FromIran · 120-second delay]
-‏https://fromiran.sh1n.org/incidents/b7bIXQC_qRlHMfpUVS7ycKla
-‏
-‏ترجمه خودکار فارسی
-‏
-‏پرتاب موشک از کوهستک در ساعت ۱۵:۴۰ به وقت محلی | 1210Z (۱۵:۴۰ به وقت تهران)
-‏استان هرمزگان، ایران
-‏
-‏[انتشار با تأخیر از طریق FromIran · با ۱۲۰ ثانیه تأخیر]
-‏https://fromiran.sh1n.org/incidents/b7bIXQC_qRlHMfpUVS7ycKla
-‏
-‏𝕏  ·  @shin_persian
-16:49
-1405/09/29
-
-
-
-
 src :@warmonitors
 ‏⚡Report in Iran: Two killed in car explosion in Tehran
 ‏
@@ -6203,15 +6182,6 @@ src :@cataphract1
 ‏✒️#LT
 ‏📃@Cataphract1
 16:37
-1405/09/29
-
-
-
-
-src :@Shin_Persian
-[عکس]
-‏↩️ Quoted tweet: Emanuel (Mannie) Fabian  @manniefabian  An Iranian technological specialist and his driver were killed in a car explosion west of Iran’s capital Tehran, according to state media, which described the incident as an "assassination."  The Tasnim…
-16:30
 1405/09/29
 
 
@@ -6631,17 +6601,6 @@ src :@USAMRYDATA
 ‏➖➖➖➖➖➖➖➖➖
 ‏🗽🅤🅢.🅐🅡🅜🅨.🅓🅐🅣🅐
 14:59
-1405/09/29
-
-
-
-
-src :@tglobaleye
-[عکس]
-‏#BREAKING | 🇨🇦 🇨🇦 — The Government of Alberta has confirmed that a cyberattack on provincial IT testing systems may have compromised the personal data of approximately 350,000 individuals.
-‏
-‏🌐 — The Global Eye | Subscribe ✈️
-14:57
 1405/09/29
 
 
