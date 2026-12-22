@@ -1,3 +1,21 @@
+src :@WAR_ROOM_NEWS
+‏گزارش‌های اولیه از شنیده شدن صدای انفجار در نزدیکی جزیره بوبیان کویت حکایت دارد
+19:38
+1405/10/01
+
+
+
+
+src :@wfwitness
+‏⚡️🇮🇷🇺🇸 Initial reports of explosions heard near Bubiyan Island, Kuwait.
+‏
+‏@wfwitness
+19:37
+1405/10/01
+
+
+
+
 src :@MilitarryWorld
 ‏🔴 العربی الجدید: ترور جنوب عراق با موشک‌های هوشمند آمریکا انجام شد
 ‏
@@ -56,7 +74,7 @@ src :@Farsi_Iranwire
 
 src :@WAR_ROOM_NEWS
 [عکس]
-‏کنایه وزیر خزانه‌داری آمریکا به جمهوری اسلامی؛ به‌زودی هر روز تعطیل خواهد بود
+‏کنایه وزیر خزانه‌داری آمریکا به جمهوری اسلامی
 ‏
 ‏بسنت: تعطیلات بر رژیم ایران مبارک؛ رژیمی که به‌جای اعتراف به اینکه دیگر هیچ راه چاره‌ای برایش باقی نمانده، بار دیگر تعطیلی به بهانه صرفه‌جویی در مصرف سوخت اعلام کرده است.»
 ‏
@@ -1529,15 +1547,6 @@ src :@mohem_mat
 ‏
 ‏@mohem_mat
 17:45
-1405/10/01
-
-
-
-
-src :@wfwitness
-[عکس]
-‏⚡️🇮🇷🇮🇶🇺🇸 Iranian MoFA has condemned what it describes as “terrorist attack by US-backed perpetrators” in the Baghdad suburb of Basmaya, in Iraq’s Dhi Qar province, which killed three Iranian nationals and one Iraqi citizen.  Tehran accused the attackers of…
-17:39
 1405/10/01
 
 
@@ -3758,19 +3767,6 @@ src :@guard_warriors
 
 
 
-src :@defence_news
-[عکس]
-‏کشور اسلواکی در قراردادی به ارزش 69 میلیون و 800 هزار یورو با کمپانی Roketsan ترکیه تعداد 40 پرتاب گر موشک های دوش پرتاب ضد هوایی سری Sungur  ساخت این شرکت را خریداری کرده است. این موشک ها در خدمت ارتش اسلواکی جایگزین موشک های ایگلا خواهد شد.
-‏
-‏#شانه_های_آتشین 
-‏
-‏🇮🇷📝 @defence_news 📝🇮🇷
-11:48
-1405/10/01
-
-
-
-
 src :@bricsnews
 ‏JUST IN: 🇮🇷 Iran pledges retaliation after drone strike kills 3 Iranians in Iraq.
 ‏
@@ -3849,17 +3845,6 @@ src :@GeoPWatch
 
 src :@GeoPWatch
 ‏🇺🇸❌🇨🇳💻 - US Congress unanimously pass sweeping legislations aimed at curbing China's AI build out.  Among the bills passed by Congress is the Match Act, which seeks to further restrict the sales of semiconductor making equipment to China, including by suppliers…
-11:27
-1405/10/01
-
-
-
-
-src :@WAR_ROOM_NEWS
-[عکس]
-‏گزارش با تاخیر سازمان تجارت دریایی بریتانیا از  حمله به یک کشتی در نزدیکی سواحل جیزان، در کشور عربستان سعودی حکایت دارد
-‏
-‏🆔@WAR_ROOM_NEWS
 11:27
 1405/10/01
 
@@ -6396,20 +6381,4 @@ src :@Exciton_missile_program
 ‏
 ‏@Exciton_missile_program 🚀
 19:42
-1405/09/30
-
-
-
-
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‏ ‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏بی‌خبری از وضعیت عیسی موسوی که توسط "ساس" ربوده شده است
-‏ 
-‏بنا بر اطلاعات دریافتی از منابع مطلع، عیسی موسوی، معروف به مسیحا، ساعت ۱۱ شب چهارم آذرماه ۱۴۰۵، برابر با ۲۵ نوامبر ۲۰۲۶، توسط افراد سازمان اطلاعات سپاه (ساس) استان مازندران ربوده شد.
-‏ 
-‏اکنون با گذشت ۲۶ روز،و همچنان محل نگهداری او نامعلوم است. گزارش‌های دریافتی حاکی از شکنجه، فشار شدید روانی و تهدید خانواده او توسط نهادهای امنیتی است.
-‏ 
-‏بی‌خبری از سرنوشت عیسی موسوی و گزارش‌های مربوط به شکنجه او، نگرانی‌های جدی درباره سلامت و امنیت جانی وی ایجاد کرده. وضعیت او می‌تواند مصداق ناپدیدسازی قهری باشد و نیازمند پیگیری فوری رسانه‌ها و نهادهای بین‌المللی حقوق بشر است.
-19:38
 1405/09/30
