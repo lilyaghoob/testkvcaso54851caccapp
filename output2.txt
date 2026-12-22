@@ -1,13 +1,27 @@
 src :@wfwitness
 [عکس]
-‏⚡🇺🇸🇨🇺 NYT: the U.S. is ramping up planning for possible military or covert strikes in Cuba, potentially including attacks on the island's drone fleet, as surveillance flights near the island increase and the Pentagon sends hundreds of Marines and Special Operations forces to Guantánamo Bay for a monthlong exercise that could include a raid rehearsal meant to rattle Cuban officials.
-‏
-‏U.S President Trump has not made a final decision, saying the U.S. "wouldn't take it lightly" if it saw Cuba building weapons or drones, while a repeat of the January raid that captured Maduro, this time targeting Raúl Castro or his family, is considered less likely for now.
-‏
-‏Cuban defense officials said the country has reinforced defense zones, readied reservists and militia members, and increased firing drills, with Cuba President Miguel Díaz-Canel warning that any invader would face "a living hell on earth."
+‏⚡🇾🇪🇾🇪🇺🇸 The Houthis marked the second anniversary of the alleged attack on the USS Harry S. Truman and several of its destroyers with 8 cruise missiles and 17 drones on December 22, 2024, claiming it foiled a U.S. attack on Yemen, downed an F-18, and forced the carrier to withdraw from Yemeni waters.
 ‏
 ‏@wfwitness
-23:16
+23:21
+1405/10/01
+
+
+
+
+src :@rnintel
+‏Two new layers. One very familiar country. 🇮🇱
+‏
+‏minimap.technology
+23:19
+1405/10/01
+
+
+
+
+src :@jangaavaran1390
+‏به گزارش نیویورک تایمز، مقامات ارشد آمریکایی اعلام کردند که دولت ترامپ، آمادگی خود را برای حملات نظامی یا عملیات‌های مخفی در کوبا افزایش داده است. در هفته‌های اخیر، آمریکا پروازهای نظارتی خود را در نزدیکی این جزیره افزایش داده است و انتظار می‌رود که در روزهای آینده، پنتاگون صدها سرباز تفنگدار دریایی و نیروهای ویژه را به پایگاه آمریکایی گوآنتانامو اعزام کند، به عنوان بخشی از یک تمرین نظامی که ممکن است شبیه‌سازی یک حمله به خاک کوبا باشد. از جمله اهداف احتمالی این حملات، سامانه‌های پدافند هوایی، تجهیزات نظامی و پهپادهایی هستند که به گزارش‌ها، کوبا از روسیه و ایران خریداری کرده است. در حال حاضر، احتمال اجرای عملیاتی برای دستگیری رهبر سابق کوبا، رائول کاسترو، یا اعضای خانواده‌اش، مشابه عملیاتی که برای دستگیری نیکلاس مادورو، رئیس‌جمهور ونزوئلا، در ژانویه انجام شد، کمتر به نظر می‌رسد. ترامپ هنوز تصمیمی نهایی در مورد یک عملیات نظامی اتخاذ نکرده است.
+23:19
 1405/10/01
 
 
@@ -3248,18 +3262,6 @@ src :@VahidOnline
 
 
 
-src :@jangaavaran1390
-[عکس]
-‏#مقاله امروز سایت جنگاوران در مورد سامانه جنگ الکترونیکی است که بسیار از موشک‌های ضد کشتی شلیک شده طرف ناوشکن‌های آمریکایی را منحرف می‌کند و اصلی‌ترین سیستم جنگ الکتریک شناورهای آمریکایی است 
-‏به لینک زیر رجوع کنید 
-‏
-‏https://jangaavaran.ir/an-slq-32
-18:39
-1405/10/01
-
-
-
-
 src :@Indypersian
 ‏⭕️ساخت آریامهر در ۱۷ ماه، بازسازی آزادی در شش سال؛ شهرآورد باز هم خارج از تهران
 ‏
@@ -6147,14 +6149,6 @@ src :@cataphract1
 
 
 
-src :@rnintel
-‏🇮🇷🇰🇼⚡- Kuwait confirms an Iranian missile and drone attack on the country.
-02:23
-1405/10/01
-
-
-
-
 src :@Middle_East_Spectator
 [عکس]
 ‏🇺🇸❌🇮🇶 — Kata'ib Hezbollah announces four of its fighters were assassinated  by the U.S. assassination strike against their car: - Abu Al-Mujtaba - Mojtaba Azimi - Yousef Pourseh - Mustafa Siraj  These are not publicly known figures, and are unlikely to be…
@@ -6489,14 +6483,4 @@ src :@rus_cosmos
 src :@Mena_Live
 ‏Israeli Prime Minister’s office: “We are ready to study opportunities with Syria, but we are far from discussing a withdrawal.”/Maariv  @Mena_Live
 23:23
-1405/09/30
-
-
-
-
-src :@Mena_Live
-‏Israeli Prime Minister’s office: “We are ready to study opportunities with Syria, but we are far from discussing a withdrawal.”/Maariv
-‏
-‏@Mena_Live
-23:18
 1405/09/30
