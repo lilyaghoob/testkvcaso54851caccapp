@@ -1,3 +1,41 @@
+src :@ManotoTV
+[عکس]
+‏در آذر ۱۴۰۵، دست‌کم ۳۲ کارگر در ایران بر اثر حوادث ناشی از نبود ایمنی در محل کار جان باختند. خبرگزاری هرانا در همان ماه مصدومیت ۶۴ کارگر را هم ثبت کرد.
+‏
+‏در دو حادثه کار در اهواز و مشهد، یک کارگر جان باخت و دو کارگر مصدوم شدند. یکی از مصدومان ۱۵ سال داشت.
+‏
+‏این آمار تنها مواردی را در بر می‌گیرد که هرانا در گزارش ماهانه خود ثبت کرده است.
+19:54
+1405/10/01
+
+
+
+
+src :@intelslava
+‏🇺🇦⚡️ Zelensky appoints Andrii Yanevskyi as ambassador to the UK, replacing former army chief Valerii Zaluzhnyi, who has resigned from the post.
+‏
+‏Zelensky says he was surprised Zaluzhnyi did not inform him personally of his decision, as speculation grows over the former commander’s potential political ambitions.
+‏
+‏@IntelSlava
+19:54
+1405/10/01
+
+
+
+
+src :@ManotoTV
+[عکس]
+‏از اول دی‌ماه ۱۴۰۵، پذیرش و واگذاری چک‌های رمزدار در سامانه «چکاوک» متوقف شده است. بر اساس اعلام بانک مرکزی، دارندگان این چک‌ها برای دریافت وجه باید به شعبه مقصد درج‌شده روی چک مراجعه و فرم‌های مربوط را تکمیل کنند.
+‏
+‏این تغییر به معنای بی‌اعتبار شدن چک‌های رمزدار قبلی نیست، بلکه شیوه وصول آنها تغییر کرده است.
+‏
+‏بانک مرکزی پیش‌تر صدور چک رمزدار جدید را از هفتم مهرماه ممنوع کرده و چک تضمین‌شده را جایگزین آن کرده بود.
+19:54
+1405/10/01
+
+
+
+
 src :@MilitarryWorld
 [عکس]
 ‏🔴مجری به وقت ایران شبکه خبر:
@@ -1400,23 +1438,6 @@ src :@intelslava
 
 
 
-src :@wfwitness
-[عکس]
-‏⚡️🇳🇬🇳🇪 Reuters:⁠ Nigerian President Bola Tinubu has ordered the immediate closure of several border crossings with Niger following an influx of expelled Mahamid Arab refugees.
-‏
-‏More than 20,000 people have been registered across Nigeria’s Yobe and Borno states, up from 13,000 last week. Authorities have established a special security task force amid concerns that armed groups could exploit the situation.
-‏
-‏Nigeria is engaging Niger, Chad, the United Nations and the African Union to seek a diplomatic resolution, while Human Rights Watch has called for an immediate halt to the expulsions.
-‏
-‏@wfwitness
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-18:02
-1405/10/01
-
-
-
-
 src :@Artemis_Force
 [عکس]
 ‏ژاپن در حال نهایی کردن توسعه موشک مدرنیزه شده Type 12 است.
@@ -1883,21 +1904,6 @@ src :@Indypersian
 
 
 
-src :@intelslava
-[عکس]
-‏🇺🇦⚡️ — Zaluzhny has filed a lawsuit against Pavel Durov over publications in Telegram channels.
-‏
-‏The website of the Darnitsky District Court of Kiev reports that it is considering the lawsuit of the former Commander-in-Chief of the Armed Forces of Ukraine against the founder of the Telegram messenger for the protection of honor, dignity, and business reputation, in which Zaluzhny demands that information disseminated about him by several Ukrainian Telegram channels be recognized as unreliable, refuted, removed, and prohibited from publication.
-‏
-‏He also demands moral compensation from Durov, the amount of which is not stated.
-‏
-‏@IntelSlava
-17:16
-1405/10/01
-
-
-
-
 src :@MilitarryWorld
 ‏🔴 نتانیاهو: به نظر من، زمان رو به پایان است،
 ‏در واقع، بخش زیادی از زمان از دست رفته است و لحظه سرنوشت‌ساز نزدیک است،
@@ -2133,20 +2139,6 @@ src :@MilitarryWorld
 ‏
 ‏@MilitarryWorld | Parsa
 16:48
-1405/10/01
-
-
-
-
-src :@ManotoTV
-[عکس]
-‏دی آمد.
-‏یک سال پیش، در همین ماه، مردم ایران به خیابان آمدند و بسیاری از آن‌ها دیگر به خانه برنگشتند.
-‏این «دی» از نام‌های آن‌ها ساخته شده است.
-‏یادبود جاویدنامان ایران و روایت آنچه در دی‌ماه ۱۴۰۴ گذشت:
-‏dey1404.org
-‏#دی۱۴۰۴ #جاویدنامان
-16:46
 1405/10/01
 
 
@@ -6345,20 +6337,4 @@ src :@Parvazdaroj
 ‏
 ‏@PARVAZDAROJ
 19:59
-1405/09/30
-
-
-
-
-src :@guard_warriors
-‏✪ بنیامین نتانیاهو: شهروندان اسرائیل، قرار بود امروز حمله‌ای گسترده به ایران انجام داده باشیم.  این حمله ایران را بیش از پیش تضعیف می‌کرد، خسارات سنگینی به برنامه تولید سلاح‌های کشتار جمعی آن وارد می‌کرد و سقوط نظام را نزدیک‌تر می‌ساخت.  12 روز پیش، من به…
-19:56
-1405/09/30
-
-
-
-
-src :@RASTAKHIZ_PERSIAN
-‏🔶 دقایقی پیش در جاده البطحاء ناصريه به سمت بصره یک خودروی شاسی‌ بلند از نوع تاهو به رنگ مشکی، هدف حمله پهپادی قرار گرفت. این خودرو حامل ۴ نفر بوده است که یک نفر از سرنشینان جان سالم به در برده و سه نفر دیگر جان باخته اند.  🔹 خبرهایی از احتمال شهادت ۲ مقام…
-19:55
 1405/09/30
