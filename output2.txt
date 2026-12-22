@@ -1,5 +1,31 @@
 src :@Indypersian
 [عکس]
+‏.
+‏سازمان عملیات تجارت دریایی بریتانیا (UKMTO) روز سه‌شنبه اول دی از دریافت گزارشی «دیرهنگام» درباره هدف قرار گرفتن یک نفتکش در نزدیکی پایانه نفتی بصره در عراق خبر داد. این سازمان اعلام کرد که بر اساس این گزارش، یک «پرتابه ناشناس» ساعت ۰۹:۳۶ به وقت هماهنگ جهانی (UTC) به سمت راست این نفتکش اصابت کرده است. این سازمان تأکید کرد که تا لحظه انتشار گزارش، هیچ تلفاتی اعلام نشده و هیچ تأثیر زیست‌محیطی نیز به ثبت نرسیده است. سازمان عملیات تجارت دریایی بریتانیا ضمن اشاره به ادامه تحقیقات مقامات، به شناورها توصیه کرد که با احتیاط در این مسیر تردد کنند و هرگونه فعالیت مشکوک را به این مرکز اطلاع دهند.
+‏
+‏
+‏#بصره #عراق #نفتکش #پرتابه_ناشناس #ایندیپندنت_فارسی
+01:29
+1405/10/02
+
+
+
+
+src :@ClashReport
+[عکس]
+‏Iranian drones used to attack U.S. forces in the Middle East this year contained Nvidia chips, according to U.S. defense officials. 
+‏
+‏Iran acquired the technology through smuggling networks despite a U.S. ban on chip sales to Tehran since 1995, raising concerns over semiconductor export controls.
+‏
+‏Source: NYT
+01:28
+1405/10/02
+
+
+
+
+src :@Indypersian
+[عکس]
 ‏♦️سپاه پاسداران انقلاب اسلامی، سه‌شنبه‌شب اول دی‌ماه با صدور بیانیه‌ای اعلام کرد که هر چهار نفر کشته‌شده در حمله به یک خودرو در جنوب عراق از شهروندان «ایران اسلامی» بودند. سپاه پاسداران آمریکا را مسئول این حمله دانست و اعلام کرد که این افراد در حال بازگشت از زیارت کربلا بودند.
 ‏این نهاد با توصیف این حمله به‌عنوان «عملیات تروریستی» اعلام کرد: «بدون تردید آمریکای متجاوز پاسخی قاطع و سخت در چارچوب حق دفاع مشروع دریافت خواهد کرد.»
 ‏سپاه همچنین بر مسئولیت دولت عراق در پیگیری حقوقی، تعقیب و مجازات عاملان این حمله و ضرورت تأمین امنیت اتباع ایرانی در عراق تأکید کرد.
@@ -6516,66 +6542,4 @@ src :@Middle_East_Spectator
 src :@BellumActaNews
 ‏Bellum Acta - Intel, Urgent News and Archives ✝️ #FreeVenezuela pinned a photo
 01:32
-1405/10/01
-
-
-
-
-src :@RASTAKHIZ_PERSIAN
-‏🔶 کنسولگری ایران در بصره: سه تبعه ایرانی، ساعاتی پیش در جریان یک حمله در استان ذی قار جان خود را از دست دادند.  #خبر  @RASTAKHIZ_PERSIAN
-01:31
-1405/10/01
-
-
-
-
-src :@Middle_East_Spectator
-[عکس]
-‏—❗️🇺🇸/🇰🇼/🇮🇷 The attack on U.S. bases in Kuwait is still ongoing
-‏
-‏@Middle_East_Spectator
-01:30
-1405/10/01
-
-
-
-
-src :@BellumActaNews
-[عکس]
-‏❗️ If you're passionate about weapons, military operations and OSINT, and want to receive verified information, then the @OSINTWarfare channel is for you.
-‏
-‏⚡️ Footage showing military operations from conflicts around the world, from the Middle East through Africa to Russia and Ukraine.
-‏
-‏🪖 Information on military equipment, technology and the arms industry.
-‏
-‏✍️ Summaries of operations and attacks.
-‏
-‏You'll see all of this on the @OSINTWarfare channel.
-‏
-‏✅ Subscribe 📲
-‏https://t.me/OSINTWarfare
-01:29
-1405/10/01
-
-
-
-
-src :@Middle_East_Spectator
-[ویدئو]
-‏Don’t be mistaken, there will be a response to this miscalculation.
-01:28
-1405/10/01
-
-
-
-
-src :@BellumActaNews
-[عکس]
-‏🇮🇷❌🇰🇼 — Air raid sirens now sounding in Kuwait, amidst what is likely another Iranian drone or missile attack on U.S. bases and infrastructure in country.
-‏
-‏➖➖➖➖➖➖
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom
-‏➖➖➖➖➖➖
-‏⚔️ @BellumActaNews
-01:28
 1405/10/01
