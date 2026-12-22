@@ -448,18 +448,6 @@ src :@rnintel
 
 
 
-src :@intelslava
-‏🇩🇪🇱🇻⚡️ — Two citizens of Latvia have been arrested on suspicion of planning a terrorist attack, German police announced. The suspects were allegedly planning to set fire to an engineering company.
-‏
-‏So far, they have not disclosed any information about connections to Russia.
-‏
-‏@Intelslava
-16:22
-1405/10/01
-
-
-
-
 src :@rnintel
 ‏🇮🇶 - Earlier today two tankers were attacked with unidentified one-way drones in Khor Al-Zubair, Outside Port Limits, KAZ OPL.  SHT2: At around 1:55pm local time, a reduced or empty payload one-way drone struck the ship's funnel. SHT2 is registered in the…
 16:16
@@ -489,24 +477,6 @@ src :@wfwitness
 
 
 
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏هشدار درباره بحران معیشت میان قشرهای حقوق‌بگیر
-‏ 
-‏- در شرایطی که دولت از افزایش ۶۰ درصدی حقوق کارمندان و بازنشستگان دولت در سال آینده خبر داده، اما کارشناسان اقتصادی و فعالان صنفی این شیوه افزایش حقوق را متناسب با هزینه‌های سرسام‌آور زندگی و تورم فزاینده اقتصاد کشور ارزیابی نمی‌کنند.
-‏ 
-‏- رقم رسمی دستمزد چه در بخش کارمندان دولت و بازنشستگان و چه در بخش کارگری طی سال‌های گذشته همواره کمتر از نرخ تورم بوده و این روند سبب شده به اصطلاح عقب‌ماندگی دستمزد ایجاد شود. سال‌ها عقب‌ماندن دستمزد فاصله میان هزینه زندگی و دستمزدها را هر ساله عمیق‌تر کرده است.
-‏ 
-‏- محاسبات مستقل سبد معیشت بر پایه داده‌های مرکز آمار و سبد انستیتو تغذیه نشان می‌دهد که هزینه حداقلی زندگی یک خانوار کارگری ۳/۳ نفره که در اسفندماه ۴۲ میلیون و ۹۰۰ هزار تومان بود، تا پایان تیرماه ۱۴۰۵ با جهشی ۱۱۱ درصدی به ۹۰ میلیون و ۵۸۲ هزار تومان رسید و تا پایان سال از مرز ۱۰۰ میلیون تومان عبور می‌کند.
-‏ 
-‏https://kayhan.london/2026/12/22/415158/
-16:13
-1405/10/01
-
-
-
-
 src :@Indypersian
 [عکس]
 ‏♦️نایجل فاراژ، رهبر حزب راست‌گرای «اصلاح بریتانیا» روز دوشنبه ۳۰ آذرماه با انتشار پیامی در اکس و با انتقاد شدید از سیاست‌های مهاجراتی دو حزب «کارگر» و «محافظه‌کار»، وعده داد که در صورت به قدرت رسیدن، فهرست قرمز صدور روادید برای کشورهایی با بالاترین نرخ جرایم، تشکیل خواهد داد و اتباع ایران و افغانستان هم در این فهرست خواهند بود.
@@ -522,44 +492,12 @@ src :@Indypersian
 
 
 
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏خبرهای ضدونقیض درباره ارائه لایحه بودجه ۱۴۰۶ به مجلس شورای اسلامی
-‏ 
-‏رسانه‌های داخلی روز سه‌شنبه اول دی‌ماه ۱۴۰۵ به نقل از سازمان برنامه و بودجه خبر دادند لایحه بودجه ۱۴۰۶ با امضای مسعود پزشکیان و «در موعد مقرر قانونی و بدون هیچ‌گونه تأخیر» تقدیم مجلس شورای اسلامی شد.
-‏ 
-‏بر اساس این خبر بررسی لایحه بودجه سال ۱۴۰۶ کل کشور از هفته آینده و هم‌زمان با شروع به کار مجلس شورای اسلامی آغاز خواهد شد.
-‏ 
-‏این در حالیست که روز سه‌شنبه اول دی‌ماه با مصوبه هیئت وزیران و به علت بحران کمبود انرژی تعطیل رسمی بوده است.
-‏ 
-‏علیرضا سلیمی، عضو هیئت رئیسه مجلس شورای اسلامی، نیز اعلام کرده لایحه بودجه سال آینده به مجلس ارائه نشده است. او افزوده است: «بودجه باید به صورت رسمی و در جلسه رسمی مجلس تحویل داده شود. ارسال غیررسمی بودجه به منزله اعلام وصول بودجه در مجلس نیست.»
-16:10
-1405/10/01
-
-
-
-
 src :@Artemis_Force
 [عکس]
 ‏ناوهای آبی خاکی - بالگرد بر باکسر (LHD-4)، پورتلند (LPD-27) و کام‌استوک (LSD 45) نیروی دریایی ایالات متحده آمریکا، روز گذشته به بندر ماپ تا پوت (تایلند) رسیدند.
 ‏
 ‏@artemis_force
 16:10
-1405/10/01
-
-
-
-
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏تأیید حکم اعدام همایون شبانکاره در دیوان عالی کشور
-‏ 
-‏حکم اعدام همایون شبانکاره، هنرمند و فعال حقوق حیوانات ۲۲ ساله اهل کرج، در شعبه ۳۹ دیوان عالی کشور تأیید شده است. این حکم روز دوشنبه ۳۰ آذرماه به این زندانی سیاسی ابلاغ شده است.
-‏ 
-‏او ۲۴ اردیبهشت امسال توسط اطلاعات سپاه پاسداران انقلاب اسلامی(ساس) بازداشت شد. این هنرمند ۱۲۰ روز در سلول انفرادی زیر فشار و شکنجه برای اعتراف اجباری قرار داشت و از دسترسی به وکیل انتخابی محروم بود. شعبه دوم دادگاه انقلاب کرج به ریاست قضات مهدی سبزوارنژاد و مهدی رضوی، او را به اتهام‌های «محاربه» و «جاسوسی» به اعدام محکوم کردند.
-16:07
 1405/10/01
 
 
@@ -650,20 +588,6 @@ src :@naya_foriraq
 
 
 
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏اعتراف نماینده مجلس شورای اسلامی درباره فقر غذایی گسترده در ایران
-‏ 
-‏حامد یزدیان، نایب‌رئیس کمیسیون کشاورزی مجلس شورای اسلامی، ۳۰ آذرماه اعلام کرد: «افزایش بی‌رویه قیمت گوشت مرغ و تخم‌مرغ موجب کاهش جدی مصرف این اقلام در ماه‌های اخیر شده و نگرانی وجود دارد که مردم نتوانند کالری و پروتئین مورد نیاز بدن خود را تأمین کنند.»
-‏ 
-‏این نماینده مجلس شورای اسلامی تأکید کرد که در کنار کنترل قیمت‌ها، باید اقلام اساسی مانند مرغ، گوشت قرمز، تخم‌مرغ و لبنیات از طریق طرح کالابرگ در اختیار مردم قرار بگیرد تا حداقل کالری و پروتئین مورد نیاز جامعه تأمین شود.
-16:03
-1405/10/01
-
-
-
-
 src :@naya_foriraq
 ‏🇾🇪🇸🇦انفجارات تهز نجران والجنوب السعودي بعد هجوم للقوات المسلحة اليمنية.
 ‏
@@ -714,20 +638,6 @@ src :@selena_updates
 
 
 
-src :@intelslava
-‏🇺🇦⚡ Zelensky, commenting for the first time on Zaluzhny's dismissal, stated that he "wants to do something else" and is being advised to take "political steps."
-‏
-‏He complained that ambassadors for further actions usually contact him, but he received the resignation request through the Foreign Ministry altogether.
-‏
-‏Interestingly, the Western press has been trumpeting for several days now that Zelensky offered Zaluzhny various positions even before the dismissal, but in exchange allegedly asked him not to run in the presidential elections when they take place.
-‏
-‏@IntelSlava
-16:01
-1405/10/01
-
-
-
-
 src :@Alibk3
 [عکس]
 ‏خام برنت يرتفع إلى 91 دولارًا للبرميل الواحد.
@@ -758,30 +668,6 @@ src :@Indypersian
 ‏
 ‏
 ‏@indypersian
-15:59
-1405/10/01
-
-
-
-
-src :@intelslava
-‏🇺🇦⚡ Russia wants to leave Kiev, Zaporozhye, Dnepropetrovsk, and Cherkassy without logistics
-‏
-‏- Zelensky.
-‏
-‏@IntelSlava
-15:59
-1405/10/01
-
-
-
-
-src :@intelslava
-‏🇷🇺🇺🇦⚡ Kremenchug authorities claim that strikes are being carried out on the bridges across the Dnieper.
-‏
-‏Traffic has already been stopped, and alternative travel options are being considered.
-‏
-‏@IntelSlava
 15:59
 1405/10/01
 
@@ -887,19 +773,6 @@ src :@wfwitness
 
 src :@P_raetorio
 ‏Praetorio pinned a video
-15:40
-1405/10/01
-
-
-
-
-src :@WAR_ROOM_NEWS
-[عکس]
-‏بر اساس بررسی بن‌صیون مالکس، پژوهشگر اسرائیلی متخصص تحلیل تصاویر ماهواره‌ای، میزان تخریب در ۵۵ روستای لبنانی تحت اشغال اسرائیل به شرح زیر گزارش شده است:
-‏
-‏ ناقوره ۱۰۰٪، جبین ۱۰۰٪، شحین ۱۰۰٪، یارین ۱۰۰٪، مروحین ۱۰۰٪، رامیه ۱۰۰٪، مارون‌الرأس ۱۰۰٪، عیترون ۱۰۰٪، بلیدا ۱۰۰٪، محیبیب ۱۰۰٪، طلوسه ۱۰۰٪، عدیسه ۱۰۰٪، کفرکلا ۱۰۰٪، قنطره ۱۰۰٪، عدشیت‌القصیر ۱۰۰٪، دیر سریان ۱۰۰٪، قصیر ۱۰۰٪، عین عرب ۱۰۰٪، طیرحرفا ۹۹٪، یارون ۹۹٪، بیت‌یاحون ۹۹٪، بنی‌حیان ۹۹٪، مجدل زون ۹۸٪، عیتاالشعب ۹۸٪، بیت‌لیف ۹۸٪، میس‌الجبل ۹۸٪، طیبه ۹۸٪، رشافه ۹۷٪، خیام ۹۶٪، شمع ۹۵٪، حنین ۹۵٪، رب ثلاثین ۹۵٪، مرکبا ۹۱٪، حولا ۹۰٪، عیناتا ۸۹٪، کفرتبیت ۸۸٪، منصوری ۸۷٪، کونین ۸۷٪، حداثا ۸۶٪، طریح ۸۶٪، بنت‌جبیل ۸۶٪، بیضا ۸۵٪، دبین ۸۵٪، یحمور الشقیف ۷۹٪، زوطر غربی ۷۸٪، زوطر شرقی ۷۵٪، ارنون ۷۵٪، علما الشعب ۹٪، قوزه ۳٪، عین ابل ۳٪، دبل ۱٪، قلیعه ۱٪، مرجعیون ۱٪، دیر میماس صفر درصد و رمی‌ش صفر درصد. طبق این گزارش، روستاهای شیعه‌نشین جنوب لبنان بیشترین میزان تخریب را متحمل شده‌اند، در حالی که بسیاری از روستاهای مسیحی‌نشین آسیب بسیار کمتری دیده‌اند
-‏
-‏🆔@WAR_ROOM_NEWS
 15:40
 1405/10/01
 
@@ -1045,17 +918,6 @@ src :@wfwitness
 
 src :@naya_foriraq
 ‏انفجارات جديدة في ميناء البصرة العراقي  http://t.me/naya_foriraq
-15:29
-1405/10/01
-
-
-
-
-src :@WAR_ROOM_NEWS
-[عکس]
-‏دو فروند هواپیمای ترابری ایلوشین-۷۶ پس از برخاستن از فرودگاه بن‌گوریون اسرائیل، در پایگاه هوایی الصخیر بحرین فرود آمدند. این هواپیماها پیش‌تر از ابوظبی وارد اسرائیل شده بودند. احتمال انتقال محموله‌های نظامی از اسرائیل به بحرین مطرح شده، اما نوع محموله و هدف این پروازها هنوز مشخص نیست
-‏
-‏🆔@WAR_ROOM_NEWS
 15:29
 1405/10/01
 
@@ -1533,25 +1395,6 @@ src :@Navy_Iranian
 
 
 
-src :@wfwitness
-[عکس]
-‏⚡️🇱🇧 The Lebanese Ministry of Telecommunications announces the initiation of work on the National Data Center project, following a meeting chaired by Telecommunications Minister Charles Hajj with representatives from Alfa, Touch, Ogero and relevant government institutions.
-‏
-‏The project will be implemented through a public-private partnership to establish a secure national cloud, safeguard government and citizens’ data within Lebanon, and support e-government, artificial intelligence and digital infrastructure.
-‏
-‏“We are not just building a data center, but laying the foundation of Lebanon’s knowledge economy,” 
-‏
-‏The project’s potential to attract technological investment and create employment opportunities.
-‏
-‏@wfwitness
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-14:51
-1405/10/01
-
-
-
-
 src :@Shin_Persian
 [عکس]
 ‏UKMTO Operations Centre @UK_MTO
@@ -1579,49 +1422,10 @@ src :@Shin_Persian
 
 
 
-src :@WAR_ROOM_NEWS
-‏دفتر نتانیاهو، رهبر اپوزیسیون اسرائیل، گادی آیزنکوت، نخست‌وزیر و آویگدور لیبرمن، وزیر دفاع را متهم کرده است که تلاش می‌کنند تصمیم خود برای لغو یک حمله گسترده علیه ایران را پنهان کنند. به گفته دفتر نتانیاهو، او پیش از ترک سمت نخست‌وزیری، دستور کتبی اجرای این عملیات را صادر کرده، حمایت شماری از اعضای ارشد کابینه را به دست آورده و با درخواست ایال زامیر، رئیس ستاد کل ارتش اسرائیل، برای اختصاص زمان بیشتر به آماده‌سازی عملیات موافقت کرده بود. همچنین آیزنکوت هنگام انتقال قدرت، در جریان طرح‌های حمله مشترک آمریکا و اسرائیل و نیز طرح حمله مستقل اسرائیل به ایران قرار گرفته بود. دفتر نتانیاهو در ادامه می‌گوید لیبرمن پس از آن، آیزنکوت را از تصمیم لغو عملیات مطلع کرده و به او هشدار داده بود که تاریخ درباره پیامدهای این تصمیم قضاوت خواهد کرد. در مقابل، آیزنکوت می‌گوید نتانیاهو هنگام انتقال قدرت، دستور مشخص و فوری برای اجرای حمله را به او ابلاغ نکرده بود. لیبرمن نیز اصل صدور دستور را تأیید کرده، اما آن را غیرقانونی دانسته است. در همین حال، یک منبع ارشد امنیتی اسرائیل گفته ارتش هیچ دستور رسمی برای آماده‌سازی حمله قریب‌الوقوع دریافت نکرده بود. این اختلاف اکنون به جدالی سیاسی بر سر مسئولیت لغو عملیات و میزان آمادگی اسرائیل برای حمله به ایران تبدیل شده است
-‏
-‏🆔@WAR_ROOM_NEWS
-14:49
-1405/10/01
-
-
-
-
-src :@wfwitness
-[عکس]
-‏⚡️🇦🇪 UKMTO: The Master of a cargo ship has reported being struck by an unknown projectile 10NM east of Khor Fakkan, UAE.
-‏
-‏All crew are safe and accounted for, and no environmental impact has been reported.
-‏
-‏@wfwitness
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-14:48
-1405/10/01
-
-
-
-
 src :@Alibk3
 [عکس]
 ‏البحرية البريطانية تعلن استهداف سفينة أخرى قبالة سواحل الإمارات الآن.
 14:48
-1405/10/01
-
-
-
-
-src :@intelslava
-‏🇯🇵🇺🇸⚡️ — Japan is preparing to allocate a record amount to maintain the U.S. military presence on its territory, according to the Nikkei newspaper.
-‏
-‏Over the next five years, starting in the 2027 fiscal year, Tokyo's expenses for hosting U.S. troops will range from $9.3 billion to $12.4 billion. A portion of the funds will be used to strengthen the security of U.S. military bases.
-‏
-‏Initially, the Donald Trump administration demanded that Japan nearly triple its spending on maintaining U.S. troops, increasing it to $18.6 billion. The parties intend to finalize the agreement in the near future.
-‏
-‏@Intelslava
-14:47
 1405/10/01
 
 
@@ -1674,40 +1478,12 @@ src :@defence_news
 
 
 
-src :@wfwitness
-‏⚡️🇮🇱🇮🇷 The office of Israeli opposition leader Benjamin Netanyahu has accused Prime Minister Gadi Eisenkot and Defense Minister Avigdor Lieberman of attempting to conceal their decision to cancel a major Israeli strike against Iran.
-‏
-‏Netanyahu’s office claims he issued a written directive before leaving office, secured the support of senior cabinet members and approved additional preparation time requested by IDF Chief of Staff Eyal Zamir. It also claims Eisenkot was briefed on both joint US-Israeli and unilateral Israeli strike plans during the transfer of power.
-‏
-‏The office further alleges that Lieberman subsequently informed Eisenkot of the cancellation, warning that history would judge the consequences of their decision.
-‏
-‏@wfwitness
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-14:46
-1405/10/01
-
-
-
-
 src :@MilitarryWorld
 ‏🔴ای‌بی‌سی نیوز:
 ‏تفنگداران ویژه نیروی دریایی آمریکا عازم خلیج گوانتانامو در کوبا می‌شوند.
 ‏
 ‏@MilitarryWorld | Parsa
 14:45
-1405/10/01
-
-
-
-
-src :@WAR_ROOM_NEWS
-‏جوزف عون، رئیس‌جمهور لبنان: در حال حاضر هیچ ارتباطی میان ما و حزب‌الله وجود ندارد
-‏
-‏روابط میان جوزف عون، رئیس‌جمهور لبنان و حزب‌الله در هفته‌های اخیر به یکی از جدی‌ترین بحران‌های سیاسی لبنان تبدیل شده است. اختلافی که در ابتدا بر سر آینده سلاح حزب‌الله و نحوه اعمال حاکمیت دولت شکل گرفت، اکنون به قطع کانال‌های ارتباطی میان دو طرف و رویارویی علنی سیاسی کشیده شده است
-‏
-‏🆔@WAR_ROOM_NEWS
-14:43
 1405/10/01
 
 
@@ -1871,18 +1647,6 @@ src :@mohem_mat
 ‏
 ‏
 ‏@mohem_mat
-14:31
-1405/10/01
-
-
-
-
-src :@intelslava
-‏🇷🇺🇺🇦⚡️ — Russia is not changing its position on the ceasefire in Ukraine following the Ukrainian Armed Forces' strikes on the Crimean Bridge, Peskov stated.
-‏
-‏According to him, the ceasefire has been confirmed.
-‏
-‏@Intelslava
 14:31
 1405/10/01
 
@@ -2053,24 +1817,6 @@ src :@Artemis_Force
 
 
 
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏بحران اقتصادی و احتمال تشدید تنش‌های نظامی توسط جمهوری اسلامی
-‏ 
-‏-روزنامه «اورشلیم‌ پست» در گزارشی به نقل از آونر ویلان، مقام ارشد پیشین دفاعی اسرائیل و کارشناس برنامه هسته‌ای رژیم ایران، نوشت که وضعیت اقتصادی جمهوری اسلامی به مرحله‌ای حساس رسیده و پیامدهای آن ممکن است در بلندمدت بسیار فراتر از خسارات ناشی از عملیات هدفمند علیه چهره‌های نظامی و هسته‌ای جمهوری اسلامی باشد.
-‏ 
-‏- آونر ویلان معتقد است، حذف یک فرد، حتی اگر از چهره‌های مهم برنامه‌ی موشکی باشد، به ‌تنهایی نمی‌تواند ضربه‌ی تعیین‌کننده‌ای به ظرفیت‌های نظامی و استراتژیک رژیم ایران وارد کند؛ اما این پیام را می‌رساند که تلاش‌ها برای تضعیف توانمندی‌های نظامی رژیم ایران همچنان ادامه دارد، حتی در شرایطی که درگیری نظامی گسترده‌ای جریان ندارد.
-‏ 
-‏- به گفته این کارشناس اسرائیلی، ممکن است مقام‌های رژیم تهران برای خروج از وضعیت دشوار اقتصادی و تغییر معادلات موجود، به سمت تشدید تنش‌های منطقه‌ای یا نظامی حرکت کنند.
-‏ 
-‏https://kayhan.london/2026/12/22/415152/
-14:01
-1405/10/01
-
-
-
-
 src :@bricsnews
 ‏JUST IN: 🇮🇱🇮🇷 New Israeli Prime Minister Gadi Eisenkot says "the Iranians are now highly motivated to achieve nuclear capability."
 ‏
@@ -2184,18 +1930,6 @@ src :@BellumActaNews
 
 
 
-src :@intelslava
-‏🇩🇪🇷🇺🇺🇦⚡ The conflict in Ukraine will not end this winter; there will be a chance in the spring of next year
-‏
-‏— stated the Chancellor of Germany.
-‏
-‏@IntelSlava
-13:44
-1405/10/01
-
-
-
-
 src :@Navy_Iranian
 [عکس]
 ‏مؤسسه اطلاعات دریایی «ویندوارد»: حملات دریایی از خلیج فارس به لنگرگاه‌های خارج از تنگه هرمز کشیده شد
@@ -2210,16 +1944,6 @@ src :@Navy_Iranian
 ‏(عکس تزئینی) 
 ‏
 ‏@Navy_Iranian | #Admiral
-13:43
-1405/10/01
-
-
-
-
-src :@intelslava
-‏🇺🇦⚡ Ukrainian monitoring resources report that massive missile strikes are expected today.
-‏
-‏@IntelSlava
 13:43
 1405/10/01
 
@@ -2320,14 +2044,6 @@ src :@MilitarryWorld
 
 
 
-src :@WAR_ROOM_NEWS
-‏✪شرکت دفاعی اوکراینی فایر پوینت از گونه جدید پهپادهای تهاجمی FP-1/2 رونمایی کرده که به کلاهک خرج گود از نوع شکافنده شکل‌یافته انفجاری (EFP) که با اثر شوک قدرتمند لحظه ای در هنگام اصابت مسلح شده است این فناوری برخلاف خرج گود جت‌شونده (EFJ) که در بسیاری از موشک‌ها…
-13:27
-1405/10/01
-
-
-
-
 src :@mohem_mat
 ‏نتانیاهو اعتراف کرده فرمان حمله به ایران را آیزنکوت لغو کرده.
 ‏ این صریح‌ترین اعتراف به تجاوزگری و جنگ‌طلبی نیست؟
@@ -2357,24 +2073,6 @@ src :@MilitarryWorld
 src :@jangaavaran1390
 ‏گروه شبه‌نظامی «کتائب حزب‌الله» عراق با هشدار اعلام کرد پس از خروج نیروهای ائتلاف به رهبری آمریکا از عراق، هرگونه هواپیمای متجاوز به حریم هوایی کشور هدف قرار خواهد گرفت.
 13:16
-1405/10/01
-
-
-
-
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏«آکسیوس»: فرد ترورشده در انفجار «نیسان آبی»، مسئول برنامه تسلیحات شیمیایی جمهوری اسلامی بود
-‏ 
-‏-پایگاه خبری «آکسیوس» اول دی‌ماه ۱۴۰۵ به نقل از منابع امنیتی گزارش داد، رضا شهرابی فراهانی که در عملیات انفجار نیسان آبی در صفادشت کرج کشته شد، مسئول یکی از پروژه‌های تسلیحات شیمیایی جمهوری اسلامی بود. او متخصص شیمی و مدیرعامل شرکت «پیمان‌پژوهِ سینا» بود.
-‏ 
-‏-در این گزارش آمده، اگر اسرائیل واقعاً پشت این ترور باشد، می‌تواند نشانه تغییر رویکرد این کشور از حملات نظامی آشکار در دو سال گذشته به روش‌های مخفیانه‌ای باشد که اسرائیل در گذشته برای جلوگیری از دستیابی ایران به سلاح‌های کشتار جمعی به کار گرفته بود.
-‏ 
-‏-به نوشته «آکسیوس»، نتانیاهو در آخرین روز حضورش در قدرت، به ارتش اسرائیل دستور داد برای حمله به برنامه تسلیحات شیمیایی جمهوری اسلامی در روزهای آینده آماده شود.
-‏ 
-‏https://kayhan.london/2026/12/22/415145/
-13:15
 1405/10/01
 
 
@@ -2443,39 +2141,6 @@ src :@USAMRYDATA
 ‏➖➖➖➖➖➖➖➖➖
 ‏🗽🅤🅢.🅐🅡🅜🅨.🅓🅐🅣🅐
 13:07
-1405/10/01
-
-
-
-
-src :@KayhanLondonChannel
-‏‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏⁠شب یلدا و دیگر جشن‌های ملی فرصتی برای تقویت همبستگی ملی
-‏ 
-‏شب اورمزد آمد از ماه دی
-‏ز گفتن بی‌‌آسای و بردار می
-‏ 
-‏جامعه ایرانیان لندن، یکی از باسابقه‌ترین کانون‌های گردهمایی دیاسپورای ایرانی در بریتانیا، روز سه‌شنبه ۲۴ آذر ماه ۱۴۰۵ در غرب لندن میزبان گروهی از ایرانیان، به مناسبت جشن یلدا بود.
-‏ 
-‏در این جشن بر طبق سنت شب یلدا، سفره‌ای همراه گل‌آرایی، با نمادهای جشن یلدا مانند انار، آجیل، هندوانه، شیرینی و تزییناتی مثل سفره ترمه، شمعدان و چراغ، توسط مدیریت هنری جامعه ایرانیان لندن برای مهمانان چیده شده بود.
-‏ 
-‏در ابتدای مراسم خانم مهناز، مجری جشن، با خوانش مقدمه‌ای به مهمانان خوش‌آمد گفت و درباره فلسفه یلدا، تحولات تقویمی و نجومی و ارتباط سمبولیک این تغییرات با مفاهیم عمیق زندگی مانند امید، صبوری، و ایستادگی صحبت کرد.
-‏ 
-‏با توجه به اینکه این اولین جشن یلدا بعد از کشتار خونین حکومتی دی ماه ۱۴۰۴ است و می‌دانیم که جامعه ایرانی همچنان عزادار عزیزان هموطن است، با چند نفر از مهمانان درباره حضور مهاجران ایرانی در جشن‌های سنتی و ملی مانند یلدا و همنشینی با دیگر هم‌زبانان و هم‌میهنان، و تاثیر این مراسم در روحیه آنها گفتگو کردیم
-‏
-‏ https://www.youtube.com/watch?v=7-AjCNhqvr0&t=3s
-‏https://kayhan.london/2026/12/22/415076/
-13:05
-1405/10/01
-
-
-
-
-src :@intelslava
-‏🇺🇦🇷🇺⚡️ — The commander of the Ukrainian Armed Forces' Unmanned Systems Forces, "Mad'yar," stated that Russia will recruit nearly a million people into the army next year, and the Ukrainian Armed Forces are already beginning to feel the impact of this increased manpower on the front lines.
-‏
-‏@Intelslava
-13:04
 1405/10/01
 
 
@@ -3110,36 +2775,6 @@ src :@rnintel
 
 
 
-src :@intelslava
-‏🇺🇦🇷🇺⚡️ — Ukraine currently has only one viable plan: to hold out as long as possible, hoping that something will happen in Russia," said former Ukrainian Foreign Minister Kuleba.
-‏
-‏@Intelslava
-11:41
-1405/10/01
-
-
-
-
-src :@intelslava
-‏🇷🇺🇷🇸⚡️ — Representatives of Western intelligence agencies have not found evidence linking Russia to the explosions at the Prva Iskra defense plant near Belgrade, according to Politico.
-‏
-‏@Intelslava
-11:40
-1405/10/01
-
-
-
-
-src :@WAR_ROOM_NEWS
-‏وزارت خارجه آمریکا با فروش ۱۲ میلیارد دلار تجهیزات دفاعی و ماهواره‌ای به عربستان موافقت کرد. این قرارداد شامل ماهواره‌های هشدار موشکی، ایستگاه‌های زمینی و تجهیزات پشتیبانی است. واشینگتن هدف از این معامله را تقویت امنیت عربستان و منافع امنیت ملی آمریکا عنوان کرده و جارود آگن، دستیار ترامپ، ریاض را متحدی مهم و شریکی ممتاز خوانده و بر گسترش سرمایه‌گذاری صنعتی عربستان در آمریکا تأکید کرده است
-‏
-‏🆔@WAR_ROOM_NEWS
-11:40
-1405/10/01
-
-
-
-
 src :@defence_news
 [عکس]
 ‏🔹آویگدور لیبرمن، وزیر جنگ کابینه آیزنکوت، ادعای نتانیاهو را تایید کرد! 
@@ -3171,17 +2806,6 @@ src :@defence_news
 
 
 
-src :@WAR_ROOM_NEWS
-‏شبکه آی۲۴ نیوز به نقل از منابع آگاه از ارزیابی‌های اطلاعاتی غربی گزارش داد که با وجود وخامت شدید وضعیت اقتصادی ایران، جمهوری اسلامی هنوز در آستانه فروپاشی قرار ندارد و دست‌کم یک سال زمان لازم است تا فشارهای اقتصادی به مرحله‌ای برسند که موجودیت حکومت را تهدید کنند. بر اساس این گزارش، توقف تقریباً کامل صادرات نفت در پی محاصره دریایی آمریکا، کاهش شدید ارزش پول ملی، افزایش بیش از ۱۱۴ درصدی قیمت مواد غذایی و قرار گرفتن ۴۰ درصد جمعیت زیر خط فقر، فشار سنگینی بر اقتصاد ایران وارد کرده است. با این حال، راز زیمت، پژوهشگر مؤسسه مطالعات امنیت ملی اسرائیل، معتقد است سپاه پاسداران به دلیل تسلط بر بخش‌های گسترده‌ای از اقتصاد و برخورداری از شبکه‌های دور زدن تحریم‌ها، همچنان توانایی مدیریت بخشی از این بحران را دارد و ساختار حکومت هنوز از هم نپاشیده است
-‏
-‏
-‏🆔@WAR_ROOM_NEWS
-11:34
-1405/10/01
-
-
-
-
 src :@GeoPWatch
 ‏❗️🇮🇷❌🇺🇸🛢 - Early reports of ships in Fujairah anchorage being hit by Iran.
 ‏
@@ -3194,17 +2818,6 @@ src :@GeoPWatch
 
 src :@GeoPWatch
 ‏🇺🇸❌🇨🇳💻 - US Congress unanimously pass sweeping legislations aimed at curbing China's AI build out.  Among the bills passed by Congress is the Match Act, which seeks to further restrict the sales of semiconductor making equipment to China, including by suppliers…
-11:27
-1405/10/01
-
-
-
-
-src :@WAR_ROOM_NEWS
-[عکس]
-‏گزارش با تاخیر سازمان تجارت دریایی بریتانیا از  حمله به یک کشتی در نزدیکی سواحل جیزان، در کشور عربستان سعودی حکایت دارد
-‏
-‏🆔@WAR_ROOM_NEWS
 11:27
 1405/10/01
 
@@ -3251,25 +2864,9 @@ src :@DEJradio
 
 
 
-src :@WAR_ROOM_NEWS
-‏واقعا این حملات چه نتیجه‌ای دارد؟اینکه صرفا شما بتوانی خلل و ناامنی ایجاد کنی که نشد دستاورد،ته این حملات چه حاصلی برای اینها دارد؟محاصره آمریکا برداشته میشود؟یا خللی در صادرات نفت اعراب بوجود می آید؟به آمارها نگاه کنید هیچ اتفاقی نیفتاده...  🆔@WAR_ROOM_NEWS
-11:16
-1405/10/01
-
-
-
-
 src :@rnintel
 ‏🇮🇷🇦🇪⚡- Initial reports, Iran has struck several ships off the coast of Fujairah, the UAE.
 11:15
-1405/10/01
-
-
-
-
-src :@WAR_ROOM_NEWS
-‏گزارش‌هایی مبنی بر اصابت موشک‌-پهپادهای ایرانی به چندین کشتی در بندر فجیره امارات منتشر شده است
-11:13
 1405/10/01
 
 
@@ -3472,17 +3069,6 @@ src :@bricsnews
 ‏
 ‏@BRICSNews
 10:38
-1405/10/01
-
-
-
-
-src :@WAR_ROOM_NEWS
-‏🔶یادت باشه که، احفر قبرك في ذي قار 💥.
-‏
-‏
-‏🆔@WAR_ROOM_NEWS
-10:36
 1405/10/01
 
 
@@ -3806,47 +3392,6 @@ src :@tabzlive
 ‏
 ‏UAV jamming and intercpetion equipment sent to Romania are expected to be operational by January. 4-5 NATO states have sent reconnaissance aircraft to Romania, including France which has sent an Atlantique 2 maritime patrol aircraft.
 08:51
-1405/10/01
-
-
-
-
-src :@intelslava
-‏🌍 INTEL SLAVA — MORNING BRIEFING
-‏🗓 [22.12.26]
-‏
-‏A roundup of the biggest developments from around the world over the past 24 hours.
-‏
-‏🇷🇺 RUSSIA – UKRAINE
-‏
-‏● Zaluzhny is reportedly gathering oligarchs and Zelensky's opponents to build a political challenge against him.
-‏
-‏● Russia warns of a Ukrainian military buildup near Transnistria, pledging to protect Russian compatriots there.
-‏
-‏🌍 INTERNATIONAL
-‏
-‏● Colombian armed groups are adopting Ukrainian drone warfare tactics, with over 350 drone attacks reported this year. The methods are reportedly spreading to Mexican drug cartels.
-‏
-‏● A 22-year-old U.S. Marine has been arrested in Hiroshima on suspicion of stealing a laptop and assaulting an employee before fleeing.
-‏
-‏🇺🇸 UNITED STATES
-‏
-‏● Jared Kushner reportedly proposed restoring Russian gas supplies to Europe via Ukraine, claiming it could cut gas prices by 30%, according to WSJ.
-‏
-‏● Trump has alleged that the November midterm elections were rigged, criticizing mail-in voting. 
-‏
-‏● U.S. strategic oil reserves have fallen to 259.4 million barrels, their lowest level since April 1982, according to the Energy Department.
-‏
-‏🇮🇷 MIDDLE EAST
-‏
-‏● Two cargo ships have delivered 3,700 tons of military equipment and ammunition to Israel, including a Seahawk helicopter, military trucks and D9 bulldozers.
-‏
-‏● Israel plans to coordinate a new Iran strategy with Trump, with preventing Tehran from obtaining nuclear weapons as the main priority, Axios reports.
-‏
-‏━━━━━━━━━━━━━━
-‏
-‏📌 Stay informed. Follow @IntelSlava for continuous coverage of global developments.
-08:37
 1405/10/01
 
 
@@ -4850,14 +4395,6 @@ src :@thewarreporter
 
 
 
-src :@rnintel
-‏🇺🇸⚡️- Anthropic releases Claude Opus 5.6.
-01:22
-1405/10/01
-
-
-
-
 src :@GeoPWatch
 [عکس]
 ‏#BREAKING 🇮🇷❌🇰🇼 - Alerts in Kuwait  @GeoPWatch
@@ -5030,14 +4567,6 @@ src :@GeoPWatch
 ‏
 ‏@GeoPWatch
 00:48
-1405/10/01
-
-
-
-
-src :@KayhanLondonChannel
-‏‌‌‌‌‌‌‌‌‏ ‌‏ ‏ ⁠پیام شاهزاده رضا پهلوی به علی زارعی: ایران عزیز به جوانان دلاوری چون تو نیاز دارد   شاهزاده رضا پهلوی در ویدئویی که دوشنبه ۳۰ آذرماه  همزمان با شب یلدا منتشر شد، از علی زارعی زندانی سیاسی که بینایی یک چشم خود را در اعتراضات سراسری ۴۰۱ بر اثر…
-00:30
 1405/10/01
 
 
@@ -6143,40 +5672,6 @@ src :@OSINTWarfare
 
 
 
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‏ ‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏بی‌خبری از وضعیت عیسی موسوی که توسط "ساس" ربوده شده است
-‏ 
-‏بنا بر اطلاعات دریافتی از منابع مطلع، عیسی موسوی، معروف به مسیحا، ساعت ۱۱ شب چهارم آذرماه ۱۴۰۵، برابر با ۲۵ نوامبر ۲۰۲۶، توسط افراد سازمان اطلاعات سپاه (ساس) استان مازندران ربوده شد.
-‏ 
-‏اکنون با گذشت ۲۶ روز،و همچنان محل نگهداری او نامعلوم است. گزارش‌های دریافتی حاکی از شکنجه، فشار شدید روانی و تهدید خانواده او توسط نهادهای امنیتی است.
-‏ 
-‏بی‌خبری از سرنوشت عیسی موسوی و گزارش‌های مربوط به شکنجه او، نگرانی‌های جدی درباره سلامت و امنیت جانی وی ایجاد کرده. وضعیت او می‌تواند مصداق ناپدیدسازی قهری باشد و نیازمند پیگیری فوری رسانه‌ها و نهادهای بین‌المللی حقوق بشر است.
-19:38
-1405/09/30
-
-
-
-
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏گزارش‌های متناقض درباره ترور دو متخصص وزارت دفاع؛ «پروپوزال موساد» و سکوت نهادهای امنیتی جمهوری اسلامی
-‏ 
-‏- ترور هدفمند دو متخصص وزارت دفاع، نشان می‌دهد که دستگاه امنیتی جمهوری اسلامی تا چه اندازه ضربه‌پذیر است. درواقع این دستگاه همچنان از همان سوراخی گزیده می‌شود که همیشه از آن ضربه خورده است. شاید به همین دلیل باشد که اطلاع‌رسانی دقیق درمورد این حادثه نیز وجود ندارد تا اصل قضیه، یعنی ضعف‌ها و حفره‌های امنیتی، برجسته نشود. حتی اسامی تروریستان هنوز دقیقا مشخص نیست.
-‏ 
-‏- روزنامه «جوان» وابسته به سپاه پاسداران در گزارشی نوشت: «الگوی کلی عملیات شباهت قابل توجهی با روش‌های کلاسیک ترور توسط موساد دارد.»
-‏ 
-‏- وبسایت «نواندیش» که معمولا اخبار ارتش را پوشش می‌دهد، اشاره کرده که اجرای این عملیات چند روز پیش از سفر مهم آیزنکوت به فلوریدا برای دیدار با ترامپ، زمینه‌سازی برای «توافق بر سر یک پروپوزال عملیاتی جدید در پرونده ایران است.»
-‏ 
-‏https://kayhan.london/2026/12/21/415119/
-19:36
-1405/09/30
-
-
-
-
 src :@cataphract1
 ‏شب یلدا بیشتر بخندین، بیشتر گپ بزنین، انار بخورین و قدر کنار هم بودنتون رو بدونین. 🍉❤️  فاصله‌ها هرچقدر هم زیاد باشن، نباید مانع کنار هم بودنمون بشن. 🍉 🍉 امشب که طولانی‌ترین شب ساله، آرزو می‌کنیم تنها چیزی که طولانی می‌شه، لحظه‌های خوبتون کنار عزیزانتون باشه؛…
 19:31
@@ -6293,69 +5788,10 @@ src :@Parvazdaroj
 
 
 
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‏ ‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏هشدار یک نماینده مجلس شورای اسلامی درباره هزینه سرسام‌آور درمان
-‏ 
-‏محمد جمالیان، عضو کمیسیون بهداشت و درمان مجلس شورای اسلامی، با هشدار درباره افزایش سرسام‌آور هزینه‌های دارو و خدمات پزشکی اعلام کرد: «گزارش‌های مراکز درمانی و مراجعات مردم به دفاتر نمایندگان مجلس حاکی از آن است که شماری از بیماران، به‌ویژه در میان اقشار کم‌درآمد، به دلیل ناتوانی در تأمین هزینه‌های پزشکی از تکمیل یا ادامه درمان خود بازمی‌مانند، هرچند آمار دقیقی از شمار این بیماران در دست نیست.⁠»
-‏ 
-‏این نماینده مجلس شورای اسلامی افزود بیماران مبتلا به بیماری‌های مزمن، سرطان، دیابت و بیماری‌های صعب‌العلاج بیش از سایر بیماران در معرض خطر ترک درمان به دلیل ناتوانی مالی قرار دارند.⁠
-19:01
-1405/09/30
-
-
-
-
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‏ ‌‏ ‏
-‏ردِ خون و یلدا و یاد هزاران هزار جان عزیز
-‏ 
-‏کارتون‌ از بهنام محمدی
-‏ 
-‏https://kayhan.london/2026/12/21/415117/
-18:59
-1405/09/30
-
-
-
-
 src :@Exciton_missile_program
 [عکس]
 ‏در کارهای نظامی که متخصصین برای دولتها کار می‌کنند به ویژه کسانی که در کارهای هسته ای فوق حساس هستند، بسیاری از تحقیقات دانشمندان و موسسات دولتی منتشر نمی‌شود. برخی مقالات و تحقیقات و فرمولهایی که دانشمندان و پروژه منهتن کار کرده اند هنوز محرمانه است. مثلا…
 18:56
-1405/09/30
-
-
-
-
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‏ ‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏بازخرید و بازنشستگی اجباری ۳۵ درصد از کارگران صنایع اتومبیل‌سازی
-‏ 
-‏مجتبی حاجی‌زاده، رئیس اتحادیه کارگران صنعت خودروسازی، دوشنبه ۳۰ آذرماه از کاهش ۳۵ درصدی نیروی کار در زنجیره خودرو و قطعه‌سازی ایران طی یک سال گذشته خبر داد.
-‏ 
-‏او گفت نزدیک به ۸۰ درصد خروج نیروی کار از این صنعت با بازنشستگی اجباریِ بدون جایگزینی و ۱۵ درصد از طریق بازخرید رخ داده است.
-‏ 
-‏به گفته او، شمار شاغلان این صنعت اکنون به ۵۰۰ تا ۵۵۰ هزار نفر کاهش یافته است. هم‌زمان، دریافتی ماهانه کارگران باقی‌مانده به دلیل حذف اضافه‌کاری و پاداش از ۶۵ میلیون به ۵۰ میلیون تومان کاهش یافته و عرضه وعده غذای گرم در دست‌کم ۴۰ درصد شرکت‌ها حذف شده است.
-18:56
-1405/09/30
-
-
-
-
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‏ ‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏بحران کمبود انرژی؛
-‏بورس ایران تعطیل شد
-‏ 
-‏سازمان بورس و اوراق بهادار ایران در اطلاعیه‌ای اعلام کرد روز سه‌شنبه اول دی‌ماه ۱۴۰۵ و در پی تعطیلی ادارات با هدف مدیریت مصرف انرژی، بورس ایران نیز تعطیل خواهد بود.
-‏ 
-‏هیئت وزیران دولت پزشکیان روز گذشته تصویب کرد «برای صرفه‌جویی در مصرف انرژی» سه‌شنبه اول دی‌ماه ۱۴۰۵ تمامی اداره‌ها و مراکز دولتی در سراسر کشور تعطیل خواهند بود.
-18:53
 1405/09/30
 
 
@@ -6392,24 +5828,6 @@ src :@VahidOnline
 ‏@VahidOOnLine
 ‏
 ‏📡 @VahidOnline
-18:35
-1405/09/30
-
-
-
-
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏دبیرکل «حزب‌الله»: اولویت جمهوری اسلامی در هر توافقی «لبنان» است؛ روبیو: به توافق نزدیک نیستیم
-‏ 
-‏-شیخ نعیم قاسم دبیرکل گروه «حزب‌الله» لبنان با قدردانی از جمهوری اسلامی ایران، که این سازمان را در دهه  هشتاد میلادی در بیروت تأسیس کرد، و مجتبی خامنه‌ای به دلیل حمایت از مقاومت لبنان، گفت: «ایران در هرگونه توافق با آمریکا، اولویت را به لبنان داده است.»
-‏ 
-‏- همزمان روبیو وزیر خارجه ایالات متحده گفته، آمریکا به توافق برای پایان جنگ با رژیم ایران نزدیک‌تر نشده است.
-‏ 
-‏- یسرائیل کاتز: «اگر آیزنکوت اکنون به ایران حمله نکند، زمینه‌ساز توافقی بد بین آمریکا و جمهوری اسلامی خواهد شد و موجودیت اسرائیل به خطر می‌افتد».
-‏ 
-‏https://kayhan.london/2026/12/21/415102/
 18:35
 1405/09/30
 
@@ -6661,17 +6079,4 @@ src :@Mena_Live
 src :@Mena_Live
 ‏Syrian Minister of Foreign Affairs:  The new direction for Syria is based on establishing open and cooperative relationships with everyone.  We discussed supporting Syria during its current negotiations with the European Union to reach a partnership agreement…
 17:18
-1405/09/30
-
-
-
-
-src :@Minas_Tirith2024
-[عکس]
-‏«شهروندان اسرائیل، امروز باید شاهد یک حمله بسیار گسترده به ایران می‌بودیم، حمله‌ای که می‌توانست ایران را بیشتر تضعیف کند، به طور جدی به برنامه تولید سلاح‌های کشتار جمعی آن آسیب برساند و سقوط رژیم را نزدیک‌تر کند.دوازده روز پیش، من به همراه وزیر دفاع، اسرائیل کاتز، دستور دادیم که فوراً برای این حمله گسترده آماده‌سازی‌ها را آغاز کنند.با این حال، بین تصمیم‌گیری و زمان حمله، دولت تغییر کرد،و اولین تصمیمی که به سرعت توسط آیزنکوت و لیبرمن گرفته شد، لغو آمادگی‌ها برای حمله بود»
-‏
-‏-بنیامین نتانیاهو،نخست وزیر پیشین اسرائیل
-‏
-‏@P_raetorio
-17:15
 1405/09/30
