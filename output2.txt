@@ -1,3 +1,52 @@
+src :@Alibk3
+[عکس]
+‏صور الأقمار الصناعية تُرصد الآن ناقلة نفط عملاقة (VLCC) وهي تعود أدراجها في مضيق هرمز.
+02:02
+1405/10/02
+
+
+
+
+src :@intelslava
+‏🇺🇦🇷🇺🇪🇺⚡ Ukraine has put discussions on using frozen Russian assets on hold over concerns that they could complicate negotiations on further EU aid, Ukrainian Deputy Prime Minister for European and Euro-Atlantic Integration Vsevolod Chentsov said.
+‏
+‏Commenting on existing EU funding programs for Ukraine, Chentsov said, “It would be risky to launch a new, simultaneous discussion on Russian assets.” He added that it would be wiser to conclude the ongoing talks before initiating or resuming discussions on the use of frozen assets.
+‏
+‏@IntelSlava
+02:00
+1405/10/02
+
+
+
+
+src :@tabzlive
+[عکس]
+‏🇾🇪❌🇸🇦 — UKMTO announces receiving a time-late report of a vessel at the Jazan Oil Terminal being struck by a projectile.
+‏
+‏The strike occured on December 20.
+01:59
+1405/10/02
+
+
+
+
+src :@tabzlive
+‏🇮🇷⚡️ — UKMTO has announced four vessels being struck by projectiles today. UKMTO announces one oil tanker was struck in the vicinity of Iraq's Basrah Oil Terminal; one LNG tanker and one cargo ship was struck near the UAE's Fujairah anchorage, and one tanker…
+01:57
+1405/10/02
+
+
+
+
+src :@tabzlive
+[عکس]
+‏🇮🇷⚡️ — UKMTO has announced four vessels being struck by projectiles today. UKMTO announces one oil tanker was struck in the vicinity of Iraq's Basrah Oil Terminal; one LNG tanker and one cargo ship was struck near the UAE's Fujairah anchorage, and one tanker was struck by two projectiles near Al Faw, Iraq.
+01:57
+1405/10/02
+
+
+
+
 src :@intelslava
 ‏🇷🇺🇺🇦⚡ A brief summary of the first wave of night strikes on Ukraine:
 ‏in the direction of Kiev, ballistic missiles are being used, causing damage to bridges and energy infrastructure facilities.
@@ -1657,20 +1706,6 @@ src :@OSINTWarfare
 ‏🇮🇷⚡️— Images showing the aftermath of an Iranian missile strike on the Panamanian-flagged bulk carrier PRIX while sailing in the Gulf of Oman.
 ‏
 ‏All crew members are reported safe, with no injuries.
-23:07
-1405/10/01
-
-
-
-
-src :@intelslava
-‏🇺🇦 Two Ukrainian FP-7 missiles struck a camp in Kherson region, landing near but not on the buildings, highlighting the weapon’s poor accuracy.
-‏
-‏Co-owner Denis Shtilerman noted the FP-7 lacks the powerful warhead of the Flamingo, making its low precision a significant drawback without cluster munitions.
-‏
-‏The launches primarily served to demonstrate the missile’s flight capability and bolster Ukraine’s ballistic program amid public skepticism about past promises.
-‏
-‏The future success of the FP-7 and FP-9 depends on achieving mass production before potential disruptions occur.
 23:07
 1405/10/01
 
@@ -3355,15 +3390,6 @@ src :@jangaavaran1390
 src :@GeoPWatch
 ‏🇺🇸❌🇮🇷 - Security Alerts have been issued in Israel, Bahrain, Syria and Saudi Arabia.  Americans in the Middle East should exercise heightened vigilance due to the increased threat of armed attacks by Iranian-supported Houthis and Iranian efforts to target…
 20:22
-1405/10/01
-
-
-
-
-src :@Alibk3
-[عکس]
-‏السفارة الأميركية في القدس تُصدر تحذيراً للمواطنين الأميركيين من هجمات محتملة من قبل الحوثيين وإيران، وتعلن تعليق الخدمات القنصلية الروتينية خلال فترات محددة.
-20:21
 1405/10/01
 
 
@@ -6209,23 +6235,6 @@ src :@tabzlive
 
 
 
-src :@tabzlive
-‏🇮🇱⚡️ — Red alerts and UAV alerts activated in Israel along the Lebanese border. A red alert activated in Arab al-Aramshe, while a UAV alert activated in Hanita.
-07:27
-1405/10/01
-
-
-
-
-src :@tabzlive
-[عکس]
-‏🇮🇱⚡️ — Red alerts and UAV alerts activated in Israel along the Lebanese border. A red alert activated in Arab al-Aramshe, while a UAV alert activated in Hanita.
-07:19
-1405/10/01
-
-
-
-
 src :@VahidOnline
 [عکس]
 ‏اکسیوس به نقل از سه منبع که مستقیما از موضوع اطلاع دارند گزارش داد رضا شهرابی فراهانی، فعال حوزه صنایع شیمیایی که یک‌شنبه در انفجاری در صفادشت در حومه تهران کشته شد، پروژه تسلیحات شیمیایی جمهوری اسلامی را هدایت می‌کرد.
@@ -6236,23 +6245,6 @@ src :@VahidOnline
 ‏
 ‏📡 @VahidOnline
 06:48
-1405/10/01
-
-
-
-
-src :@tabzlive
-‏🇮🇷⚡️ — Three sources with direct knowledge of the matter tell Axios that Reza Shahrabi Farahani, the victim of an assassination in Tehran yesterday, led an alleged Iranian chemical weapons project.
-06:27
-1405/10/01
-
-
-
-
-src :@tabzlive
-[عکس]
-‏🇮🇷⚡️ — Three sources with direct knowledge of the matter tell Axios that Reza Shahrabi Farahani, the victim of an assassination in Tehran yesterday, led an alleged Iranian chemical weapons project.
-06:22
 1405/10/01
 
 
@@ -6274,15 +6266,6 @@ src :@GeoPWatch
 ‏
 ‏@GeoPWatch
 04:50
-1405/10/01
-
-
-
-
-src :@tabzlive
-[عکس]
-‏🇮🇶🇺🇸⚡️ — Kata'ib Sayyid al-Shuhada has published a statement condemning the U.S. strike against Kata'ib Hezbollah fighters at Freeway 1, Dhi Qar Governorate, saying this strike was aimed to undo progress achieved in Iraq in overcoming crises and avoiding discord among the Iraqi people.
-03:51
 1405/10/01
 
 
@@ -6405,12 +6388,4 @@ src :@Middle_East_Spectator
 src :@thewarreporter
 ‏🇺🇸🇮🇶🇮🇷 — An Iraqi security source told Al Jazeera:  "The drone attack killed two commanders of Iraqi factions who were accompanied by two Iranians.  The target is believed to be a senior commander in Kataib Hezbollah Brigades".  @TheWarReporter
 02:06
-1405/10/01
-
-
-
-
-src :@RASTAKHIZ_PERSIAN
-‏🔶 ابوصالح الفلحی از فرماندهان واحد اطلالات کتائب حزب الله ترورش را تکذیب کرد و گفت: من زنده ام   🔹 کتائب حزب الله: به زودی اطلاعیه صادر می کنیم   @RASTAKHIZ_PERSIAN
-01:57
 1405/10/01
