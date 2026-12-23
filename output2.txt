@@ -906,18 +906,6 @@ src :@GeoPWatch
 
 
 
-src :@IranintlTV
-[عکس]
-‏دونالد ترامپ اعلام کرد که با گادی آیزنکوت درباره توقف کمک‌های آمریکا به اسرائیل گفت‌وگو کرده است. 
-‏
-‏او توضیح داد: «پیش‌تر درباره این موضوع با نتانیاهو هم صحبت کرده بودم؛ هر دو موافق هستند که کمک‌ها را متوقف کنیم، اسرائیل به این کمک‌ها نیاز ندارد.»
-‏https://iranintl.com/202612238649
-03:40
-1405/10/02
-
-
-
-
 src :@ClashReport
 [عکس]
 ‏Trump ruled out immediate military action against Cuba but warned that could change if Havana is found to be producing weapons.
@@ -6190,15 +6178,4 @@ src :@samueltarikh
 ‏سید مجتبی (مشاور در سپاه پاسداران)
 ‏حاج مهدوی (مشاور ارشد در نیروی قدس)
 08:35
-1405/10/01
-
-
-
-
-src :@tabzlive
-[عکس]
-‏🇺🇸⚡️ — Former Secretary of the U.S. Air Force under the Biden administration Frank Kendall told TWZ in an interview that the U.S. Air Force should work to produce more B-21 Raider strategic stealth bombers than currently planned due to the B-21 being the only viable near-term solution to increase the USAF's long-range strike capability.
-‏
-‏Kendall also praised U.S. Congress for reversing the cancellation of the E-7 Wedgetail AWACS aircraft, saying the USAF isn't ready to transition to space for hostile target tracking. Kendall also said the MQ-9A Reaper UCAV and proposed replacement UCAVs would not be useful against threats the United States faces.
-08:31
 1405/10/01
