@@ -1,8 +1,28 @@
-src :@bricsnews
-‏JUST IN: Taliban says Pakistani airstrike killed 12 people in Afghanistan.
+src :@Indypersian
+‏⭕️بازگشت کرم‌های فضایی پس از هفت ماه؛ آزمایشی برای سلامت فضانوردان
 ‏
-‏@BRICSNews
-06:47
+‏📌نتایج آزمایشی در شاتل فضایی دیسکاوری ناسا در سال ۱۹۹۲ نشان داد که کرم‌های سی. الگانس توانستند در مدار زمین با موفقیت جفت‌گیری و تولیدمثل کنند
+‏
+‏
+‏♦️گروهی از کرم‌های ریز پس از هفت ماه اقامت در ایستگاه فضایی بین‌المللی در مدار، به زمین بازگشته‌اند.
+‏
+‏این کرم‌های میکروسکوپی «سنورابدیتیس الگانس» (سی. الگانس) که طولشان تنها یک میلی‌متر است، بخشی از آزمایشی بودند که با هدف کاهش هزینهٔ پژوهش‌های زیست‌شناختی در فضا و تسهیل دسترسی به این پژوهش‌ها طراحی شد.
+‏امید می‌رود داده‌های علمی که این موجودات به گردآوری آن‌ها کمک کردند، به بهبود سلامت فضانوردان در مأموریت‌های آتی به ماه، مریخ و فراتر از آن کمک کند.
+‏
+‏لیز لوید، وزیر امور فضایی بریتانیا، گفت: «کرم‌های فضایی شاید شبیه داستان‌های علمی‌تخیلی به نظر برسند، اما این بازگشت به خانه در کریسمس کاملاً واقعی است و ارزش جشن گرفتن دارد.»
+‏
+‏بیشتر بخوانید...
+‏🖌آنتونی کاتبرتسون
+‏@indypersian
+06:50
+1405/10/02
+
+
+
+
+src :@rnintel
+‏Rerum Novarum pinned a photo
+06:49
 1405/10/02
 
 
@@ -1696,18 +1716,6 @@ src :@Alibk3
 ‏English News? Follow our backup:
 ‏https://t.me/Ali_bk_8
 00:30
-1405/10/02
-
-
-
-
-src :@Indypersian
-[عکس]
-‏♦️دریادار برد کوپر، فرمانده ستاد فرماندهی مرکزی ایالات متحده (سنتکام)، سفر خود به خاورمیانه را به پایان رساند. بر اساس بیانیه‌ای که روز سه‌شنبه اول دی در حساب رسمی سنتکام در شبکه اجتماعی ایکس منتشر شد، کوپر در این سفر با مقام‌های ارشد غیرنظامی و نظامی در بحرین، کویت، اردن و اسرائیل دیدار و گفت‌وگو کرد.
-‏
-‏فرمانده سنتکام همچنین از نیروهای آمریکایی مستقر در منطقه بازدید کرد. طبق این بیانیه، او در جریان این سفر از بیش از ۱۰۰ نفر از نظامیان آمریکایی به دلیل «عملکرد برجسته و مشارکت مؤثر» در پشتیبانی از مأموریت‌های نظامی در سراسر خاورمیانه قدردانی کرد.
-‏@indypersian
-00:29
 1405/10/02
 
 
@@ -4057,27 +4065,6 @@ src :@ManotoTV
 
 
 
-src :@rnintel
-[عکس]
-‏🇺🇸🇬🇧🇪🇺 - Amid growing interest in maritime warfare, and the spread of blatant misinformation about it, Rerum Novarum has compiled a working database of vessels sanctioned by the US, the UK and the EU.
-‏
-‏The database currently holds more than 2,000 vessels, which Rerum Novarum estimates covers at least 95% of all sanctioned ships, though it will never be fully complete. Shadow fleet ships are built to stay hidden, and new designations come out all the time. The database will be continually updated.
-‏
-‏Vessels can be searched by IMO number or ship name. The database covers all types, from tankers, gas carriers and cargo ships to tugs, Ro-Ros and "fishing" vessels (most of which are Chinese), along with others. Not every sanctioned vessel belongs to a shadow fleet, some are properly and openly registered, and these are included too. For instance, the data includes all 277 of Russia's officially registered sanctioned ships, alongside 740 sanctioned Russian shadow-fleet vessels.
-‏
-‏Rerum Novarum has also linked each vessel, where possible, to the state or non-state actor it is most commonly associated with. These include Russia (including Africa Corps operations), China's maritime and fishing militia, the IRGC, Ansarullah, Khalifa Haftar in eastern Libya or his rivals in Tripoli, pro-Tehran Iraqi smuggling networks such as Salim Ahmed Said's VS Tankers (owner of the super-tanker IMO 9829629), and others.
-‏
-‏Where ghost vessels "float" from owner to owner, such as between Russia and Iran, Iran and Yemen, Russia and Turkey, and even, ironically, Iran and the UAE, the country each is most closely associated with is listed as its main link. The data also covers facilitators, for example, Rerum Novarum identified at least 23 Russian shadow-fleet vessels registered in Turkey, as well as the vast facilitating networks in the UAE and Hong Kong.
-‏
-‏Vessels can be searched by IMO or their ship name, see media two - an example of an Iraqi-linked vessel smuggling Iranian oil. If you believe we are missing a ship, please let us know.
-‏
-‏The database can be accessed on MiniMap.Technology
-19:49
-1405/10/01
-
-
-
-
 src :@WAR_ROOM_NEWS
 ‏گزارش تائید نشده از حمله پهپادی سپاه به پایگاه هوایی علی‌السالم در کویت
 19:44
@@ -5875,6 +5862,16 @@ src :@guard_warriors
 
 
 
+src :@bricsnews
+‏JUST IN: 🇮🇷 Iran pledges retaliation after drone strike kills 3 Iranians in Iraq.
+‏
+‏@BRICSNews
+11:47
+1405/10/01
+
+
+
+
 src :@warmonitors
 [عکس]
 ‏⚡️Houthi attack on oil tanker reported
@@ -6477,19 +6474,4 @@ src :@mwarmonitor
 ‏
 ‏@mwarmonitor
 07:51
-1405/10/01
-
-
-
-
-src :@VahidOnline
-[عکس]
-‏اکسیوس به نقل از سه منبع که مستقیما از موضوع اطلاع دارند گزارش داد رضا شهرابی فراهانی، فعال حوزه صنایع شیمیایی که یک‌شنبه در انفجاری در صفادشت در حومه تهران کشته شد، پروژه تسلیحات شیمیایی جمهوری اسلامی را هدایت می‌کرد.
-‏رضا شهرابی فراهانی، پژوهشگر شیمی و مدیرعامل شرکت صنایع شیمیایی پیمان پژوه سینا بود و مقام‌های جمهوری اسلامی او را «دانشمند» می‌خوانند.
-‏رسانه‌های ایران گزارش دادند بمبی هنگام عبور خودروی او منفجر شد و فراهانی و «راننده‌اش» در این انفجار کشته شدند. فرماندار شهرستان ملارد به رسانه‌های ایران گفت نتیجه تحقیقات نشان داده است فراهانی در حمله‌ای هدفمند کشته شده است.
-‏هنوز هیچ کشور یا سازمانی مسئولیت بمب‌گذاری منجر به کشته شدن رضا شهرابی فراهانی را نپذیرفته است، اما مفسران سیاسی جمهوری اسلامی اسرائیل را مظنون اصلی دانسته‌اند.
-‏@VahidOOnLine
-‏
-‏📡 @VahidOnline
-06:48
 1405/10/01
