@@ -1,5 +1,57 @@
+src :@tglobaleye
+[عکس]
+‏#BREAKING | 🇫🇮 — Finnish Air Force shot down a probable drone violating Finnish airspace over Central Finland. F/A-18 Hornets tracked the UAV after entry. Source: yle
+‏
+‏🌐 — The Global Eye | Subscribe ✈️
+16:11
+1405/10/02
+
+
+
+
+src :@P_raetorio
+‏#فوری 
+‏گزارش‌ها از حمله جنگنده‌های آمریکایی علیه هدفی در استان صلاح‌الدین عراق
+‏
+‏@P_raetorio
+16:09
+1405/10/02
+
+
+
+
+src :@ClashReport
+[عکس]
+‏Western intelligence agencies warn that Russia’s hybrid campaign against Europe will intensify in 2027, with the GRU shifting towards more sophisticated sabotage operations and recruiting more capable proxy agents.
+‏
+‏Moscow is increasingly targeting facilities linked to Ukraine’s defense industry, including drone manufacturers, military supply chains and explosives suppliers. 
+‏
+‏European governments are strengthening their intelligence capabilities to counter the threat while seeking to avoid a wider military confrontation with Russia.
+‏
+‏Source: WaPo
+16:09
+1405/10/02
+
+
+
+
+src :@ClashReport
+[عکس]
+‏NEW: Finnish Air Force shot down a probable drone suspected of violating Finnish airspace over Central Finland.
+‏
+‏The Air Force tracked the unmanned aerial vehicle as soon as it entered Finnish airspace, and F/A-18 Hornet fighter jets followed it. 
+‏
+‏Source: yle
+16:08
+1405/10/02
+
+
+
+
 src :@naya_foriraq
-‏وزارة الداخلية الأوكرانية تعلن تعطيل الحركة على جميع جسور العاصمة كييف بعد هجوم باليستي روسي
+‏🇺🇦🇷🇺وزارة الداخلية الأوكرانية تعلن تعطيل الحركة على جميع جسور العاصمة كييف بعد هجوم باليستي روسي
+‏
+‏https://t.me/naya_foriraq
 16:06
 1405/10/02
 
@@ -3392,26 +3444,6 @@ src :@mwarmonitor
 
 
 
-src :@P_raetorio
-‏«حماس به هر طریقی—چه از طریق توافق و چه با توسل به زور—از میان برداشته خواهد شد. هیچ سناریویی وجود ندارد که در آن حماس همچنان قدرت حاکم در نوار غزه باقی بماند.»
-‏
-‏-گادی ایزنکوت،نخست وزیر اسرائیل
-‏
-‏@P_raetorio
-09:22
-1405/10/02
-
-
-
-
-src :@P_raetorio
-‏دیدار دونالد ترامپ و گادی ایزنکوت در میامی اغاز شد.  @P_raetorio
-09:18
-1405/10/02
-
-
-
-
 src :@Artemis_Force
 ‏🛑 بر اساس اطلاعات موجود جدید تا 12 فروند جنگنده F-16C از پایگاه هوایی 113 متعلق به گارد ملی نیروی هوایی ایالات متحده، روز گذشته از شهر لاژش در جزایر آزور به سمت خاورمیانه پرواز کردند.   این پرواز توسط چهار فروند هواپیمای تانکر/ سوخت رسان KC-46A (با نام‌های…
 09:03
@@ -3977,21 +4009,6 @@ src :@BellumActaNews
 src :@GeoPWatch
 ‏🇺🇸🇮🇱❌🇮🇷 - President Donald Trump, after the meeting with Israeli Prime Minister Gadi Eisenkot, said they have “no immediate plan” to take new military action against Iran.
 03:45
-1405/10/02
-
-
-
-
-src :@ClashReport
-[عکس]
-‏Trump ruled out immediate military action against Cuba but warned that could change if Havana is found to be producing weapons.
-‏
-‏“It’s a failing nation, but we have to find out whether or not they have weapons,” Trump told POLITICO.
-‏
-‏“If they have weapons of any kind, we’d probably do something.”
-‏
-‏Trump said diplomatic efforts continue and suggested some Cuban leaders could relocate to another country, possibly Türkiye.
-03:26
 1405/10/02
 
 
@@ -6362,36 +6379,4 @@ src :@KayhanLondonChannel
 ‏ 
 ‏https://kayhan.london/2026/12/22/415158/
 16:13
-1405/10/01
-
-
-
-
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏خبرهای ضدونقیض درباره ارائه لایحه بودجه ۱۴۰۶ به مجلس شورای اسلامی
-‏ 
-‏رسانه‌های داخلی روز سه‌شنبه اول دی‌ماه ۱۴۰۵ به نقل از سازمان برنامه و بودجه خبر دادند لایحه بودجه ۱۴۰۶ با امضای مسعود پزشکیان و «در موعد مقرر قانونی و بدون هیچ‌گونه تأخیر» تقدیم مجلس شورای اسلامی شد.
-‏ 
-‏بر اساس این خبر بررسی لایحه بودجه سال ۱۴۰۶ کل کشور از هفته آینده و هم‌زمان با شروع به کار مجلس شورای اسلامی آغاز خواهد شد.
-‏ 
-‏این در حالیست که روز سه‌شنبه اول دی‌ماه با مصوبه هیئت وزیران و به علت بحران کمبود انرژی تعطیل رسمی بوده است.
-‏ 
-‏علیرضا سلیمی، عضو هیئت رئیسه مجلس شورای اسلامی، نیز اعلام کرده لایحه بودجه سال آینده به مجلس ارائه نشده است. او افزوده است: «بودجه باید به صورت رسمی و در جلسه رسمی مجلس تحویل داده شود. ارسال غیررسمی بودجه به منزله اعلام وصول بودجه در مجلس نیست.»
-16:10
-1405/10/01
-
-
-
-
-src :@KayhanLondonChannel
-[عکس]
-‏‌‌‌‌‌‌‌‌‏ ‌‏ ‏
-‏تأیید حکم اعدام همایون شبانکاره در دیوان عالی کشور
-‏ 
-‏حکم اعدام همایون شبانکاره، هنرمند و فعال حقوق حیوانات ۲۲ ساله اهل کرج، در شعبه ۳۹ دیوان عالی کشور تأیید شده است. این حکم روز دوشنبه ۳۰ آذرماه به این زندانی سیاسی ابلاغ شده است.
-‏ 
-‏او ۲۴ اردیبهشت امسال توسط اطلاعات سپاه پاسداران انقلاب اسلامی(ساس) بازداشت شد. این هنرمند ۱۲۰ روز در سلول انفرادی زیر فشار و شکنجه برای اعتراف اجباری قرار داشت و از دسترسی به وکیل انتخابی محروم بود. شعبه دوم دادگاه انقلاب کرج به ریاست قضات مهدی سبزوارنژاد و مهدی رضوی، او را به اتهام‌های «محاربه» و «جاسوسی» به اعدام محکوم کردند.
-16:07
 1405/10/01
