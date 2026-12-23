@@ -1,3 +1,46 @@
+src :@bricsnews
+[عکس]
+‏JUST IN: 🇺🇸🇹🇷🇮🇱 President Trump says Turkish President Erdogan is "is on my side, therefore he's on Israel's side."
+‏
+‏@BRICSNews
+14:25
+1405/10/02
+
+
+
+
+src :@selena_updates
+[عکس]
+‏Legendary American actor, director and producer Clint Eastwood died peacefully of natural causes yesterday at his ranch in Carmel, California. 
+‏
+‏Born on May 31, 1930, Eastwood's remarkable career spanned 7 decades, with more than 100 films to his credit. 
+‏
+‏He rose to international fame through Sergio Leone’s Dollars trilogy and the Dirty Harry franchise, winning four Academy Awards for Unforgiven and Million Dollar Baby. His acclaimed films also included Mystic River, Gran Torino and American Sniper. He directed his final film, Juror No. 2, in 2024, aged 94.
+‏
+‏Hollywood stars, including Arnold Schwarzenegger and Steven Spielberg, have paid tribute. Eastwood leaves behind 8 children, with funeral arrangements remaining private. 
+‏
+‏His death marks the end of an era in American cinema.
+14:23
+1405/10/02
+
+
+
+
+src :@wfwitness
+[عکس]
+‏⚡️🇮🇷🇺🇸 Reuters:⁠ Global oil prices fell by more than 2% after U.S. President Donald Trump stated that Washington had no immediate plans for further military action against Iran.
+‏
+‏Brent crude declined 2.6% to $91.48 per barrel, while West Texas Intermediate fell 2.3% to $82.41.
+‏
+‏Despite easing concerns over renewed U.S. military action, continued attacks on Middle Eastern energy infrastructure and commercial shipping remain a significant risk to global oil supplies. 
+‏
+‏@wfwitness
+14:22
+1405/10/02
+
+
+
+
 src :@MilitarryWorld
 ‏🔴مجری صدا و سیما: قطعی برق تو همه دنیا عادیه
 ‏
@@ -1157,15 +1200,6 @@ src :@Indypersian
 ‏
 ‏@indypersian
 12:43
-1405/10/02
-
-
-
-
-src :@wfwitness
-[عکس]
-‏⚡️🇮🇷🇮🇷🇺🇸 IRGC says another American MQM-170 drone was shot down an hour ago in the airspace over the southern part of Qeshm Island, bringing the number of MQM-170 drones captured by the IRGC to 13.  The IRGC says 8 were captured by electronic warfare experts…
-12:42
 1405/10/02
 
 
@@ -2542,24 +2576,6 @@ src :@didarnews1
 
 
 
-src :@IranintlTV
-[عکس]
-‏گادی آیزنکوت، نخست‌وزیر اسرائیل، چهارشنبه دوم دی اعلام کرد در دیدار با ترامپ، دو طرف توافق کردند یک کارگروه راهبردی مشترک برای بهبود هماهنگی اسرائیل و آمریکا درباره ایران تشکیل دهند. 
-‏
-‏نخست‌وزیر اسرائیل گفت: «موضوع اصلی مورد بحث، جلوگیری از دستیابی ایران به توانایی‌های هسته‌ای بود.»
-‏
-‏او اعلام کرد که نیتزان آلون، رییس شورای امنیت ملی اسرائیل، ریاست طرف اسرائیلی این کارگروه را بر عهده خواهد داشت.
-‏
-‏آیزنکوت در پاسخ به پرسشی درباره نگرانی‌ها از توسعه تسلیحات شیمیایی از سوی جمهوری اسلامی اعلام کرد، دو طرف بر جلوگیری از توسعه موشک‌ها و «جنگ‌افزارهای غیرمتعارف» توافق کردند.
-‏
-‏نخست‌وزیر اسرائیل هشدار داد هر کشوری که از تسلیحات شیمیایی استفاده کند، «بهایی تحمل‌ناپذیر» خواهد پرداخت.
-‏https://iranintl.com/202612234030
-09:59
-1405/10/02
-
-
-
-
 src :@MilitarryWorld
 ‏🔴ترامپ:
 ‏
@@ -3489,7 +3505,7 @@ src :@GeoPWatch
 ‏
 ‏U.S. intelligence believes the chips were smuggled by a network of middlemen, and that most chips found their way from China and Southeast Asia. Iran has been under a U.S. ban on chip imports since 1995.
 ‏
-‏Among the chips found in Iranian drones were the relatively modern Jetson Oris and Jetson Thor chips, introduced in 2022 and 2025 respectively.
+‏Among the chips found in Iranian drones were the relatively modern Jetson Orin and Jetson Thor chips, introduced in 2022 and 2025 respectively.
 ‏
 ‏@GeoPWatch
 02:10
@@ -6039,16 +6055,6 @@ src :@KayhanLondonChannel
 
 
 
-src :@bricsnews
-‏JUST IN: 🇦🇪 Another ship attacked off the UAE coast, all crew members safe.
-‏
-‏@BRICSNews
-16:05
-1405/10/01
-
-
-
-
 src :@USAMRYDATA
 [عکس]
 ‏ایران🇮🇷 در ماه ژوئن بین کشورهای مورد بررسی فائو، تنها کشوریه که تورم غذایی ۳ رقمی داره، بالاترین تورم مواد غذایی در جهان!
@@ -6195,22 +6201,4 @@ src :@Shin_Persian
 ‏
 ‏𝕏  ·  @shin_persian
 14:50
-1405/10/01
-
-
-
-
-src :@cataphract1
-[عکس]
-‏💢 دیروز سالگرد نخستین پرواز F-14 تامکت بود؛ پروازی که راه را برای یکی از مشهورترین جنگنده‌های تاریخ هموار کرد
-‏
-‏⚜️ در ۲۱ دسامبر ۱۹۷۰، نخستین فروند F-14A با شماره ۱۵۷۹۸۰ در کالورتون نیویورک به پرواز درآمد. رابرت اسمیث و ویلیام میلر با وجود هوای نامناسب پروازی کوتاه انجام دادند؛ بال‌ها در حالت جلو قفل بود و جنگنده چهار موشک تمرینی غیرفعال AIM-7E-2 حمل می‌ کرد.
-‏
-‏⚜️ اسمیث پس از برخاستن پس‌ سوز را خاموش کرد، دو دور کم‌ سرعت در ارتفاع ۹۰۰ متری زد و فرود آمد. این پرواز فقط چند دقیقه طول کشید، اما گرومن را بیش از یک ماه جلوتر از موعد انداخت.
-‏
-‏⚜️ هشت روز بعد، همان تامکت در تست عملکرد تک موتوره منهدم شد. بررسی‌ها نشان داد لوله‌های تیتانیومی هیدرولیک در اثر خستگی فلزی ترکیده‌اند. وقتی موتور به دور آرام رسید، فرکانس ارتعاش آن با فرکانس طبیعی لوله‌ها همخوانی پیدا کرد و چون دو سیستم هیدرولیک آینه‌ای نصب شده بودند، هر دو همزمان از کار افتادند.اسمیث و میلر هر دو ایجکت کردند و فقط آسیب سطحی دیدند این حادثه به یک قاعده جدید در طراحی هیدرولیک هواپیماها منجر شد؛ خطوط هیدرولیک نباید آینه‌ ای نصب شوند.
-‏
-‏✒️ #πarham
-‏📃 @Cataphract1
-14:24
 1405/10/01
