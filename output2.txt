@@ -1082,19 +1082,6 @@ src :@Shin_Persian
 
 
 
-src :@ClashReport
-[عکس]
-‏BREAKING: Türkiye is set to transfer its S-400 systems to Indonesia within hours, potentially paving the way for F-35 purchases.
-‏
-‏Source: Reuters
-‏
-‏READ MORE
-23:47
-1405/10/03
-
-
-
-
 src :@naya_foriraq
 ‏العدو الأمريكي يستهدف العراق مجددا
 23:47
@@ -1780,16 +1767,6 @@ src :@intelslava
 ‏
 ‏@Intelslava
 22:36
-1405/10/03
-
-
-
-
-src :@IranintlTV
-[عکس]
-‏خبرگزاری رویترز پنج‌شنبه سوم دی به نقل از دو منبع امنیتی نوشت در حمله به دو خودرو متعلق به کتائب حزب‌الله مورد حمایت جمهوری اسلامی در جرف‌الصخر عراق، پنج نفر کشته شدند.
-‏https://iranintl.com/202612245824
-22:35
 1405/10/03
 
 
