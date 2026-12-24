@@ -1,3 +1,38 @@
+src :@GeoPWatch
+[عکس]
+‏⚡️🇸🇦 – In the last hour, FIRMS spotted a massive fire at Shegdum Gas Plant in eastern Saudi Arabia, in the Ghawar Oil field.
+‏
+‏It's not unlikely that the sirens that sounded in Eastern Province a while ago were related to a Houthi attack, and that this fire is its consequence.
+‏
+‏FRP values of almost 340MW suggest a very large fire, possibly from fuel tanks burning.
+‏
+‏@GeoPWatch
+05:06
+1405/10/03
+
+
+
+
+src :@Indypersian
+[عکس]
+‏♦️مریم زینلی و عبیده جعفری، دو فیزیکدان ایرانی، در فهرست ۱۰۰ زن دانشمند برتر جهان در سال ۲۰۲۷ که سامانه بین‌المللی رتبه‌بندی علمی «ای‌دی ساینتیفیک ایندکس» (AD Scientific Index) منتشر کرد، به‌ترتیب در جایگاه‌های ۴۲ و ۷۲ قرار گرفتند.
+‏
+‏بر اساس گزارش این سامانه، از میان ۱۰۰ دانشمند زن حاضر در این فهرست، ۹ نفر در دانشگاه‌ها و مراکز پژوهشی آسیا فعالیت می‌کنند. هند با پنج پژوهشگر و ایران با دو پژوهشگر، به‌ترتیب بیشترین سهم را در میان کشورهای آسیایی دارند. تایلند و سری‌لانکا نیز هر کدام یک نماینده در این فهرست دارند.
+‏
+‏مریم زینلی، پژوهشگر دانشگاه صنعتی شریف، و عبیده جعفری، عضو هیئت علمی دانشگاه صنعتی اصفهان، در رتبه‌بندی کلی پژوهشگران زن و مرد جهان نیز به‌ترتیب رتبه‌های ۲۹۵ و ۵۰۸ را کسب کردند.
+‏
+‏سامانه «ای‌دی ساینتیفیک ایندکس» برای تهیه این فهرست، اطلاعات علمی و استنادی بیش از شش میلیون و ۳۴۳ هزار پژوهشگر از ۲۴ هزار و ۸۷۱ دانشگاه و مرکز پژوهشی در ۲۲۱ کشور را بررسی کرده است.
+‏
+‏معیار اصلی این رتبه‌بندی «شاخص اچ» است که میزان تاثیرگذاری علمی پژوهشگران را بر اساس تعداد مقالات و استنادهای علمی به آن‌ها ارزیابی می‌کند. این شاخص برای مریم زینلی ۲۴۸ و برای عبیده جعفری ۲۲۹ ثبت شده است.
+‏
+‏از میان ۱۰۰ دانشمند زن حاضر در این فهرست، ۸۸ نفر در حوزه فیزیک فعالیت می‌کنند. تهیه‌کنندگان گزارش، مشارکت فیزیکدانان در پروژه‌های بزرگ بین‌المللی فیزیک ذرات بنیادی و تعداد بالای استنادها به مقالات مشترک این پژوهشگران را از دلایل سهم بالای آنان در این رتبه‌بندی دانسته‌اند. 
+‏@indypersian
+05:02
+1405/10/03
+
+
+
+
 src :@Indypersian
 [عکس]
 ‏♦️دونالد ترامپ، رئیس‌جمهوری ایالات متحده، چهارشنبه‌شب دوم دی‌ماه با انتشار پیامی در شبکۀ اجتماعی تروث سوشال از آغاز آتش‌بس میان روسیه و اوکراین به مناسبت کریسمس خبر داد و اعلام کرد که این آتش‌بس تا پایان ۲۶ دسامبر ادامه خواهد داشت.
@@ -904,18 +939,6 @@ src :@tglobaleye
 ‏
 ‏🌐 — The Global Eye | Subscribe ✈️
 00:47
-1405/10/03
-
-
-
-
-src :@Indypersian
-[عکس]
-‏♦️خبرگزاری فارس گزارش داد زمین‌لرزه‌ای به بزرگی ۳.۵ چهارشنبه‌شب دوم دی‌ماه، ساعت ۲۳:۵۹ به وقت محلی، حوالی جناح در استان هرمزگان را لرزاند.
-‏هنوز گزارشی از خسارات یا تلفات احتمالی این زمین‌لرزه منتشر نشده است.
-‏
-‏@indypersian
-00:43
 1405/10/03
 
 
@@ -3574,23 +3597,6 @@ src :@Navy_Iranian
 ‏
 ‏@Navy_Iranian | #A_A
 19:11
-1405/10/02
-
-
-
-
-src :@GeoPWatch
-[عکس]
-‏⚡️🇸🇦🔥 – The fire our team spotted yesterday in the Khurais Oil Processing Unit has been extinguished, per FIRMS data, but another one has popped up in the Jubail Industrial Zone.
-‏
-‏There are always tens of fire hot-spots in the Jubail area, but today an unusual one (emitting around 20x the energy of a usual hot-spot there, and much brighter) emerged in the south of the industrial area.
-‏
-‏The fire there could be related to the petrochemical tanks that sit just around the location where a METEOSTAT satellite spotted the fire.
-‏
-‏There is no way to confirm whether the fire is related to a Houthi strike or another incident.
-‏
-‏@GeoPWatch
-19:09
 1405/10/02
 
 
