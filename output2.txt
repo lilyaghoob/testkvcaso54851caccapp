@@ -1,3 +1,11 @@
+src :@Alibk3
+‏تفعيل الدفاعات الجوية قبالة سواحل الإمارات.
+14:23
+1405/10/04
+
+
+
+
 src :@tabzlive
 ‏🇫🇮❌🇷🇺 — Finnish President Alexander Stubb said the object shot down by a Finnish fighter jet over Pyhäjärvi on December 23 was most likely a Russian cruise missile.  Stubb said Finland was not deliberately targeted and faces no military threat
 14:19
@@ -3448,16 +3456,6 @@ src :@Mena_Live
 
 
 
-src :@Alibk3
-‏مصدر عسكري يمني: 
-‏
-‏تمكنت الدفاعات الجوية، من إسقاط 12 طائرة مسيّرة للعدو السعودي، حاولت استهداف المدنيين في أمانة العاصمة وعدد من المحافظات اليمنية، خلال الساعات الـ 24 الماضية.
-00:22
-1405/10/04
-
-
-
-
 src :@Americana_ir
 [عکس]
 ‏🔻آیزنکوت در پی بهبود روابط با دموکرات‌هاست
@@ -3495,15 +3493,6 @@ src :@WAR_ROOM_NEWS
 src :@naya_foriraq
 ‏العدو الأمريكي يستهدف العراق مجددا
 00:16
-1405/10/04
-
-
-
-
-src :@Alibk3
-[عکس]
-‏الدفاعات الجوية الإيرانية تدمّر طائرة مسيّرة أميركية من طراز MQM-170 جنوب جزيرة قشم.
-00:15
 1405/10/04
 
 
@@ -4284,16 +4273,6 @@ src :@GeoPWatch
 
 
 
-src :@tabzlive
-‏🇮🇷❌🇺🇸 — Iran's IRGC Aerospace Force announces intercepting a U.S. Air Force MQ-9A Reaper UCAV above the northwestern Persian Gulf with electronic warfare. 
-‏
-‏IRGC Aerospace Force also claims two additional USAF MQ-9A Reaper UCAVs being controlled from Ali Al-Salem AB, Kuwait launched AGM-114 Hellfire air-to-surface missiles towards the wreckage of the downed MQ-9A, likely to prevent Iran from taking what would be a far more intact and easier to reverse-engineer airframe than ones shot down by surface-to-air systems.
-21:27
-1405/10/03
-
-
-
-
 src :@tglobaleye
 [عکس]
 ‏#BREAKING | 🇮🇱 🇺🇸 — Israeli Prime Minister Eisenkot tells Mossad 'important months lie ahead, be prepared,' invites Netanyahu for briefing on Trump meeting.
@@ -4327,14 +4306,6 @@ src :@Shin_Persian
 ‏
 ‏𝕏  ·  @shin_persian
 21:25
-1405/10/03
-
-
-
-
-src :@tabzlive
-‏🇰🇼🇮🇷⚡️ — Alerts have been activated in Kuwait in the last 50 minutes due to incoming drone attacks.
-21:21
 1405/10/03
 
 
@@ -5376,19 +5347,6 @@ src :@thewarreporter
 
 
 
-src :@OSINTWarfare
-[عکس]
-‏🇹🇷🇷🇺⚡️ — Turkey’s Ministry of National Defence has confirmed that it has begun the process of relinquishing ownership of its Russian-made S-400 air defense systems.
-‏
-‏The move is intended to pave the way for parallel efforts to lift US CAATSA sanctions and remove legal obstacles to Turkey’s acquisition of F-35A multirole fighters.
-‏
-‏The ministry has not disclosed where the S-400 systems will be transferred or provided a timeline for the process.
-16:33
-1405/10/03
-
-
-
-
 src :@Parvazdaroj
 ‏Parvaz dar oj pinned a photo
 16:17
@@ -5768,14 +5726,4 @@ src :@Shin_Persian
 ‏
 ‏𝕏  ·  @shin_persian
 14:29
-1405/10/03
-
-
-
-
-src :@bricsnews
-‏JUST IN: 🇦🇷🇺🇸 Argentinian President Javier Milei says President Trump will help Argentina take control of the Falkland Islands.
-‏
-‏@BRICSNews
-14:24
 1405/10/03
