@@ -729,16 +729,6 @@ src :@IranintlTV
 
 
 
-src :@IranintlTV
-[فایل]
-‏🎧نسخه صوتی اخبار شبانگاهی | پنجشنبه ۳ دی
-‏@iranintlTV
-02:51
-1405/10/04
-
-
-
-
 src :@Fighter_Radar
 ‏ترامپ:
 ‏
