@@ -2284,15 +2284,6 @@ src :@Indypersian
 
 
 
-src :@wfwitness
-[عکس]
-‏⚡️🇺🇸 Flight-tracking data indicates that at least seven US Air Force aerial refuelling aircraft were redeployed towards Florida on December 25.  The aircraft include six KC-135 Stratotankers bound for MacDill Air Force Base and one KC-46 Pegasus bound for…
-06:12
-1405/10/05
-
-
-
-
 src :@BellumActaNews
 [عکس]
 ‏🇺🇸🇨🇺🪖🚫 — The United States Federal Aviation Administration (FAA) announces a restriction on air traffic in Miami and nearby airports due to “special operations” until December 27 at 2:00 AM.
