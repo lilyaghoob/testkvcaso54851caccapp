@@ -1,6 +1,6 @@
 src :@GeoPWatch
 [عکس]
-‏🇮🇱❌🇵🇸🇵🇸 – Palestinian sources have confirmed the death of Shakib al-Awiwi, a top Hamas commander, after the IDF strike in Gaza City's Rimal neighborhood.
+‏🇮🇱❌🇵🇸🇵🇸 – Palestinian sources have confirmed the death of Shakib al-Awiwi, a top AlQassam Brigades commander, after the IDF strike in Gaza City's Rimal neighborhood.
 ‏
 ‏@GeoPWatch
 21:40
@@ -132,7 +132,7 @@ src :@MilitarryWorld
 
 
 src :@GeoPWatch
-‏🇮🇱❌🇵🇸 – The IDF announced it struck a "senior" member of Hamas in the Gaza Strip, with additional details to follow.  @GeoPWatch
+‏🇮🇱❌🇵🇸 – The IDF announced it struck a "senior" member of the AlQassam Brigades in the Gaza Strip, with additional details to follow.  @GeoPWatch
 21:25
 1405/10/05
 
@@ -347,7 +347,7 @@ src :@USAMRYDATA
 
 
 src :@GeoPWatch
-‏🇮🇱❌🇵🇸 – The IDF announced it struck a "senior" member of Hamas in the Gaza Strip, with additional details to follow.
+‏🇮🇱❌🇵🇸 – The IDF announced it struck a "senior" member of the AlQassam Brigades in the Gaza Strip, with additional details to follow.
 ‏
 ‏@GeoPWatch
 21:06
@@ -2355,19 +2355,6 @@ src :@rnintel
 
 
 
-src :@ClashReport
-[عکس]
-‏At least 16 researchers and engineers have left leading AI labs since February 2026.
-‏
-‏Many leaving OpenAI, Anthropic and Google DeepMind warned that AI is advancing faster than humanity can learn to control it.
-‏
-‏READ MORE
-17:50
-1405/10/05
-
-
-
-
 src :@tabzlive
 ‏🇮🇶🇮🇶⚡️ — Iraq’s Counter-Terrorism Service has vowed to respond with an “iron hand” against anyone threatening national security or constitutional institutions, citing actions by “some outlaws” and offenses against the state and commander-in-chief.
 17:49
@@ -2438,17 +2425,6 @@ src :@thewarreporter
 ‏The state does not negotiate, does not succumb to blackmail, and does not back down. Those who choose to confront the law must bear the consequences of their actions".
 ‏
 ‏@TheWarReporter
-17:36
-1405/10/05
-
-
-
-
-src :@ClashReport
-[عکس]
-‏North Korean hackers used ChatGPT, Claude, Gemini and Grok throughout a crypto theft scheme, a Wall Street Journal investigation found.
-‏
-‏READ MORE
 17:36
 1405/10/05
 
@@ -2938,16 +2914,6 @@ src :@didarnews1
 
 
 
-src :@jangaavaran1390
-‏تایمز می‌گوید ناامیدی بسیار زیادی بین رهبران غربی و حتی خود نزدیکان ترامپ در مورد پوتین وجود دارد 
-‏ترامپ در مورد دو روز آتش بس عید مسیحی معتقد بود که شاید پوتین آن را ادامه دهد ولی بلافاصله بعد از پایان آن روسیه صدها پهپاد و موشک را روانه اوکراین کرد 
-‏این نشریه می‌گوید که بسیاری از رهبران اروپایی معتقدند ترامپ و تیمش بازی خوردند و گول حرف‌های پوتین و نزدیکانش را
-16:45
-1405/10/05
-
-
-
-
 src :@GeoPWatch
 [عکس]
 ‏#BREAKING
@@ -3136,19 +3102,6 @@ src :@mwarmonitor
 ‏
 ‏@mwarmonitor
 16:17
-1405/10/05
-
-
-
-
-src :@ClashReport
-[عکس]
-‏Russian nationalist ideologue Alexander Dugin has cast the escalating standoff over Cuba as a contest between two great powers, raising the prospect of a Russian response in Europe. 
-‏
-‏“You take Cuba, we take Baltic States or something else,” he wrote.
-‏
-‏READ MORE
-16:15
 1405/10/05
 
 
