@@ -1,3 +1,14 @@
+src :@GeoPWatch
+[عکس]
+‏🇮🇱❌🇵🇸🇵🇸 – Palestinian sources have confirmed the death of Shakib al-Awiwi, a top Hamas commander, after the IDF strike in Gaza City's Rimal neighborhood.
+‏
+‏@GeoPWatch
+21:40
+1405/10/05
+
+
+
+
 src :@ManotoTV
 [عکس]
 ‏۲۳ سال از زمین‌لرزه پنجم دی‌ماه ۱۳۸۲ بم می‌گذرد، فاجعه‌ای که جان ده‌ها هزار نفر را گرفت و حدود ۸۰ درصد ارگ تاریخی بم، یکی از بزرگ‌ترین مجموعه‌های خشتی جهان، را ویران کرد. با وجود کمک‌های بین‌المللی و مشارکت متخصصان ایرانی و خارجی، مرمت این مجموعه همچنان ناتمام است.
@@ -294,7 +305,7 @@ src :@cataphract1
 
 
 src :@WAR_ROOM_NEWS
-‏🔴شبکه ۱۵ تلویزیون اسرائیل گزارش داد هدف حمله اخیر ارتش در نوار غزه رئیس دفتر کرانه باختری جنبش حماس بوده است این دفتر مسئولیت جذب نیرو و سازماندهی حملات علیه اسرائیل از داخل یا مبدأ کرانه باختری را بر عهده دارد
+‏🔴شبکه ۱۵ تلویزیون اسرائیل گزارش داد هدف حمله اخیر ارتش در نوار غزه شکیب العویوی رئیس دفتر کرانه باختری جنبش حماس بوده است این دفتر مسئولیت جذب نیرو و سازماندهی حملات علیه اسرائیل از داخل یا مبدأ کرانه باختری را بر عهده دارد
 ‏
 ‏🆔@WAR_ROOM_NEWS
 21:10
@@ -3170,19 +3181,6 @@ src :@Shin_Persian
 
 
 
-src :@ClashReport
-[عکس]
-‏Abiy Ahmed Lies to the World as He Fuels RSF’s Invasion of Sudan
-‏
-‏Ethiopia's Prime Minister Abiy Ahmed claims Ethiopia is neutral in Sudan’s war, despite investigations showing covert Ethiopian support for the UAE-backed RSF terror group.
-‏
-‏READ MORE
-16:12
-1405/10/05
-
-
-
-
 src :@USAMRYDATA
 [عکس]
 ‏بهترین کشتی‌های کروز جهان در سال ۲۰۲۷ معرفی شدند
@@ -3874,21 +3872,6 @@ src :@didarnews1
 ‏#دیدار_نیوز
 ‏didarnews.ir
 ‏@didarnews1| @didarnewsir
-13:46
-1405/10/05
-
-
-
-
-src :@Minas_Tirith2024
-[عکس]
-‏🎁 قرعه‌کشی ۵ اکانت ۲۰ دلاری تارس!
-‏
-‏⚡️چه برنامه‌نویس باشی و چه درگیر AI مارکتینگ و تولید محتوا، داشتن یه اعتبار بدون انقضا خیلی به کار میاد! سه‌شنبه به ۵ نفر از بچه‌های کانال، پلن پلاس تارس (معادل ۲۰ دلار) جایزه می‌دیم تا بدون دردسر VPN روی Claude، ChatGPT، Gemini و DeepSeek (از اپ رسمی خودشون یا با چت سایت تارس) استفاده کنن.
-‏
-‏با تارس تا ۹۰٪ ارزان‌تر از تعرفهٔ رسمی API به مدل‌های ترند دنیا وصل شو؛ بدون VPN، بدون محدودیت ۵ ساعته، با تضمین بن نشدن و پرداخت تومانی. 
-‏
-‏📌 یه کلیک بیشتر فاصله نداری؛ همین حالا جوین شو و شانست رو برای قرعه‌کشی سه‌شنبه امتحان کن: @tarschatai
 13:46
 1405/10/05
 
@@ -5068,14 +5051,6 @@ src :@VahidOnline
 
 
 
-src :@GeoPWatch
-‏🇮🇷❌🇰🇼🇺🇸 - Kuwait’s Ministry of Foreign Affairs have confirmed that last nights drone attack was launched by Iranian proxy groups in Iraq.   Kuwait additionally called on Prime Minister Ali al-Zaidi to take action.   @GeoPWatch
-23:09
-1405/10/04
-
-
-
-
 src :@KayhanLondonChannel
 [عکس]
 ‏‌‏ ‏
@@ -5188,16 +5163,4 @@ src :@Mena_Live
 ‏
 ‏@Mena_Live
 21:48
-1405/10/04
-
-
-
-
-src :@Shin_Persian
-‏https://x.com/mahsaalert/status/2136522883145081088?s=20
-‏
-‏اسپیس یازده امشب مهسا آلرت در مورد توان موشکی ایران و بازسازی ظرفیت هاش صحبت می کنم.
-‏آخرش هم سوالی باشه جواب میدم. 
-‏خواستید بیاید
-21:36
 1405/10/04
