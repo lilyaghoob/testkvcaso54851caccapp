@@ -3832,19 +3832,6 @@ src :@RASTAKHIZ_PERSIAN
 
 
 
-src :@ClashReport
-[عکس]
-‏A newborn with one missing kidney died without a diagnosis. 
-‏
-‏Google’s Gemini 4 Carbon searched 42 GB of DNA data and flagged a one-letter change experts call “likely diagnostic.”
-‏
-‏READ MORE
-20:01
-1405/10/04
-
-
-
-
 src :@mohem_mat
 [عکس]
 ‏روز پنجشنبه چهارم دی سال ۱۳۳۱ هواپیمای حامل کریم ساعی در نزدیکی تهران سقوط کرد و او کشته شد. او بنیان‌گذار علوم منابع طبیعی ایران و مؤسس رشته جنگلداری در ایران و پایه‌گذار سازمان جنگل‌ها و مراتع و آبخیزداری ایران و بانی ساخت پارک ساعی و کاشت درختان خیابان ولیعصر تهران بود.
@@ -3935,19 +3922,6 @@ src :@mohem_mat
 ‏
 ‏@mohem_mat
 19:47
-1405/10/04
-
-
-
-
-src :@ClashReport
-[عکس]
-‏Türkiye has reportedly begun loading its Russian-made S-400s onto a ship bound for Indonesia, with departure expected before New Year’s.
-‏
-‏The first S-400 components have been taken by road to a port and loaded onto a ship, according to CNN TÜRK.
-‏
-‏READ MORE
-19:44
 1405/10/04
 
 
