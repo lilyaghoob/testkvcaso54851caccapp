@@ -1,14 +1,28 @@
 src :@Alibk3
-‏الدفاعات الجوية الايرانية تسقط طائرة مسيرة أمريكية من طراز 170-MQM فوق قشم
-23:37
+‏رويترز عن ‏مسؤول إيراني: 
+‏
+‏إيران تلقت رسالة من أميركا لإجراء محادثات مباشرة لكننا لم نرد عليها.
+23:41
 1405/10/06
 
 
 
 
-src :@naya_foriraq
-‏اسقاط مسيرة امريكية في سماء قشم
-23:36
+src :@mohem_mat
+‏اکسیوس به نقل از چند منبع آگاه: 
+‏
+‏کاخ سفید به جمهوری‌خواهان کنگره اعلام کرده محدودیت صادرات تراشه به چین، پکن را به حمله به تایوان، یکی از مراکز اصلی تولید تراشه در جهان، سوق خواهد داد. در پیام ارسالی از طرف ترامپ، این حمله اجتناب‌ناپذیر خوانده شده است.
+‏
+‏@mohem_mat
+23:39
+1405/10/06
+
+
+
+
+src :@Alibk3
+‏الدفاعات الجوية الايرانية تسقط طائرة مسيرة أمريكية من طراز 170-MQM فوق قشم
+23:37
 1405/10/06
 
 
@@ -2646,20 +2660,6 @@ src :@ClashReport
 
 
 
-src :@mohem_mat
-‏ترامپ در تروث سوشال نوشت
-‏
-‏ بایدن و دموکرات‌ها صدها هزار سومالیایی را وارد کشور ما کردند که میلیاردها دلار از کمک‌های رفاهی مردم آمریکا را به غارت برده‌اند؛ پولی که به سومالی ارسال می‌شود و مرتباً به دست مجرمان، تروریست‌ها و افراط‌گرایان می‌رسد.
-‏
-‏برای متوقف کردن این روند و حفظ امنیت ملی آمریکا، به دولتم دستور می‌دهم ممنوعیتی بر این حواله‌های مالی از آمریکا به سومالی اعمال کند. این تصمیم به‌زودی از طریق یک فرمان اجرایی به طور کامل اجرا خواهد شد.
-‏
-‏@mohem_mat
-20:38
-1405/10/06
-
-
-
-
 src :@P_raetorio
 ‏امنیت عرضه انرژی  یکی از مسائل مهمی که اخیرا در بازار نفت نمایان تر شده قیمت آن است،اما این قیمت تابع چه عواملی است؟  افزایش یا کاهش قیمت نفت تابع 3 عامل است:1-هزینه نهایی تولید 2-رنت کمیابی نسبی 3-ریسک اخلال در عرضه  1-هزینه نهایی تولید: هزینه نهایی تولید…
 20:37
@@ -2843,20 +2843,6 @@ src :@Navy_Iranian
 
 src :@rnintel
 ‏🇮🇷🇮🇶⚡- Iranian drone strike against an Iranian Kurdish separatist group in Iraq's Kurdistan region.
-20:17
-1405/10/06
-
-
-
-
-src :@intelslava
-‏🇧🇪🇺🇦⚡️ — Ukrainian F-16s are regularly taken out of service while intercepting Russian drones, Belgian Defence Minister Theo Francken has stated.
-‏
-‏According to Francken, due to a shortage of air-to-air missiles, Ukrainian pilots are increasingly relying on their aircraft's onboard cannons to shoot down drones. However, debris from destroyed drones can damage the fighters' engines.
-‏
-‏Repairs are further complicated by a global shortage of spare parts. Francken has proposed that European NATO members purchase engines from decommissioned U.S. fighter jets stored at an aircraft boneyard in Arizona.
-‏
-‏@IntelSlava
 20:17
 1405/10/06
 
@@ -6160,22 +6146,4 @@ src :@thewarreporter
 [عکس]
 ‏🇮🇱🇱🇧🇱🇧 — An Israeli military source told Army Radio:   "The fate of the targeted Hezbollah commander in Lebanon is still being verified, with initial indications suggesting he was killed".  @TheWarReporter
 23:47
-1405/10/05
-
-
-
-
-src :@mamlekate
-[عکس]
-‏📝 «بلال ابوعیسی» فرمانده ارشد نظامی حزب‌الله توسط اسراییل در جنوب بیروت بلال شد
-‏
-‏📝 گزارش‌ها از هدف قرار گرفتن رئیس ستاد نظامی حزب‌الله لبنان توسط اسرائیل
-‏
-‏ارتش اسرائیل روز شنبه پنجم دی اعلام کرد در حمله هوایی به جنوب بیروت، یک مقام ارشد نظامی گروه حزب‌الله لبنان را هدف قرار داده است. 
-‏
-‏+ کشته شدن رئیس شاخه حماس در کرانه باختری توسط سازمان امنیت اسرائیل
-‏
-‏
-‏@mamlekate
-23:40
 1405/10/05
