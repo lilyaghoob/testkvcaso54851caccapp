@@ -1,5 +1,58 @@
+src :@didarnews1
+‏🔴ادعای ترامپ درباره ایران:
+‏
+‏🔹«ایرانی‌ها بهتر است مراقب باشند. آن‌ها دارند بیش از حد پیشروی می‌کنند و از موقعیت خود فراتر می‌روند.
+‏
+‏🔹متوجه افزایش فعالیت‌های نظامی ایران شده‌ام.»
+‏
+‏#دیدار_نیوز
+‏didarnews.ir
+‏@didarnews1| @didarnewsir
+00:24
+1405/10/07
+
+
+
+
+src :@IranintlTV
+[عکس]
+‏دونالد ترامپ، رییس‌جمهوری آمریکا، یک‌شنبه ششم دی در گفت‌وگو با فاکس‌نیوز گفت جمهوری اسلامی در حال ازسرگیری فعالیت‌های هسته‌ای خود با شدتی بیشتر از گذشته است.
+‏
+‏ترامپ خطاب به مقام‌های جمهوری اسلامی گفت: «آن‌ها در مسیری بسیار خطرناک حرکت می‌کنند، بهتر است مراقب باشند و بیش از حد توان خود پیش نروند.»
+‏
+‏او افزود در هفته‌های اخیر متوجه افزایش فعالیت‌های نظامی جمهوری اسلامی در خلیج فارس شده است و به حمله به نیروهای آمریکایی در کویت اشاره کرد.
+‏https://iranintl.com/202612274931
+00:24
+1405/10/07
+
+
+
+
 src :@Alibk3
 ‏ترامب:   طلبت من آيزنكوت تطبيع العلاقات مع سوريا لتحقيق السلام في المنطقة بأكملها.
+00:22
+1405/10/07
+
+
+
+
+src :@tabzlive
+[عکس]
+‏🇺🇸🇮🇷⚡️ — NYT has viewed an 80-page study on the U.S. Air Force's performance Operation Epic Fury commissioned by the U.S. Air Force Air Combat Command and conducted by RAND Corporation that indicates the USAF vastly underestimated the munitions needed for a large-scale campaign against Iran. USAF used twice as many munitions as forecasted by U.S. Central Command during Operation Epic Fury, and the report specifically highlighted the difficulties in replacing the JASSM air-launched cruise missile and some air-to-air missiles.
+‏
+‏The study also says the USAF didn't generate targets quick enough and did a poor job in determining how damaged/destroyed targets were after being struck due to a shortage of personnel. 
+‏
+‏CENTCOM also did not pre-position enough of its exclusive DICE communications systems prior to the start of Operation Epic Fury, causing the USAF to rely on Signal and the ChatSurfer military communications systems during communications blackouts caused by Iranian attacks that sometimes lasted up to 24 hours. These communications failures caused issues with communicating with Arab allies and was a contributing factor in the friendly-fire interception of three U.S. Air Force F-15E Strike Eagle fighter jets by a Kuwait Air Force F/A-18C Hornet fighter jet.
+00:22
+1405/10/07
+
+
+
+
+src :@intelslava
+‏🇷🇺🇺🇦⚡️ — Water supply disruptions have once again been reported in Kyiv's Holosiivskyi, Sviatoshynskyi, Shevchenkivskyi, and several other districts.
+‏
+‏@IntelSlava
 00:22
 1405/10/07
 
@@ -5045,31 +5098,6 @@ src :@Artemis_Force
 
 
 
-src :@didarnews1
-[عکس]
-‏🔻محسن رضایی: اجازه نمی‌دهیم اهداف آمریکا علیه روابط عراق و ایران محقق شود
-‏
-‏سرلشکر رضایی در دیدار با هادی العامری:
-‏
-‏🔹اگر نیروهای مقاومت در عراق حضور نداشتند، آمریکا از این کشور خارج نمی‌شد.
-‏
-‏🔹باید از هر عاملی که موجب تضعیف این وحدت الهی شکل‌گرفته میان دو ملت ایران و عراق می‌شود، جلوگیری کرد.
-‏
-‏🔹ما اجازه نمی‌دهیم اهداف آمریکا علیه روابط دو ملت محقق شوند و این توطئه‌ها نقش بر آب خواهد شد.
-‏
-‏🔹انتقام خون شهدایمان در حمله تروریستی ذی‌قار را خواهیم گرفت.
-‏
-‏#سیاسی 
-‏
-‏#دیدار_نیوز
-‏didarnews.ir
-‏@didarnews1| @didarnewsir
-11:59
-1405/10/06
-
-
-
-
 src :@bricsnews
 ‏JUST IN: 🇮🇱🇵🇸🇱🇧 Israeli Prime Minister Eisenkot says Israel carried out major assassinations in Gaza and Lebanon over the weekend and will continue operations.
 ‏
@@ -5737,17 +5765,6 @@ src :@warmonitors
 
 
 
-src :@tabzlive
-[عکس]
-‏🇨🇩 — DRC sanitary authorities declared that more than 7000 Congolese civilians died due to the ongoing Ebola epidemic in Congo.
-‏
-‏14,000 cases of Ebola infections were recorded in Congo, making a 50% fatality rate for any patient.
-02:28
-1405/10/06
-
-
-
-
 src :@VahidOnline
 [عکس]
 ‏ارتش اسرائیل تایید کرده است که بلال ابوعیسی، رئیس ستاد نظامی حزب‌الله ، را در جبل لبنان کشته است.
@@ -5875,35 +5892,4 @@ src :@bricsnews
 ‏
 ‏@BRICSNews
 00:35
-1405/10/06
-
-
-
-
-src :@cataphract1
-‏⚜طبق اعلام IDF بلال ابوعیسی، رئیس ستاد ارتش حزب‌الله، هدف حمله هوایی اسرائیل در منطقه کوه لبنان، در جنوب پایتخت بیروت، قرار گرفت.  ⚜ابوعیسی، سومین فرمانده نظامی حزب‌الله است که از آغاز جنگ، مورد هدف اسرائیل قرار گرفته است.  ⚜بر اساس گزارش رسانه‌های لبنانی،…
-00:22
-1405/10/06
-
-
-
-
-src :@thewarreporter
-‏🇺🇸🇮🇱🇱🇧🇱🇧 — The target of the Israeli assassination strike in Beirut was confirmed to be Bilal Abu Issa, Hezbollah's Chief of Staff, although it remains unclear whether he was killed in the strike.  Israel had notified the US in advance of the operation.  @TheWarReporter
-00:22
-1405/10/06
-
-
-
-
-src :@Middle_East_Spectator
-[عکس]
-‏—❗️🇮🇱/🇮🇷/🇱🇧 IDF in an official statement:
-‏
-‏‘The Air Force, under the direction of the Military Intelligence Directorate, targeted Bilal Abu Issa earlier in the Mount Lebanon area in Lebanon, to eliminate an imminent threat.
-‏
-‏Abu Issa assumed the position of Chief of Staff of Hezbollah about a year ago, succeeding Haitham Ali Tabatabai, who was assassinated in November of last year.’
-‏
-‏@Middle_East_Spectator
-00:22
 1405/10/06
