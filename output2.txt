@@ -1,5 +1,69 @@
+src :@OSINTWarfare
+‏🇮🇱❌🇱🇧🇱🇧 — Israeli sources have denied any Israeli involvement in the reported incidents in Beirut.
+‏
+‏@IntelSlava
+03:23
+1405/10/07
+
+
+
+
+src :@naya_foriraq
+‏مسؤول عسكري إسرائيلي يزعم: أن الجيش الإسرائيلي لم ينفذ غارة جوية في بيروت.
+03:21
+1405/10/07
+
+
+
+
+src :@GeoPWatch
+‏🇮🇱⁉️🇱🇧🇱🇧 – Israeli journalist Barak Betesh suggested the attack may have been launched by Hezbollah, but this does not make much sense.
+‏
+‏Israeli aircraft were reported over Beirut immediately after the explosions, not later, so they were already deployed over the area.
+‏
+‏@GeoPWatch
+03:20
+1405/10/07
+
+
+
+
+src :@wfwitness
+‏⚡️🇱🇧 Footage as well as a testimony from a caller on the scene:  "A major fire has broken out in the targeted apartment, which has spread throughout the building; consequently, we need a number of fire trucks and a significant effort from emergency and firefighting…
+03:20
+1405/10/07
+
+
+
+
 src :@Alibk3
 ‏لحظة العدوان الصهيوني في الضاحية
+03:19
+1405/10/07
+
+
+
+
+src :@tabzlive
+‏🇮🇱🇱🇧⚡️ — Israeli Air Force fighter jets are approaching Beirut.
+‏
+‏A note that, despite very odd denials, it is our assessment the Israeli Air Force conducted airstrikes against Dahieh.
+03:19
+1405/10/07
+
+
+
+
+src :@Alibk3
+‏لحظة العدوان الصهيوني في الضاحية
+03:17
+1405/10/07
+
+
+
+
+src :@tabzlive
+‏🇮🇱⚡️ — Channel 12 denies an Israeli Air Force airstrike against Beirut, Lebanon.
 03:17
 1405/10/07
 
@@ -10,6 +74,14 @@ src :@GeoPWatch
 ‏🇮🇱⁉️🇱🇧🇱🇧 – Axios' and Channel12's Barak Ravid said an IDF official told him Israel is not behind the explosions in Beirut.
 ‏
 ‏@GeoPWatch
+03:17
+1405/10/07
+
+
+
+
+src :@rnintel
+‏🇱🇧🇮🇱 - Initial reports, an underground facility was struck that was located beneath multiple buildings in southern Beirut, raising speculation that the attacks were assassination strikes.
 03:17
 1405/10/07
 
@@ -151,16 +223,6 @@ src :@GeoPWatch
 
 src :@naya_foriraq
 ‏أطفال ونساء ضمن الشهداء والجرحى نتيجة عدوان صهيوني غاشم طال مبنى سكني في الضاحية الجنوبية لبيروت.
-03:08
-1405/10/07
-
-
-
-
-src :@Mena_Live
-‏Israeli-fired Bunker Busters used in Attack In Dahiye, Beirut Moments ago.
-‏
-‏@Mena_Live
 03:08
 1405/10/07
 
@@ -618,14 +680,6 @@ src :@OSINTWarfare
 ‏
 ‏📡 | @sigintt
 02:08
-1405/10/07
-
-
-
-
-src :@Alibk3
-‏توقف حركة الملاحة الجوية في مطار الرياض جراء هجوم يمني.
-02:07
 1405/10/07
 
 
@@ -1206,22 +1260,6 @@ src :@ClashReport
 
 
 
-src :@tabzlive
-‏🇺🇸❌🇨🇺 — President Trump told Fox News in a phone call interview that Cuba is building missiles and UAVs and has them deployed throughout the country, adding that this raises the possibility of Cuba as a potential military threat towards the United States and…
-00:42
-1405/10/07
-
-
-
-
-src :@tabzlive
-‏🇺🇸❌🇨🇺 — President Trump told Fox News in a phone call interview that Cuba is building missiles and UAVs and has them deployed throughout the country, adding that this raises the possibility of Cuba as a potential military threat towards the United States and he is "not happy". Trump said this is an opportunity to "free Cuba" without elaborating.
-00:41
-1405/10/07
-
-
-
-
 src :@cataphract1
 [عکس]
 ‏💢ضربه به کارخانه تولید قطعات اسکندر و کینژال در بریانسک ؛ اوکراین نخستین حمله ترکیبی خود به عمق روسیه با موشک های بالستیک و کروز بومی را انجام داد 
@@ -1441,14 +1479,6 @@ src :@thewarreporter
 ‏Neither Kyiv nor Damascus has publicly confirmed the involvement.
 ‏
 ‏@TheWarReporter
-00:14
-1405/10/07
-
-
-
-
-src :@naya_foriraq
-‏🇺🇸🇮🇷ترامب: يجب على الإيرانيين أن يكونوا حذرين. إنهم يبالغون في تصرفاتهم، لقد لاحظت زيادة في النشاط العسكري من جانب الإيرانيين.  https://t.me/naya_foriraq
 00:14
 1405/10/07
 
@@ -3684,14 +3714,6 @@ src :@Navy_Iranian
 
 
 
-src :@rnintel
-‏🇮🇷🇮🇶⚡- Iranian drone strike against an Iranian Kurdish separatist group in Iraq's Kurdistan region.
-20:17
-1405/10/06
-
-
-
-
 src :@jangaavaran1390
 ‏نیویورک‌تایمز: اختلال در ارتباطات و کاهش ذخایر تسلیحاتی آمریکا در جنگ با ایران
 ‏
@@ -5878,21 +5900,4 @@ src :@bricsnews
 ‏
 ‏@BRICSNews
 04:10
-1405/10/06
-
-
-
-
-src :@rus_cosmos
-[عکس]
-‏تبدیل کبوتر به جاسوس توسط روسیه
-‏
-‏متخصصین شرکت روسی فناوری اعصاب "نیری" موفق شدند با پیوند رابط عصبی به کبوترها، آن‌ها را به زیست‌پهپاد تبدیل کنند. بر اساس اعلام سازندگان، از سر پرنده سیمی از رابط عصبی خارج می‌شود، روی پشت کبوتر کوله‌پشتی با کنترلر و صفحه خورشیدی نصب شده و روی سینه‌اش دوربین قرار دارد؛ الکترودهای داخل مغز به یک محرک متصل است و کارور با ارسال سیگنال، مسیر پرواز را هدایت می‌کند.
-‏
-‏ بنابر اعلام شرکت سازنده، این شرکت از نوامبر ۲۰۲۶ فروش عکس‌های هوایی گرفته شده با این پرندگان در روسیه به قیمت از ۳۰۰ هزار روبل (۳ هزار دلار) به ازای هر کیلومتر مربع را آغاز کرده و در این دوره، کبوترها بیش از ۱۰۰ پرواز انجام داده‌اند و بیش از ۱۰۰۰ عکس گرفته‌اند. 
-‏
-‏هدایت پرندگان از فاصله بیش از ۱۰۰ کیلومتری انجام شده و زیست‌پهپادها توانایی پرواز بدون توقف تا ۴۰۰ کیلومتر در روز را دارند.
-‏
-‏@rus_cosmos
-03:17
 1405/10/06
