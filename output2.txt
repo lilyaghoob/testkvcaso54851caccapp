@@ -1,3 +1,48 @@
+src :@samueltarikh
+‏خبرگزاری های چین اعلام کردند:
+‏ساعاتی پیش سفارت چین در کوبا به طور موقت تخلیه شده است.
+02:10
+1405/10/07
+
+
+
+
+src :@samueltarikh
+‏پایگاه های هوایی آمریکا به طور ناگهانی تمام مرخصی های تعطیلات کریسمس را لغو کردند و به حالت آماده باش اضطراری درآمدند.
+02:10
+1405/10/07
+
+
+
+
+src :@rnintel
+‏🇾🇪🇸🇦⚡️- Ongoing drone attack against Riyadh, the capital of Saudi Arabia, by Ansarullah.
+‏
+‏Flights have been suspended in Riyadh.
+02:09
+1405/10/07
+
+
+
+
+src :@tabzlive
+‏🇮🇶🇮🇶⚡️ — Kata'ib Hezbollah-owned Sabereen News reports a special force unit attempted to enter Harakat Hezbollah al-Nujaba's facility in Jurf al-Naddaf, Baghdad and withdrew after clashes occured.   However, Kata'ib Sayyid al-Shuhada owned Sonia, citing a…
+02:08
+1405/10/07
+
+
+
+
+src :@OSINTWarfare
+‏📶/🇸🇩 — Radio traffic reports of a downed drone, appears to be a surveillance drone rather than a typical FPV drone.
+‏
+‏📡 | @sigintt
+02:08
+1405/10/07
+
+
+
+
 src :@Alibk3
 ‏توقف حركة الملاحة الجوية في مطار الرياض جراء هجوم يمني.
 02:07
@@ -18,7 +63,9 @@ src :@tglobaleye
 
 
 src :@naya_foriraq
-‏انفجارات في  الرياض
+‏🇸🇦دوي إنفجارات في العاصمة السعودية الرياض.
+‏
+‏https://t.me/naya_foriraq
 02:06
 1405/10/07
 
@@ -26,7 +73,9 @@ src :@naya_foriraq
 
 
 src :@naya_foriraq
-‏انفجارات عنيفة تدوي غرب السعودية بعد استهدافها بالطيران المسيّر
+‏🇸🇦انفجارات عنيفة تدوي غرب السعودية بعد استهدافها بالطيران المسيّر
+‏
+‏https://t.me/naya_foriraq
 02:05
 1405/10/07
 
@@ -101,7 +150,7 @@ src :@tabzlive
 
 
 src :@rnintel
-‏🇺🇸⚡- NOTAM for Moody Air Force Base, southern Georgia, moves to round-the-clock operations through January 1 and scraped any planned holidays.
+‏🇺🇸⚡️- NOTAM for Moody Air Force Base, southern Georgia, moves to round-the-clock operations through January 1 and scrapped any planned holidays.
 01:54
 1405/10/07
 
@@ -177,7 +226,7 @@ src :@tabzlive
 
 
 src :@rnintel
-‏🇺🇸⚡- NOTAM for Moody Air Force Base, southern Georgia, moves to round-the-clock operations through January 1 and scraped any planned holidays.
+‏🇺🇸⚡️- NOTAM for Moody Air Force Base, southern Georgia, moves to round-the-clock operations through January 1 and scrapped any planned holidays.
 01:47
 1405/10/07
 
@@ -4336,14 +4385,6 @@ src :@defence_news
 
 
 
-src :@rnintel
-‏🇮🇷 - Iranian attacks on maritime shipping, 22 December:  Iran struck: - LNG carrier GASLOG GREECE in the Gulf of Oman, - LNG carrier AL-SHAMAL in the Gulf of Oman, - An unidentified LPG tanker in the Gulf of Oman, - An unidentified dry-cargo vessel in the…
-16:36
-1405/10/06
-
-
-
-
 src :@Americana_ir
 [عکس]
 ‏🔻گزارش فاکس‌نیوز از پایگاه‌های عملیاتی آمریکا در منطقه کارائیب
@@ -4592,17 +4633,6 @@ src :@tglobaleye
 ‏
 ‏🌐 — The Global Eye | Subscribe ✈️
 15:41
-1405/10/06
-
-
-
-
-src :@tglobaleye
-[عکس]
-‏#BREAKING | 🇺🇸 🇨🇺 — EXCLUSIVE: U.S. weighs strike on Cuba's drone fleet, U.S. source tells The Global Eye.
-‏
-‏🌐 — The Global Eye | Subscribe ✈️
-15:38
 1405/10/06
 
 
@@ -5777,15 +5807,6 @@ src :@Middle_East_Spectator
 
 
 
-src :@tabzlive
-[عکس]
-‏🇮🇱❌🇱🇧🇱🇧 — The Israeli assassination strike in Dohat El Hoss targeted Hezbollah's Chief of Staff, according to i24NEWS and Channel 14.
-07:52
-1405/10/06
-
-
-
-
 src :@GeoPWatch
 ‏🇮🇱❌🇱🇧 – Hezbollah also announced the funeral procession for Abu Issa will be held December 27 at 2:30 PM at the Sayyid al-Shuhada complex in southern Beirut.
 ‏
@@ -5996,14 +6017,4 @@ src :@rus_cosmos
 ‏
 ‏@rus_cosmos
 03:17
-1405/10/06
-
-
-
-
-src :@warmonitors
-‏⚡Israeli ambulance service: 67 people, including 16 police officers, injured during anti-government demonstrations and riots in Tel Aviv
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-02:33
 1405/10/06
