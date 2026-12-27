@@ -1,3 +1,16 @@
+src :@Artemis_Force
+[عکس]
+‏سپاه تفنگداران دریایی ایالات متحده شروع به استفاده از یک قایق خودکار کرده است. پرسنل گردان سوم، گروه سوم پشتیبانی لجستیکی، مستقر در پایگاه دریایی ناها در اوکیناوا، تمرین‌های مربوط به کنترل، بارگیری، نگهداری فنی و مانور در آب‌های کم‌عمق را انجام دادند، و سپس به طور کامل از راه دور، این دستگاه را در آب‌های آزاد و بدون حضور خدمه در آن، کنترل کردند. 
+‏
+‏این قایق برای انتقال مخفیانه مهمات، سوخت، مواد غذایی، آب، تجهیزات پزشکی و قطعات یدکی به واحدهای مستقر در جزایر زنجیره‌ای اقیانوس آرام طراحی شده است.
+‏
+‏@artemis_force
+20:04
+1405/10/06
+
+
+
+
 src :@Indypersian
 ‏♦️ نوشیدن آب گرم برای سلامتی بهتر است یا آب سرد؟
 ‏
@@ -1670,23 +1683,6 @@ src :@naya_foriraq
 ‏
 ‏https://t.me/naya_foriraq
 16:49
-1405/10/06
-
-
-
-
-src :@mohem_mat
-[عکس]
-‏رقابت چپ‌های لائیک و اسلام‌گراها بر سر رادیکالیسم
-‏
-‏مجله «کتاب روزآروز» که با گرایش چپ مارکسیستی فعالیت می‌کند در شماره اخیر خود به بررسی کتاب انقلابیون پرداخته و نوشته است: چطور در کمتر از یک دهه، میدان مبارزه و اعتراض در خاورمیانه از دست چریک‌های مارکسیست و سکولار خارج شد و به دست اسلام‌گراییِ افتاد؟ کتاب «انقلابیون» دقیقاً سراغ همین گذار سرنوشت‌ساز می‌رود. 
-‏
-‏این نشریه این سئوال را مطرح کرده که مهم‌ترین خطای محاسبهٔ چپ در دههٔ ۷۰ میلادی چه بود که میدان را به رقیب واگذار کرد؟
-‏
-‏کتاب روزآروز به سردبیری و مدیر مسئولی متین غفاریان منتشر می‌شود.
-‏
-‏@JournalistsClub1
-16:47
 1405/10/06
 
 
@@ -5026,14 +5022,6 @@ src :@cataphract1
 
 
 
-src :@Minas_Tirith2024
-‏فرمانده کشته شده حزب‌الله بلال ابوعیسی بوده است.
-23:30
-1405/10/05
-
-
-
-
 src :@GeoPWatch
 ‏🇮🇱❌🇱🇧🇱🇧 – Regional analysts project the assassination of Bilal could cause both an escalation with Iran and a "wave of civil disobedience" in Lebanon, likely referring to renewed protests and unrest by Hezbollah supporters.
 ‏
@@ -5049,20 +5037,6 @@ src :@Middle_East_Spectator
 ‏
 ‏@Middle_East_Spectator
 23:27
-1405/10/05
-
-
-
-
-src :@didarnews1
-‏🔴فوری 
-‏
-‏🔹ارتش اسرائیل حمله ای را در جبل لبنان با هدف ترور یک فرمانده ارشد حزب الله انجام داده است 
-‏
-‏#دیدار_نیوز
-‏didarnews.ir
-‏@didarnews1| @didarnewsir
-23:24
 1405/10/05
 
 
@@ -5183,16 +5157,6 @@ src :@Middle_East_Spectator
 
 
 
-src :@Middle_East_Spectator
-‏—❗️🇮🇱/🇱🇧/🇮🇷 BREAKING: Israeli media report that the target of the assassination is Hezbollah’s Chief of Staff, its second most senior figure
-‏
-‏@Middle_East_Spectator
-23:16
-1405/10/05
-
-
-
-
 src :@Shin_Persian
 [عکس]
 ‏Shin  @hey_itsmyturn  Initial reports suggest that the targeted individual in southern Beirut was Hezbollah's Chief of Staff, not confirmed so far.  ترجمه خودکار فارسی  گزارش‌های اولیه حاکی از آن است که فرد هدف قرار گرفته در جنوب بیروت، رئیس ستاد حزب‌الله…
@@ -5223,14 +5187,6 @@ src :@Shin_Persian
 ‏
 ‏𝕏  ·  @shin_persian
 23:15
-1405/10/05
-
-
-
-
-src :@Middle_East_Spectator
-‏It’s a very senior figure. Possibly Hezbollah’s Chief of Staff.
-23:14
 1405/10/05
 
 
