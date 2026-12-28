@@ -1,6 +1,22 @@
-src :@naya_foriraq
-‏دمرت القوات الأمريكية طائرة مسيرة بحرية إيرانية، يُشتبه في أنها كانت تحاول زرع ألغام في مضيق هرمز يوم 28 ديسمبر. وكان الحرس الثوري الإيراني قد أطلقها من المنطقة الساحلية الوسطى في إيران.
-03:02
+src :@Indypersian
+[عکس]
+‏♦️منابع به العربیه انگلیسی گفته‌اند پس از آنکه واشنگتن تخلف یکی از بانک‌های پاکستان از تحریم‌ها علیه جمهوری اسلامی را شناسایی کرد، بانک‌های پاکستان کارت‌های بانکی شماری از مشتریان ایرانی را مسدود کرده‌اند.
+‏به گفته این منابع، اسلام‌آباد در پی فشار آمریکا برای اجرای تحریم‌ها، اقدامات محدودکننده علیه تهران را افزایش داده است.
+‏همچنین دستورهایی در سطوح عالی پاکستان برای کاهش دیدارها و رایزنی‌های تجاری با مقامات تهران صادر شده است.
+‏منابع می‌گویند پاکستان علاوه بر این، ورود کالاهای ایرانی از گذرگاه‌های مرزی تفتان و گبد را ممنوع کرده است.
+‏
+‏@indypersian
+03:05
+1405/10/08
+
+
+
+
+src :@OSINTWarfare
+‏🇺🇸🇨🇺⚡️ — U.S. intelligence sources have dismissed the Trump administration’s claim that Cuba’s drone program poses a direct threat to the United States, describing the island’s domestically produced drones as rudimentary, hobbyist-level systems.
+‏
+‏Four sources expressed skepticism, with two calling the administration’s assessment “bullshit” and a third describing the strikes as “so f**king stupid.”
+03:03
 1405/10/08
 
 
@@ -30,7 +46,7 @@ src :@Shin_Persian
 
 src :@Navy_Iranian
 [عکس]
-‏البته روند بارگیری که هفته گذشته یک افزایش داشت ( دلایلش توضیح دادیم ) در هفته گذشته از اوج شروع به کاهش پیدا کردن کرده 
+‏البته روند بارگیری که دو هفته گذشته یک افزایش داشت ( دلایلش توضیح دادیم ) در هفته گذشته از اوج شروع به کاهش پیدا کردن کرده 
 ‏
 ‏با این تفاسیر احتمالا شاهد تغییرات و نوسانات باشیم ، البته باید دانست که این آمار بعدا با تغییراتی همراه خواهد بود 
 ‏
@@ -2431,21 +2447,6 @@ src :@Navy_Iranian
 
 
 
-src :@Indypersian
-[عکس]
-‏♦️بر اساس داده‌های سامانهٔ جهانی پایش کیفیت هوا «آی‌کیو ایر» (IQAir)، تهران روز دوشنبه هفتم دی با ثبت شاخص کیفیت هوای ۱۸۶، در رتبهٔ هفتم آلوده‌ترین شهرهای بزرگ جهان قرار گرفت. این شاخص بیانگر وضعیت ناسالم هوا برای تمامی گروه‌های جامعه است.
-‏
-‏در این رتبه‌بندی، بیشکک، پایتخت قرقیزستان، با شاخص ۴۶۴ در جایگاه نخست قرار گرفت و شهرهای کلکته در هند، داکا در بنگلادش، لاهور در پاکستان، آلماتی در قزاقستان و کاتماندو در نپال، در رتبه‌های دوم تا ششم قرار گرفتند.
-‏
-‏در چنین شرایطی توصیه می‌شود شهروندان، به‌ویژه کودکان، سالمندان و افراد مبتلا به بیماری‌های قلبی و تنفسی، از فعالیت‌های طولانی‌مدت در فضای باز خودداری کنند.
-‏
-‏@indypersian
-22:29
-1405/10/07
-
-
-
-
 src :@Navy_Iranian
 [عکس]
 ‏⚠️ وسط پروژهٔ نهایی یا آمادگی امتحان، بدترین اتفاق بن شدن اکانت Claude یا قطع شدن VPNـه؛ اون هم وقتی دیگه فرصتی برای ساختن اکانت جدید نیست.
@@ -3518,20 +3519,6 @@ src :@intelslava
 ‏He also claims he "hasn't even heard" that the US attack against Cuba violates international law.
 ‏
 ‏@IntelSlava
-20:44
-1405/10/07
-
-
-
-
-src :@intelslava
-‏🇫🇮🇷🇺 Finnish President Stubb called Putin.
-‏
-‏Putin acknowledged that the missile that violated Finnish airspace on December 23 was Russian and entered the country's territory due to a technical malfunction
-‏
-‏- reports the Office of the President of Finland.
-‏
-‏Alexander Stubb emphasized that such incidents must not happen again.
 20:44
 1405/10/07
 
@@ -5237,14 +5224,6 @@ src :@Farsi_Iranwire
 ‏
 ‏@Farsi_Iranwire
 17:08
-1405/10/07
-
-
-
-
-src :@Shin_Persian
-‏↩️ Quoted tweet: Carlos F. de Cossio  @CarlosFdeCossio  ¡PATRIA O MUERTE, VENCEREMOS!  ↩️ Quoted tweet — see the post below for the reply.  English  HOMELAND OR DEATH, WE SHALL OVERCOME!  ↩️ توییت نقل‌قول شده — برای پاسخ، پست زیر را ببینید.  ترجمه خودکار فارسی…
-17:06
 1405/10/07
 
 
