@@ -1,7 +1,39 @@
+src :@WAR_ROOM_NEWS
+‏🔴وزارت امور خارجه بریتانیا به شهروندان خود توصیه کرده است که از هرگونه سفر به کوبا خودداری کنند.
+‏
+‏
+‏🆔@WAR_ROOM_NEWS
+01:55
+1405/10/08
+
+
+
+
+src :@rnintel
+‏🇬🇧🇨🇺⚡- UK Foreign Office has advised its citizens against all travel to Cuba.
+01:53
+1405/10/08
+
+
+
+
 src :@tabzlive
 ‏We don't know if the UAVs are Cuban, American, or hobbyist.
 ‏
 ‏We are watching this situation very closely.
+01:52
+1405/10/08
+
+
+
+
+src :@WAR_ROOM_NEWS
+‏فرودگاه میامی:
+‏
+‏🔴به دلیل مسائل امنیتی، محدودیت‌هایی جزئی بر فعالیت‌های فرودگاه بین‌المللی میامی در فلوریدا اعمال شده است.
+‏
+‏
+‏🆔@WAR_ROOM_NEWS
 01:52
 1405/10/08
 
@@ -65,6 +97,7 @@ src :@tabzlive
 
 
 src :@naya_foriraq
+[عکس]
 ‏تحذير للطيران الجوي:ضرورة تجنب منطقة معلومات الطيران في هافاناوذلك نظراً لوجود وضعٍ ينطوي على مخاطر في كوبا الإشارة إلى احتمالية استخدام أسلحة مضادة للطائرات وتكثيف الأنشطة العسكرية  https://t.me/naya_foriraq
 01:50
 1405/10/08
@@ -1919,14 +1952,6 @@ src :@rnintel
 
 
 
-src :@rnintel
-‏🇺🇸🇨🇺⚡- "The Cuban Armed Forces are at full combat readiness," - Miguel Diaz-Canel, Cuba's unelected communist leader.
-22:34
-1405/10/07
-
-
-
-
 src :@P_raetorio
 ‏ساعتی قبل چند انفجار بزرگ، ضاحیه بیروت را لرزاند. منابع رسانه‌ای اسرائیلی، دست داشتن ارتش این کشور در این انفجارها را تکذیب کرده‌اند.
 22:33
@@ -2238,23 +2263,6 @@ src :@Americana_ir
 ‏
 ‏🆔 @Americana_ir
 22:09
-1405/10/07
-
-
-
-
-src :@IranintlTV
-[عکس]
-‏🔻سهراب بختیاری‌زاده، سرمربی استقلال، دیدار این تیم مقابل خیبر خرم‌آباد را برای هر دو تیم مهم دانست و گفت استقلال با حفظ آرامش و تمرکز می‌تواند حریف خود را شکست دهد.
-‏
-‏🔹️بختیاری‌زاده در نشست خبری پیش از این مسابقه گفت: «هر دو تیم و کادر فنی آنها شناخت کافی از نقاط ضعف و قوت یکدیگر دارند. با احترام به تیم خوب خیبر، اگر آرامش و تمرکز لازم را داشته باشیم، می‌توانیم با ارائه یک بازی خوب این تیم را شکست دهیم.»
-‏
-‏🔹️او استفاده از موقعیت‌های گل‌زنی را یکی از عوامل تعیین‌کننده نتیجه دانست و گفت: «هر تیمی که بتواند از موقعیت‌هایش استفاده کند و بر کار خود متمرکز باشد، شانس بیشتری برای موفقیت خواهد داشت.»
-‏
-‏🔹️سرمربی استقلال با اشاره به تاثیر فضای ورزشگاه تختی گفت: «با توجه به اهمیت مسابقه و انرژی‌ای که ورزشگاه تختی به تیم‌ها منتقل می‌کند، لازم است آرامش خود را حفظ کنیم و با تمرکز بیشتری به میدان برویم. امیدوارم فوتبال خوبی ارائه کنیم و به نتیجه دلخواه برسیم.»
-‏
-‏@iranintltvsport
-22:07
 1405/10/07
 
 
@@ -4406,16 +4414,6 @@ src :@ManotoTV
 
 
 
-src :@WAR_ROOM_NEWS
-‏شبکه ان‌بی‌سی گزارش داد ترامپ، رئیس‌جمهور آمریکا، احتمال انجام حملات نظامی بیشتر علیه کوبا را رد نکرده و در پاسخ به پرسش خبرنگاران در این باره گفته است باید دید چه اتفاقی می افتد
-‏
-‏🆔@WAR_ROOM_NEWS
-18:25
-1405/10/07
-
-
-
-
 src :@bricsnews
 ‏JUST IN: 🇨🇺🇺🇸 Cuba to expel US diplomats from Havana following attacks.
 ‏
@@ -4845,17 +4843,6 @@ src :@Exciton_missile_program
 ‏ساختمان صنایع نظامی واقع در هاوانا پس از حمله جنگنده‌های آمریکایی
 ‏
 ‏@P_raetorio
-17:44
-1405/10/07
-
-
-
-
-src :@WAR_ROOM_NEWS
-[عکس]
-‏تصاویری از تخریب تاسیسات کشتی سازی در پی حملات هوایی امریکا در هاوانا کوبا
-‏
-‏🆔@WAR_ROOM_NEWS
 17:44
 1405/10/07
 
@@ -6885,36 +6872,4 @@ src :@samueltarikh
 src :@samueltarikh
 ‏پایگاه های هوایی آمریکا به طور ناگهانی تمام مرخصی های تعطیلات کریسمس را لغو کردند و به حالت آماده باش اضطراری درآمدند.
 02:10
-1405/10/07
-
-
-
-
-src :@thewarreporter
-‏🇺🇸🇮🇱🇮🇷 — US President Trump:
-‏
-‏"Gadi Eisenkot and Netanyahu are twins on a variety of topics, including Iran".
-‏
-‏@TheWarReporter
-01:53
-1405/10/07
-
-
-
-
-src :@thewarreporter
-‏🇺🇸🇮🇱🇸🇾 — US President Trump:
-‏
-‏"I asked Gadi Eisenkot to normalize ties with Syria".
-‏
-‏@TheWarReporter
-01:53
-1405/10/07
-
-
-
-
-src :@thewarreporter
-‏🇮🇱🇱🇧🇱🇧 — Hezbollah has confirmed that its Chief of Staff, Mohammad Ali Sharaf, also known as 'Hajj Abu Issa', was killed in an Israeli strike in Dohat El Hoss.   @TheWarReporter
-01:52
 1405/10/07
