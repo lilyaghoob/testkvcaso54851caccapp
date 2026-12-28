@@ -1,5 +1,63 @@
 src :@GeoPWatch
 [عکس]
+‏🇺🇸❌🇨🇺 - The lead KC-135T Stratotanker's (116th ARS) location is inaccurate and has now gone dark. 
+‏
+‏It is unclear where the tanker is flying - FlightRadar's location is incorrect.
+‏
+‏@GeoPWatch
+10:31
+1405/10/07
+
+
+
+
+src :@WAR_ROOM_NEWS
+[عکس]
+‏طی چند روز گذشته، ارتش اسرائیل (IDF) تعدادی از تروریست‌های وابسته به سازمان‌های حماس و جهاد اسلامی فلسطین را طی حملات هدفمند از پای درآورد.چه است
+‏
+‏🆔@WAR_ROOM_NEWS
+10:31
+1405/10/07
+
+
+
+
+src :@Farsi_Iranwire
+[عکس]
+‏«مای ساتو»، گزارشگر ویژه سازمان ملل متحد در امور حقوق بشر ایران، دوشنبه ۷دی۱۴۰۵، هم‌زمان با نخستین سالگرد آغاز اعتراضات سراسری دی۱۴۰۴، خواستار پایان دادن به چرخه اعتراض، سرکوب و مصونیت از مجازات عاملان سرکوب در جمهوری اسلامی شد.
+‏بخوانید: https://iranwire.com/fa/news-1/162124
+‏
+‏@Farsi_Iranwire
+10:31
+1405/10/07
+
+
+
+
+src :@mohem_mat
+[عکس]
+‏👤 بهمن كلباسى (@bbckalbasi)
+‏بسنت اول گفت «دو هفته» ایران ساقط میشع
+‏البته الان نوشته در سال ۲۰۲۷ دیگه کاملا بی پول میشه ...
+‏
+‏@mohem_mat
+10:30
+1405/10/07
+
+
+
+
+src :@tabzlive
+[عکس]
+‏🇺🇸🇨🇺⚡️ — A second KC-135T Stratotanker aerial refueling tanker, and seventh aerial refueling tanker overall, took off from MacDill AFB over the past minutes. It pinged on FlightRadar24 very briefly, though is currently not visible.
+10:27
+1405/10/07
+
+
+
+
+src :@GeoPWatch
+[عکس]
 ‏🇺🇸❌🇨🇺 - 3 Stratotankers have now changed course and are flying South (Heading : 143) over The Bahamas, and getting closer to Cuba.  @GeoPWatch
 10:27
 1405/10/07
@@ -1639,24 +1697,6 @@ src :@GeoPWatch
 
 
 
-src :@IranintlTV
-[عکس]
-‏سخنگوی دولت استرالیا در پاسخ مکتوب به ایران‌اینترنشنال گفت استرالیا اجازه نمی‌دهد جمهوری اسلامی امنیت شهروندان استرالیایی را به خطر بیندازد یا در جامعه این کشور تفرقه ایجاد کند.
-‏
-‏او در واکنش به تصمیم تهران برای «تروریستی» اعلام کردن نیروی دریایی استرالیا، جمهوری اسلامی را به دلیل برنامه هسته‌ای، حمایت از نیروهای نیابتی در منطقه و «کارزار سرکوب فرامرزی» همچنان «عاملی بی‌ثبات‌کننده» خواند.
-‏
-‏این سخنگو گفت همه نظامیان استرالیایی مستقر در خاورمیانه در سلامت و امنیت به سر می‌برند و وزارت دفاع این کشور با تغییر شرایط منطقه، تدابیر حفاظتی نیروهایش را بازبینی می‌کند.
-‏
-‏جمهوری اسلامی جمعه چهارم دی در واکنش به قرار گرفتن سپاه پاسداران در فهرست «حامیان دولتی تروریسم» استرالیا، نیروی دریایی این کشور را «سازمانی تروریستی» اعلام کرد.
-‏
-‏سخنگوی دولت استرالیا گفت استرالیا سپاه پاسداران را به دلیل «هدایت حملات علیه جامعه یهودیان استرالیا» در این فهرست قرار داد.
-‏https://iranintl.com/202612288669
-04:44
-1405/10/07
-
-
-
-
 src :@GeoPWatch
 ‏⚡️🇮🇱🇱🇧🇱🇧 – Lebanese outlet MTV has denied that the explosions that occurred in Dahiyeh were IAF airstrikes.
 ‏
@@ -1874,16 +1914,6 @@ src :@warmonitors
 src :@rnintel
 ‏🇱🇧🇮🇱⚡- BREAKING: An Israeli official denies Tel Aviv carried out the attacks on Beirut, Barak Ravid of Israeli Channel 12 and Axios reports.
 03:47
-1405/10/07
-
-
-
-
-src :@GeoPWatch
-‏🇮🇱⁉️🇱🇧🇱🇧 – Some channels speculate that the IDF could avoid taking responsibility to avoid an escalation with Tehran, but there is another possibility: that the IAF airstrike went against U.S. requests to stop high-profile strikes following yesterday's assassination of Abu Issa, now-late Hezbollah's Chief of Staff.
-‏
-‏@GeoPWatch
-03:46
 1405/10/07
 
 
@@ -2152,14 +2182,6 @@ src :@tabzlive
 src :@rnintel
 ‏🇱🇧🇮🇱⚡- Israeli drones are currently operating over Beirut.
 03:14
-1405/10/07
-
-
-
-
-src :@tabzlive
-‏🇮🇱🇱🇧⚡️ — Fighter jet activity above Beirut again.
-03:13
 1405/10/07
 
 
@@ -3347,14 +3369,6 @@ src :@warmonitors
 
 
 
-src :@mohem_mat
-‏آمیت سگال:  حدود دو هفته پیش، ونس، معاون رئیس‌جمهور آمریکا، و بسنت، وزیر خزانه‌داری، پیامی مکتوب، محرمانه و تا حدی مأیوسانه برای ایران فرستادند و برای جلوگیری از تشدید تنش، مذاکرات مستقیم در عرض چند روز را پیشنهاد کردند. در این نامه، ونس و بسنت اعلام کردند…
-22:48
-1405/10/06
-
-
-
-
 src :@didarnews1
 ‏🔴طبق اعلام اداره ملی انرژی چین، این کشور در سال ۲۰۲۶ به رکورد جدید تولید میانگین ۴ میلیون و ۴۰۰ هزار بشکه نفت در روز رسیده است.
 ‏
@@ -4158,19 +4172,6 @@ src :@RASTAKHIZ_PERSIAN
 ‏#Type26 
 ‏
 ‏@RASTAKHIZ_PERSIAN
-20:46
-1405/10/06
-
-
-
-
-src :@WAR_ROOM_NEWS
-[عکس]
-‏نه تنها به‌مدت ۱۴ قرن یهودیان و مسیحیان را نجس دانستند و انواع تبعیض‌ها را در حق اقلیت‌ها روا داشتند، بلکه به محض ظهور دیوانه‌ای همچون هیتلر، سر از پا نشناخته و با زبانی بیرون‌افتاده در پی‌اش دویدند و مسلمانان را به خدمت در ماشین جنگی او فرا خواندند.
-‏
-‏جدایی فلسطین از قلمروی عربی و ظهور آیینه دقی به نام اسرائیل پیش چشم اعراب، نتیجه کاملا طبیعی رفتارهای خودشان در طول یک هزاره و اندی بود.
-‏
-‏@arabian_nights_101
 20:46
 1405/10/06
 
@@ -5291,19 +5292,6 @@ src :@USAMRYDATA
 ‏➖➖➖➖➖➖➖➖➖
 ‏🗽🅤🅢.🅐🅡🅜🅨.🅓🅐🅣🅐
 15:01
-1405/10/06
-
-
-
-
-src :@Farsi_Iranwire
-[عکس]
-‏«شینا انصاری»، رییس سازمان حفاظت محیط‌زیست، اعلام کرد لایحه اصلاح قانون به‌کارگیری سلاح برای سیزدهمین بار در دستور کار صحن علنی مجلس قرار گرفته است. این لایحه از شهریور تا دی‌ماه ۱۴۰۵ دوازده بار در دستور کار قرار گرفت و هر بار بررسی آن به تعویق افتاد. 
-‏
-‏بیشتر بخوانید: https://iranwire.com/fa/news-1/162106
-‏
-‏@Farsi_Iranwire
-14:59
 1405/10/06
 
 
