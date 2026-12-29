@@ -1,3 +1,56 @@
+src :@tglobaleye
+[عکس]
+‏#BREAKING | 🇺🇸 🔍 — Google Reports Code Theft Linked to Two Gemini 4 Models
+‏
+‏Google and Alphabet disclosed on December 29, 2026, that an intruder broke into an isolated cloud test system over December 24–25 and took code tied to released builds of Hydrogen and Carbon.
+‏
+‏Key facts confirmed by Google:
+‏• Entry method: A flaw tied to a staff login let the outsider in; that access is now shut off.
+‏
+‏• No data or model damage: Google found no proof that user, client, or training records were exposed, nor that models were changed or staff helped.
+‏
+‏• Scope: Unreleased models were untouched, and live products keep running as usual while police investigate.
+‏
+‏• Still unclear: Google has not said how much was taken or whether model weights were part of the haul.
+‏
+‏🌐 — The Global Eye | Subscribe ✈️
+22:24
+1405/10/08
+
+
+
+
+src :@Farsi_Iranwire
+[عکس]
+‏خبرگزاری صداوسیما، روز سه‌شنبه ۸ دی ۱۴۰۵، از بازداشت شماری از شهروندان در ارومیه به اتهام «همکاری با اسراییل و ارتباط با سرویس اطلاعاتی موساد» خبر داد.
+‏
+‏بیشتر بخوانید: https://iranwire.com/fa/news-1/162187
+‏
+‏
+‏​​ @Farsi_Iranwire
+22:23
+1405/10/08
+
+
+
+
+src :@WAR_ROOM_NEWS
+‏آکسیوس: آیزنکوت می‌گوید او و ترامپ توافق کرده‌اند مانع پیشبرد برنامه تسلیحات شیمیایی ایران شوند
+22:23
+1405/10/08
+
+
+
+
+src :@intelslava
+[عکس]
+‏🇷🇺🇺🇦⚡️ — A cargo ship caught fire off the coast of Odesa today, with heavy black smoke visible from shore.
+22:22
+1405/10/08
+
+
+
+
 src :@MilitarryWorld
 ‏🔴طبق گزارش ها دولت کوبا دستگیری گسترده مخالفان و روزنامه‌نگاران را در سراسر این جزیره آغاز کرده است
 ‏
@@ -1927,8 +1980,9 @@ src :@VahidOnline
 ‏
 ‏ آنچه باید زیر نظر داشت
 ‏انتظار می‌رود یائیر لاپید، وزیر خارجه اسرائیل، هفته آینده به واشنگتن سفر کند و با مارکو روبیو، وزیر خارجه آمریکا، و اعضای کنگره از هر دو حزب دیدار کند.
-‏مقام‌ها چه می‌گویند؟
 ‏
+‏
+‏مقام‌ها چه می‌گویند؟
 ‏یک مقام آمریکایی به اکسیوس گفت این دیدار معمول و یکی از اقدامات متعددی است که دولت ترامپ برای اطمینان از ارتباط روشن و بدون ابهام با دولت جدید اسرائیل انجام می‌دهد.
 ‏
 ‏▪️ این مقام گفت دولت آمریکا درباره مسائل مربوط به امنیت اقتصادی و نظامی، دائماً با همه متحدان آمریکا در خاورمیانه در ارتباط است.
@@ -2705,14 +2759,6 @@ src :@OSINTWarfare
 [عکس]
 ‏The Russian Navy's Project 11442M nuclear-powered heavy guided-missile cruiser Admiral Nakhimov (080), photographed in Severodvinsk.  📸: S. Romanovskaya
 18:10
-1405/10/08
-
-
-
-
-src :@intelslava
-‏🇱🇹🇪🇺🇷🇺 Europe will eventually have to resume negotiations with Russia, as there is little chance of Moscow capitulating in the foreseeable future, Lithuanian Prime Minister Mindaugas Sinkevičius said in an interview with LRT.  He backed Finnish President Alexander…
-18:09
 1405/10/08
 
 
@@ -3774,19 +3820,6 @@ src :@KayhanLondonChannel
 ‏ 
 ‏https://kayhan.london/2026/12/29/415558/
 15:59
-1405/10/08
-
-
-
-
-src :@Farsi_Iranwire
-[عکس]
-‏کاخ سفید پس از حمله نظامی آمریکا به بندر هاوانا، دولت کوبا را متهم کرد که خاک این کشور را به بستری برای «فعالیت خصمانه» جمهوری اسلامی علیه ایالات متحده تبدیل کرده است. کاخ سفید همچنین کوبا را پایگاه اطلاعاتی و نظامی روسیه در نیمکره غربی خواند. هاوانا ادعای واشنگتن درباره تهدید نظامی کوبا علیه آمریکا را رد کرده و شورای امنیت سازمان ملل قرار است به درخواست روسیه و چین نشست اضطراری برگزار کند.
-‏
-‏بیشتر بخوانید: https://iranwire.com/fa/news-1/162174
-‏
-‏@Farsi_Iranwire
-15:51
 1405/10/08
 
 
