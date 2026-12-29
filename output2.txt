@@ -1,3 +1,41 @@
+src :@GeoPWatch
+[عکس]
+‏⚡️🇺🇸🇨🇺 – Trump is posting about Cuba on Truth Social.
+‏
+‏@GeoPWatch
+23:10
+1405/10/08
+
+
+
+
+src :@Indypersian
+[عکس]
+‏♦️عباس عراقچی، وزیر امور خارجه جمهوری اسلامی ایران، روز سه‌شنبه هشتم دی برای دومین بار در هفته جاری با فؤاد حسین، همتای عراقی خود، تلفنی گفت‌وگو کرد. این تماس در شرایطی انجام می‌شود که تنش‌ها در عراق بر سر فعالیت گروه‌های مسلح مورد حمایت تهران رو به افزایش است.
+‏
+‏بر اساس بیانیه وزارت امور خارجه، دو وزیر در این تماس تلفنی درباره «آخرین تحولات داخلی عراق» و همچنین مسائل منطقه‌ای رایزنی کردند. پیش از این در روز سه‌شنبه، رسانه‌های داخلی ایران به نقل از عراقچی گزارش داده بودند که «سوءتفاهم‌هایی» میان تهران و بغداد به وجود آمده است.
+‏
+‏این تحولات در حالی رخ می‌دهد که علی الزیدی، نخست‌وزیر عراق، در حال اعمال فشار بر گروه‌های مسلح نزدیک به ایران، از جمله گروه پرنفوذ «کتائب حزب‌الله»، برای تحویل سلاح‌هایشان به دولت مرکزی است.
+‏@indypersian
+23:08
+1405/10/08
+
+
+
+
+src :@tglobaleye
+[عکس]
+‏Telegram’s TinyASR is now the #1 model on Hugging Face across all categories.
+‏
+‏It’s the best on-device speech-to-text model in 75 languages.
+‏
+‏We trained it for our apps, but anyone can use it for free in their own projects 🤝
+23:07
+1405/10/08
+
+
+
+
 src :@intelslava
 ‏🇺🇸🌐⚡ SpaceX has announced the development of a lunar communications system called Lunarlink.
 ‏
@@ -3267,16 +3305,6 @@ src :@samueltarikh
 
 
 
-src :@naya_foriraq
-‏🇺🇦🇷🇺🐖ترامب: وقف إطلاق النار بين روسيا وأوكرانيا سيبدأ في 31 ديسمبر بعد منتصف الليل بتوقيت موسكو.
-‏
-‏https://t.me/naya_foriraq
-17:55
-1405/10/08
-
-
-
-
 src :@MilitarryWorld
 ‏🔴مرکز آمار: تورم روغن در آذرماه به ۲۵۱ درصد رسید
 ‏
@@ -3312,22 +3340,6 @@ src :@VahidOnline
 ‏
 ‏📡 @VahidOnline
 17:52
-1405/10/08
-
-
-
-
-src :@Indypersian
-[عکس]
-‏♦️یک گزارش ایتالیایی از تحرکات نظامی ایالات متحده برای انتقال ۱۲ جنگنده «اف-۱۶» به حوزه مسئولیت فرماندهی مرکزی آمریکا (سنتکام) در خاورمیانه خبر داد و احتمال داد پایگاه‌های هوایی اردن مقصد یکی از این گروه‌های پروازی باشد.
-‏
-‏وب‌سایت ایتالیایی «پوردنونه اوجی» گزارش داد که دو هواپیمای سوخت‌رسان «بوئینگ کی‌سی-۴۶ای پگاسوس» متعلق به نیروی هوایی آمریکا پس از برخاستن از پایگاه هوایی «لاژس» در مجمع‌الجزایر آزور پرتغال، در حال عبور از دریای مدیترانه رویت شده‌اند.
-‏
-‏این پرواز در چارچوب عملیات «کورونت ایست ۰۱۱» به سوی منطقه تحت پوشش سنتکام انجام می‌شود. بر اساس داده‌های حساب‌های کاربری تخصصی رصد اطلاعات متن‌باز، در مرحله نخست این عملیات، چندین هواپیمای سوخت‌رسان به همراه ۶ جنگنده اف-۱۶ اعزام می‌شوند که پایگاه هوایی «آویانو» در ایتالیا یکی از مبادی حرکت آن‌ها بوده است.
-‏
-‏در گزارش این رسانه ایتالیایی همچنین آمده است که با ادامه این اعزام در مرحله دوم، ۶ جنگنده اف-۱۶ دیگر نیز به منطقه منتقل خواهند شد و مجموع جنگنده‌های اعزامی به ۱۲ خواهد رسید.
-‏@indypersian
-17:49
 1405/10/08
 
 
@@ -5120,21 +5132,6 @@ src :@VahidOnline
 
 
 
-src :@GeoPWatch
-[عکس]
-‏⚡️🇮🇱 – Ra'am chair Mansour Abbas has reportedly given Prime Minister Gadi Eisenkot a one-month deadline to include the party in the governing coalition, threatening to "react" if the current approach of partnership without formal inclusion does not change, threatening Israel's fragile minority government. 
-‏
-‏Abbas expressed dissatisfaction with the government's handling of crime in the Arab sector and the demolition of unauthorized buildings, while Channel 12 reported that Eisenkot is delaying Ra'am's entry to mitigate tensions among right-wing protesters.
-‏
-‏Ra'am MK Yoav Segalovitz criticized the delay as a "big mistake," arguing that formal coalition membership is the most effective response to recent anti-Arab violence and incitement, and reaffirmed the party's commitment to meeting key conditions, including recognizing Hamas as a terror organization.
-‏
-‏@GeoPWatch
-04:13
-1405/10/08
-
-
-
-
 src :@rnintel
 ‏🇨🇴🇨🇺⚡- BREAKING: "Guerrillas in Colombia’s jungles are using similar drone technology to the Cuban drones to wreak havoc in Colombian cities and hit military targets, recently coming close to killing the President of Colombia," - Heritage Foundation.
 04:02
@@ -5164,16 +5161,6 @@ src :@warmonitors
 src :@rnintel
 ‏🇺🇸🇨🇺⚡️- BREAKING: American Airlines suspends all flights to Cuba until January 1st, 2027.
 03:58
-1405/10/08
-
-
-
-
-src :@GeoPWatch
-‏🇺🇸❌🇨🇺 – American Airlines has suspended its flights to Cuba until New Years Eve.
-‏
-‏@GeoPWatch
-03:57
 1405/10/08
 
 
@@ -5421,22 +5408,6 @@ src :@tabzlive
 
 
 
-src :@tabzlive
-‏🇺🇸🇨🇺⚡️ — UAV activity southeast of Miami Int'l Airport, Florida.
-01:50
-1405/10/08
-
-
-
-
-src :@tabzlive
-‏🇺🇸🇨🇺⚡️ — BREAKING: Partial ground stop at Miami Int'l Airport, Florida, due to security purposes.
-01:48
-1405/10/08
-
-
-
-
 src :@warmonitors
 ‏⚡ A man dies after a shooting at a Sikh temple in California that police now say was not motivated by anti-religious bias.
 ‏
@@ -5496,20 +5467,6 @@ src :@Mena_Live
 ‏
 ‏@Mena_Live
 01:02
-1405/10/08
-
-
-
-
-src :@tglobaleye
-‏🇮🇱🇱🇧🇱🇧 — A Lebanese source said that the explosion in Beirut's southern Dahiyeh suburb occurred at a warehouse belonging to Hezbollah's military industries.
-‏
-‏According to the source, the fire broke out at the facility in the Madi area before triggering a series of explosions. 
-‏
-‏Hezbollah is investigating whether an agent working for the Israeli intelligence service Mossad infiltrated the organization and deliberately started the fire.
-‏
-‏— Al Arabiya | @TheWarReporter
-00:12
 1405/10/08
 
 
@@ -5605,35 +5562,4 @@ src :@Mena_Live
 ‏
 ‏@Mena_Live
 23:13
-1405/10/07
-
-
-
-
-src :@Parvazdaroj
-‏دسترسی نامحدود | NoLimit VPN
-‏
-‏طراحی‌شده برای اتصال پایدار و پرسرعت
-‏بدون سقف مصرف
-‏بدون افت سرعت
-‏بدون قطع‌های آزاردهنده
-‏
-‏💰 پلن‌های نامحدود یکماهه :
-‏♾️تک‌کاربره  → 250
-‏♾️دوکاربره   → 400
-‏♾️سه‌کاربره  → 599
-‏
-‏تخصص ما نامحدوده ، نامحدودِ واقعی
-‏
-‏برای کاربرانی که
-‏کیفیت براشون انتخاب نیست، استاندارده 🔥⭐
-‏
-‏
-‏📩خرید و فعال‌سازی :
-‏@NoLimit_Service
-‏@NoLimit_Service
-‏
-‏📢 کانال:
-‏https://t.me/NoLimit_Net
-23:08
 1405/10/07
