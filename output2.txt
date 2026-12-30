@@ -1,3 +1,24 @@
+src :@selena_updates
+[عکس]
+‏A hacker breached Google's cloud testing environment on December 24–25, exploiting an employee credential vulnerability and stealing proprietary code from 2 advanced AI models: Gemini 4 Hydrogen and Gemini 4 Carbon.
+‏
+‏Google blocked the attacker's access and reported no evidence of model tampering, insider involvement, compromised user data or access to unreleased AI models. All services remain operational.
+‏
+‏The FBI is investigating the breach. The attacker's identity, the extent of the theft and whether sensitive model weights were stolen remain unknown.
+11:35
+1405/10/09
+
+
+
+
+src :@tabzlive
+‏🇮🇷🇦🇪⚡️ — A vessel was struck by an IRGC Navy UAV at the Fujairah Port anchorage, off the coast of UAE, minutes ago.
+11:33
+1405/10/09
+
+
+
+
 src :@MilitarryWorld
 ‏🔴حسین شریعتمداری: محاصره همان جنگ است؛ باید به پاشنه آشیل آمریکا حمله کنیم
 ‏
@@ -2587,17 +2608,6 @@ src :@thewarreporter
 ‏The Iranian Foreign Ministry called South Korea's decision to expand the unit's operational area toward the Strait of Hormuz 'irresponsible and unjustified', warning that South Korea will bear responsibility for the consequences of the decision.
 ‏
 ‏@TheWarReporter
-23:57
-1405/10/08
-
-
-
-
-src :@tabzlive
-[عکس]
-‏🇺🇸🇨🇺⚡️ — U.S. Federal Aviation Administration issued a NOTAM for eastern Cuba, including the U.S. Navy's Naval Station Guantánamo Bay, and Cuba's Santiago de Cuba, other parts of eastern Holguín Province, and Cuban eastern territorial waters, prohibiting non-approved flight activity in the area due to ongoing military activity.
-‏
-‏The NOTAM could be to support defensive U.S. Air Force combat air patrol and to protect civilian airliners from potential Cuban kamikaze UAVs launched towards NSGB, or it could be a precursor towards U.S. strikes against eastern Cuba, likely preemptive strikes to prevent an attack against NSGB.
 23:57
 1405/10/08
 
