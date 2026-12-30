@@ -2365,15 +2365,6 @@ src :@Shin_Persian
 
 
 
-src :@tabzlive
-[عکس]
-‏🇺🇸🇯🇴⚡️ — Yesterday, U.S. Army Central announced a U.S. Army soldier died on December 27 after succumbing to his injuries at Landstuhl Regional Medical Center, Germany after presumably being medically evacuated for a non-tactical motor vehicle crash in Jordan on December 20.
-23:47
-1405/10/08
-
-
-
-
 src :@naya_foriraq
 ‏🔻كتائب حزب الله: بسم الله الرحمن الرحيم  ​برعاية الحاج الكبير أبو حسن العامري، عُقد اجتماع جمع الأمين العام الحاج أبو حسين الحميداوي بالسيد رئيس الوزراء علي الزيدي، وقد أسفر ذلك عن مخرجات إيجابية عكست حرص الأطراف على تعزيز التفاهمات بما يخدم المصلحة العامة،…
 23:45
@@ -2414,17 +2405,6 @@ src :@Mena_Live
 src :@MilitarryWorld
 ‏🔴الجزیره: آمریکا و اسرائیل در حال آماده‌سازی یک عملیات هوایی فوری علیه ایران هستند، جنگنده های آمریکایی به طور گسترده در حال ورود به خاورمیانه می‌باشند.  @MilitarryWorld | Parsa
 23:40
-1405/10/08
-
-
-
-
-src :@tabzlive
-[عکس]
-‏🇺🇦🇺🇸🇨🇺🇷🇺⚡️ — Ukrainian officials fear that Trump’s military action against Cuba could embolden Vladimir Putin, divert U.S. attention from the war in Ukraine and place further pressure on American weapons supplies.
-‏
-‏“The attack will surely only embolden Putin,” a senior Ukrainian official told POLITICO.
-23:35
 1405/10/08
 
 
@@ -2472,17 +2452,6 @@ src :@KayhanLondonChannel
 ‏ 
 ‏https://kayhan.london/2026/12/29/415547/
 23:33
-1405/10/08
-
-
-
-
-src :@tabzlive
-[عکس]
-‏🕸 — Google says a hacker stole software code from its recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, after exploiting an employee credential vulnerability to access a cloud-based testing environment.
-‏
-‏The breach occurred on Thursday and Friday. Google said it is working with law enforcement to investigate the incident and identify the attacker.
-23:32
 1405/10/08
 
 
@@ -3692,16 +3661,6 @@ src :@Americana_ir
 ‏
 ‏🆔 @Americana_ir
 19:44
-1405/10/08
-
-
-
-
-src :@WAR_ROOM_NEWS
-‏⚡🇱🇧شبکه الحدث گزارش داد که انفجارهای رخ‌داده در ضاحیه جنوبی بیروت، از داخل یک انبار تولید تجهیزات نظامی آغاز شده و حزب‌الله در حال بررسی احتمال دست داشتن موساد در این حادثه است. در همین حال، گزارش‌هایی به نقل از شبکه فاکس‌نیوز حاکی است که این انفجارها در پی نگهداری و جابه‌جایی نامناسب مهمات در داخل یک مرکز ادعایی تولید پهپاد متعلق به حزب‌الله رخ داده است. با این حال، مقام‌های لبنانی تاکنون علت اصلی انفجارها و ماهیت مواد موجود در محل حادثه را به‌طور رسمی مشخص نکرده‌اند
-‏
-‏🆔@WAR_ROOM_NEWS
-19:43
 1405/10/08
 
 
@@ -5430,22 +5389,4 @@ src :@Minas_Tirith2024
 ‏
 ‏@P_raetorio
 10:58
-1405/10/08
-
-
-
-
-src :@rus_cosmos
-[عکس]
-‏#تاریخنگار_فضایی
-‏
-‏در ۲۹ دسامبر ۲۰۰۲، فضاپیمای شنژو-۴ به‌عنوان یک مأموریت بدون سرنشین توسط چین به فضا پرتاب شد.
-‏
-‏این مأموریت بخشی از برنامه فضایی شنژو بود که با هدف آماده‌سازی برای پروازهای سرنشین‌دار انجام شد. در این پرواز، سامانه‌های حیاتی مانند پشتیبانی حیات، ناوبری، کنترل فضاپیما و بازگشت به جو زمین به‌طور کامل آزمایش شدند.
-‏
-‏به‌جای فضانورد واقعی، دو شبیه‌ساز بدن انسان مجهز به حسگرها در فضاپیما قرار داده شده بود تا شرایط پرواز برای انسان بررسی شود. این مأموریت با موفقیت کامل انجام شد و نقش بسیار مهمی در آماده‌سازی مأموریت شنژو-۵ در سال ۲۰۰۳ داشت که اولین فضانورد چین را به فضا برد. 
-‏
-‏
-‏@rus_cosmos
-10:42
 1405/10/08
