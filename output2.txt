@@ -749,16 +749,6 @@ src :@Indypersian
 
 
 
-src :@IranintlTV
-[فایل]
-‏🎧نسخه صوتی برنامه با کامبیز حسینی | یک سال پس از دی‌ماه خونین ایران، شما واقعاً چطورید؟
-‏@iranintlTV
-02:45
-1405/10/09
-
-
-
-
 src :@naya_foriraq
 [عکس]
 ‏🔻اكرم الشجاع المقاوم الذكي والمعلم الذي علمنا ان المقاومة في العراق لا تموت
@@ -5740,15 +5730,4 @@ src :@GeoPWatch
 ‏
 ‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
 07:46
-1405/10/08
-
-
-
-
-src :@GeoPWatch
-[عکس]
-‏🇺🇸❌🇨🇺 – The U.S. updated its travel advisory for Cuba, warning its citizens against travel to the island due to "unrest, crime, unreliable electric power, and the U.S. prohibition on U.S. citizen travel to, from, or within Cuba for tourist activities".
-‏
-‏@GeoPWatch
-07:22
 1405/10/08
