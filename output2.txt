@@ -1,3 +1,19 @@
+src :@rus_cosmos
+[عکس]
+‏#تاریخنگار_فضایی 
+‏
+‏در ۳۰ دسامبر ۲۰۰۰، فضاپیمای کاسینی–هویگنس در مسیر خود به سوی سیاره زحل، یک عبور نزدیک گرانشی از سیاره مشتری انجام داد.
+‏
+‏در این مانور، فضاپیما با استفاده از جاذبه مشتری سرعت و مسیر خود را تغییر داد تا بتواند با مصرف سوخت کمتر و کارایی بالاتر به مقصد نهایی خود، یعنی زحل، برسد. 
+‏
+‏
+‏@rus_cosmos
+08:06
+1405/10/09
+
+
+
+
 src :@RASTAKHIZ_PERSIAN
 [عکس]
 ‏🔶 انتقال بالگردها و هواپیماهای آموزشی کوبا به جاده‌ها و جنگل‌ها برای فرار از شناسایی.
@@ -3727,15 +3743,6 @@ src :@RASTAKHIZ_PERSIAN
 
 
 
-src :@rnintel
-[عکس]
-‏🇸🇩🇪🇹⚡- BREAKING: The Rapid Support Forces are attempting to open a second front in the Doka direction, Gedaref region of eastern Sudan.  The Rapid Support Forces are attacking the Sudanese border from Jebel Hawala from Ethiopia's Amhara region.  Rerum Novarum’s…
-19:07
-1405/10/08
-
-
-
-
 src :@USAMRYDATA
 [عکس]
 ‏🔻قرار است هزینه ۱۲۰۰ میلیارد تومانی جذب سردار آزمون از منابع هلدینگ خلیج فارس تأمین شود. مدیران استقلال می‌خواهند با خرج سرمایه بازنشستگان صنعت نفت و مردم، نام خود را به‌عنوان مدیران بهترین دوران این باشگاه ثبت کنند
@@ -3820,15 +3827,6 @@ src :@Farsi_Iranwire
 ‏
 ‏@Farsi_Iranwire
 18:58
-1405/10/08
-
-
-
-
-src :@rnintel
-[عکس]
-‏🇸🇩🇪🇹⚡- Rapid Support Forces advances in the Doka direction, Gedaref region of southeast Sudan, are accelerating.  The UAE-backed group has captured Kenanah and its fields southeast of the strategic town. Sudanese frontline sources along with RSF's footage…
-18:52
 1405/10/08
 
 
