@@ -1,3 +1,42 @@
+src :@GeoPWatch
+[عکس]
+‏🇨🇩❌- The FRN continues to advance towards Uvira, pushing through the forested hills west of the city and expanding out of the town of Sange, taking control of Ndunda and Ruvuza.
+‏
+‏➡️ Recent reports and photos show that fighting has begun in the hills on the western outskirts of Uvira, leaving FARDC soldiers north of the city at risk of encirclement.
+‏
+‏@GeoPWatch
+06:55
+1405/10/10
+
+
+
+
+src :@tabzlive
+‏🇺🇸🇨🇺⚡️ — U.S. Southern Command is concerned about Cuba "miscalculating" its response towards U.S. strikes against a Cuban drone site at the Port Havana, a U.S. official tells NBC News.
+‏
+‏As part of today's National Security Council meeting, the U.S. Department of War told SOUTHCOM to refine short-term contingency plans in case Cuba retaliates against Naval Station Guantánamo Bay or other U.S. assets in the region, and long-term plans for the collapse of the Cuban government, a U.S. official tells NBC News.
+06:54
+1405/10/10
+
+
+
+
+src :@IranintlTV
+[عکس]
+‏مارجری تیلور گرین، نماینده پیشین جمهوری‌خواه کنگره آمریکا و حامی سابق دونالد ترامپ، در شبکه اجتماعی ایکس نوشت: «شایعات درباره احتمال آغاز جنگی دیگر و بمباران دوباره ایران از سوی ترامپ در حال انتشار است.»
+‏
+‏او با اشاره به احتمال جنگ با جمهوری اسلامی نوشت: «ترامپ می‌گوید حدود ۵۰ بار ایران را شکست داده و تسلیحات این کشور را به‌طور کامل نابود کرده است.»
+‏
+‏گرین افزود: «مردم آمریکا در دو انتخابات سال‌های ۲۰۲۴ و ۲۰۲۶ با اکثریتی قاطع به پایان دادن به جنگ‌های خارجی رای داده‌اند؛ انتخاباتی که ترامپ در آن‌ها به‌صراحت وعده پایان دادن به جنگ‌ها و برقراری صلح را داده بود. اما او از زمان بازگشت به کاخ سفید، به معنای واقعی کلمه، در مسیری جنگ‌طلبانه در سراسر جهان حرکت کرده است.»
+‏
+‏او نوشت: «اگر جمهوری‌خواهان می‌خواهند در آینده شانسی برای پیروزی داشته باشند، باید هرچه سریع‌تر ترامپ را از حزب کنار بگذارند.»
+‏https://iranintl.com/202612313021
+06:51
+1405/10/10
+
+
+
+
 src :@Indypersian
 [عکس]
 ‏♦️نرخ تورم نقطه‌به‌نقطه ۱۶ استان ایران آذر امسال به بالای ۱۰۰ درصد رسید.داده‌های مرکز آمار نشان می‌دهد نرخ تورم نقطه‌به‌نقطه  آذر ماه در ۱۶ استان از جمله آذربایجان شرقی، ایلام، کردستان، فارس، گلستان، لرستان و مازندران سه رقمی است و بالاترین نرخ متعلق به هرمزگان با رقم ۱۲۵ درصد است. به گزارش فرارو، نرخ تورم نقطه‌به‌نقطه هرمزگان در فروردین امسال ۸۳.۶ درصد بود و عدد ثبت شده برای این شاخص در آذر سال گذشته ۵۵.۳ درصد بود.
@@ -1658,16 +1697,6 @@ src :@GeoPWatch
 
 
 
-src :@IranintlTV
-[فایل]
-‏🎧نسخه صوتی برنامه با کامبیز حسینی | از دی‌ماه پارسال تا امروز، بر شما چه گذشت؟
-‏@iranintlTV
-01:38
-1405/10/10
-
-
-
-
 src :@Mena_Live
 ‏🇮🇷🇮🇱⚡️- BREAKING: Initial reports of leave for active-duty military in the IDF being cancelled, all active troops are to return to their posts.
 01:34
@@ -1981,17 +2010,6 @@ src :@thewarreporter
 ‏🇮🇱❌🇮🇷 — The Israeli military is on alert for a possible decision by President Trump to launch strikes against Iran. Plans drawn up jointly with U.S. CENTCOM envision a joint offensive, with Israel expected to join if Washington decides to attack, Israel’s Army Radio reports.
 ‏➖➖➖➖➖➖
 ‏⚔️ @BellumActaNews
-01:07
-1405/10/10
-
-
-
-
-src :@GeoPWatch
-[عکس]
-‏🇮🇷❌🇺🇸 - Mehr News have released a new photo claiming to show Ayatollah Mojtaba Khamenei, however the entire photo gets flagged for SynthID and was created with Google’s Generative AI.
-‏
-‏@GeoPWatch
 01:07
 1405/10/10
 
@@ -3087,14 +3105,6 @@ src :@tglobaleye
 ‏
 ‏🌐 — The Global Eye | Subscribe ✈️
 22:50
-1405/10/09
-
-
-
-
-src :@tabzlive
-‏🇨🇺⚡️ — U.S. intelligence assesses Cuba's government remains deeply entrenched and is showing no signs of collapse, and some U.S. officials believe not even additional military intervention including a sustained strike campaign and operations to capture Cuban…
-22:49
 1405/10/09
 
 
