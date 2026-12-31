@@ -1,3 +1,18 @@
+src :@ClashReport
+[عکس]
+‏A recent CIA assessment found that Cuba’s homemade drones could not reach the continental U.S., undermining Trump’s justification for Monday’s strikes.
+‏
+‏Cuba expanded its drone production after the U.S. operation in Venezuela to deter American intervention, not launch offensive strikes, according to U.S. intelligence.
+‏
+‏Some Cuban officials also opposed developing long-range weapons, fearing they would give Washington a pretext to attack. 
+‏
+‏Source: CNN
+09:44
+1405/10/10
+
+
+
+
 src :@mohem_mat
 ‏تو پاورچین‌ هزار بار گفت‌ اودسای‌ روسیه درحالیکه اودسا تو اوکراینه.
 ‏بعد مای ساده که اون وقت‌ها دسترسی به سرچ و مرچ‌ نداشتیم باور می‌کردیم.
@@ -4302,17 +4317,6 @@ src :@Minas_Tirith2024
 ‏
 ‏@Minas_Tirith2024
 20:29
-1405/10/09
-
-
-
-
-src :@ClashReport
-[عکس]
-‏Anthropic cut off SpaceX and Tesla from its AI models last month after SpaceX engineers covertly used its models to train Grok, according to reports. The tensions cloud Anthropic’s plan to pay SpaceX $3 billion a month for computing power.
-‏
-‏READ MORE
-20:27
 1405/10/09
 
 
