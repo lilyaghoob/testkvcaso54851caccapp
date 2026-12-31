@@ -1,5 +1,16 @@
 src :@GeoPWatch
 [عکس]
+‏🛢🔼 – Brent oil has risen almost $3 dollars from its lowest point today to over $87 dollars per barrel, as the prospect of renewed conflict between U.S. and Iran becomes more likely, and as both the U.S. and Israel hold high-level meetings regarding Iran.
+‏
+‏@GeoPWatch
+08:30
+1405/10/10
+
+
+
+
+src :@GeoPWatch
+[عکس]
 ‏⚡️🇺🇸🇨🇺 – Between 5,000 and 12,000 U.S. citizens could be "trapped" in Cuba following the U.S. airstrikes in Havana and widespread flight cancelations, according to Project DYNAMO, a veteran-led non-profit.
 ‏
 ‏While the FAA has eased some travel restrictions over the island, most airlines have suspended service over Cuba for the week.
@@ -1026,22 +1037,6 @@ src :@warmonitors
 
 
 
-src :@IranintlTV
-[عکس]
-‏خبرگزاری رویترز به نقل از دو منبع آگاه گزارش داد مشاوران ارشد امنیت ملی دونالد ترامپ چهارشنبه در اقامتگاه مارالاگو در فلوریدا گرد هم آمدند تا درباره گام‌های بعدی در قبال ایران گفت‌وگو کنند.
-‏
-‏یکی از منابع آگاه از نشست شورای امنیت ملی آمریکا، که به شرط فاش نشدن نامش صحبت کرد، گفت شرکت‌کنندگان قرار بود درباره «گام‌های بعدی در قبال ایران، از جمله احتمال اقدام نظامی» گفت‌وگو کنند.
-‏
-‏منبع دیگر، که او نیز خواست نامش فاش نشود، گفت موضوع کوبا نیز ممکن است در دستور کار این نشست باشد.
-‏
-‏کاخ سفید بلافاصله به درخواست اظهارنظر درباره این نشست پاسخ نداد.
-‏https://iranintl.com/202612304071
-04:04
-1405/10/10
-
-
-
-
 src :@GeoPWatch
 ‏🇾🇪❌🇸🇦 – The Saudi coalition claims to have intercepted a Houthi ballistic missile launched towards Riyadh, likely targeting the Al-Majdol commercial tower.
 ‏
@@ -1916,14 +1911,6 @@ src :@wfwitness
 
 src :@intelslava
 ‏🇮🇱⚡️ — Channel 12 reports tomorrow, Israel's security cabinet will convene.
-02:02
-1405/10/10
-
-
-
-
-src :@GeoPWatch
-‏🇺🇸🇮🇱❌🇮🇷 – The Israeli Army Radio reports the IDF is on alert for a possible decision by Trump and his cabinet to renew military strikes on Iran, following the meeting of the U.S. National Security Council set for later today.
 02:02
 1405/10/10
 
@@ -3236,34 +3223,6 @@ src :@jangaavaran1390
 ‏
 ‏مکزیک آمادگی ارائه پناهندگی به مقامات کوبایی را اعلام کرده است تا به حل بحران ناشی از حملات ایالات متحده کمک کند، مشروط بر اینکه توافق لازم با واشنگتن حاصل شود. تاکنون هیچ درخواست رسمی در این زمینه دریافت نشده است.
 22:57
-1405/10/09
-
-
-
-
-src :@defence_news
-[عکس]
-‏📱 سرویس های یک ماهه OPENVPN ❤️
-‏
-‏
-‏🚀 پلن‌های ویژه نامحدود:
-‏
-‏👤 تک‌کاربره — 350 تومان
-‏
-‏👥 دوکاربره — 550 تومان
-‏
-‏ 👥سه‌کاربره — 750 تومان
-‏
-‏🟢 بدون محدودیت حجم 
-‏📱 مخصوص دانلود و کارهای با حجم بالا و پهنای باند اختصاصی
-‏
-‏⚡️پشتیبانی سریع و با کیفیت. در صورتی هر گونه مشکل بدون هزینه تعویض میگردد
-‏
-‏
-‏📩 برای خرید و دریافت سریع:
-‏
-‏😎@CFoxSupport
-22:56
 1405/10/09
 
 
@@ -6508,6 +6467,14 @@ src :@didarnews1
 ‏didarnews.ir
 ‏@didarnews1| @didarnewsir
 11:07
+1405/10/09
+
+
+
+
+src :@defence_news
+‏برخورد دو جنگنده F-16 در فرودگاه توسان آمریکا  بر اساس گزارش‌های اولیه، دو فروند جنگنده F-16 متعلق به بال ۱۶۲ گارد ملی هوایی آریزونا، در جریان برخورد زمینی در فرودگاه بین‌المللی توسان دچار آتش‌سوزی شدند.   گفته می‌شود هر دو خلبان پیش از گسترش حادثه با موفقیت…
+11:04
 1405/10/09
 
 
