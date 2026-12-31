@@ -1,3 +1,143 @@
+src :@GeoPWatch
+‏🇺🇸❌🇮🇷 - GPS jamming in Qatar.
+‏
+‏@GeoPWatch
+22:06
+1405/10/10
+
+
+
+
+src :@Shin_Persian
+‏MahsaNet @mahsanet
+‏
+‏آپدیت فایروال - پنجشنبه ۱۰ دی
+‏
+‏از حدود ساعت ۱۹:۱۰ امروز، اختلال جدید در اینترنت ایران شروع شده است.
+‏
+‏در این اختلال، دسترسی به بسیاری از سرورهای خارجی روی پروتکل UDP قطع شده؛ مشکلی که بیش از همه در اینترنت ایرانسل (و فایروال‌های مشابه مثل آسیاتک، پیشگامان و صبانت) دیده میشه.
+‏با این حال، UDP به‌طور کامل مسدود نشده؛ DNS همچنان کار می‌کند و برخی سرورها هنوز در دسترس هستند.
+‏
+‏همزمان با این اتفاق، وصل شدن به بعضی فیلترشکن‌ها هم دشوارتر شده است. برای مثال، نرخ اتصال موفق در مهساسرور روی پروتکل Shadowsocks روی اینترنت ایرانسل از ۸۸٪ به ۶۹٪، و در همراه اول و مخابرات از ۸۹٪ به ۷۸٪ کاهش پیدا کرده است.
+‏
+‏نشانه‌ها بیشتر از تشدید فیلترینگ حکایت دارند تا یک اختلال فنی ساده، اما هنوز نمی‌توان با قطعیت درباره علت اصلی آن نظر داد.
+‏
+‏منابع: RIPE Atlas، داده‌های مهساسرور و MahsaNG، و گزارش‌های کاربران تا ساعت ۲۱:۳۰
+‏
+‏English
+‏
+‏Firewall update - Thursday, January 1
+‏
+‏Starting around 19:10 today, a new disruption in Iran's internet has begun.
+‏
+‏In this disruption, access to many foreign servers over the UDP protocol has been cut off; a problem most visible on Irancell's internet (and similar firewalls like Asiatech, Pishgaman, and Sabanet).
+‏However, UDP is not completely blocked; DNS still works and some servers remain accessible.
+‏
+‏Alongside this, connecting to some VPNs has also become more difficult. For example, the successful connection rate on Mahsa Server using the Shadowsocks protocol on Irancell's internet dropped from 88% to 69%, and on Hamrah Aval and Mokhaberat from 89% to 78%.
+‏
+‏The signs point more to an intensification of filtering than a simple technical glitch, but it is still too early to say with certainty what the main cause is.
+‏
+‏Sources: RIPE Atlas, Mahsa Server and MahsaNG data, and user reports up to 21:30.
+‏
+‏𝕏  ·  @shin_persian
+22:06
+1405/10/10
+
+
+
+
+src :@Shin_Persian
+‏Shin @hey_itsmyturn
+‏
+‏1. Users in Iran are experiencing internet throttling
+‏2. A lot of censorship bypass methods / VPN apps became extremely slow or unconnectable
+‏3. National Card Payment Service (SHAPARAK | شاپرک) is slow and out of service in some cities. 
+‏
+‏All the aforementioned issues are more severe in southern provinces.
+‏
+‏#Iran
+‏
+‏ترجمه خودکار فارسی
+‏
+‏۱. کاربران در ایران با کاهش سرعت اینترنت مواجه هستند.
+‏۲. بسیاری از روش‌های دور زدن سانسور / برنامه‌های VPN به شدت کند یا غیرقابل اتصال شده‌اند.
+‏۳. سامانه ملی پرداخت کارتی (شاپرک) در برخی شهرها کند و از سرویس خارج شده است.
+‏
+‏تمام موارد ذکر شده در استان‌های جنوبی شدیدتر است.
+‏
+‏#ایران
+‏
+‏𝕏  ·  @shin_persian
+22:04
+1405/10/10
+
+
+
+
+src :@cataphract1
+[عکس]
+‏⚔ دو خبر از اخبار جنگ
+‏
+‏1⃣تصویر مربوط به توییت خبرنگار والا هست که نوشته وضعیت قرمز هست و تحت سانسور نظامی قرار داره
+‏
+‏2⃣کانال خبری 12 اسرائیل هم گزارش داده کابینه امنیتی اسرائیل به چندین وزیر دولتی در 24 گذشته گفته که آماده جنگ با ایران بشوند
+‏
+‏📃@Cataphract1
+22:04
+1405/10/10
+
+
+
+
+src :@jangaavaran1390
+‏کانال ۱۲ اسرائیل: اسرائیل برای احتمال از سرگیری حملات به ایران در روزهای آینده آماده می‌شود.
+22:03
+1405/10/10
+
+
+
+
+src :@MilitarryWorld
+‏🔴دختر فیدل کاسترو: 
+‏
+‏پدرم پول مردم کوبا را خرج میکرد تا در سرتاسر دنیا تبلیغ کنند؛ امیدوارم با کمک خارجی حکومت کوبا سقوط کند
+‏
+‏@MilitarryWorld | Parsa
+22:03
+1405/10/10
+
+
+
+
+src :@cataphract1
+[عکس]
+‏⚜شبکه i24NEWS: تصاویر ماهواره‌ای جدید منتشرشده از سوی مؤسسه علوم و امنیت بین‌المللی نشان می‌دهد ایران طی هفته‌های اخیر اقدامات گسترده‌ای برای دشوار کردن احتمال اجرای عملیات یورش نیروهای ویژه به کوه کلنگ انجام داده است.
+‏
+‏⚜بر اساس این تصاویر، ایران در فاصله ۵ تا ۲۱ دسامبر، در تمامی نقاط احتمالی فرود و برخاست عمودی، توده‌هایی از خاک ایجاد کرده است. همچنین چند خودروی امنیتی در منطقه مشاهده می‌شوند و جاده‌های منتهی به ورودی‌های غربی تونل‌ها همچنان با موانع خاکی مسدود هستند.
+‏✒️#LT
+‏📃@Cataphract1
+22:03
+1405/10/10
+
+
+
+
+src :@naya_foriraq
+‏🇺🇸مسؤولين أمريكيين:  الرئيس ترمب ناقش الخيارات المتاحة لكنه لم يحسم أمره بعد.   مشاركون في الاجتماع أمس ناقشوا احتمال أن تشن إيران هجمات استباقية للخروج من الجمود. https://t.me/naya_foriraq
+22:02
+1405/10/10
+
+
+
+
+src :@jangaavaran1390
+‏کان: کابینه امنیتی اسرائیل به دلیل افزایش تنش و احتمال حمله به ایران جلسه برگزار می‌کند. انتظار می‌رود نیستان آلون، مشاور امنیت ملی، گزارش دیدار با جی.دی. ونس، معاون رئیس‌جمهور آمریکا، را ارائه دهد. ترامپ شب گذشته جلسات گسترده‌ای درباره احتمال حمله به ایران داشت. اقدامات اسرائیل نشان می‌دهد ترامپ قصد آغاز دور جدید حملات به اهداف هسته‌ای و سایر اهداف ایران را در روزهای آینده دارد.
+22:01
+1405/10/10
+
+
+
+
 src :@Middle_East_Spectator
 ‏— 🇺🇸/🇮🇷/🇶🇦 NOTE: Despite the denial of some Mexican-run OSINT channels, U.S. aerial refuelers are in fact evacuating from Al-Udeid Airbase, Qatar  The channel which issued the denial is widely known for its unreliable track record, especially in recent weeks.…
 22:01
@@ -3005,19 +3145,6 @@ src :@intelslava
 
 
 
-src :@GeoPWatch
-[عکس]
-‏🇺🇸❌🇮🇷 - USAF Stratotankers appear to be conducting potential evacuation flights out of Al Udeid AB. The last time we saw these Stratotanker flights occur on a large scale, was before the U.S. launched large scale strikes on Iran. 
-‏
-‏This is not a confirmation of upcoming strikes or a total evacuation of Al Udeid AB but these flights are noteworthy.
-‏
-‏@GeoPWatch
-18:36
-1405/10/10
-
-
-
-
 src :@ManotoTV
 [عکس]
 ‏به گفته متخصصان، تا نیمی از زنان و مردان ممکن است در دهه چهارم زندگی نیز با مشکل آکنه مواجه باشند. رادنی سینکلر، استاد پزشکی دانشگاه ملبورن، می‌گوید آکنه معمولی می‌تواند بین ۱۰ تا ۱۲ سال ادامه پیدا کند.
@@ -3493,31 +3620,6 @@ src :@rnintel
 
 
 src :@MilitarryWorld
-[عکس]
-‏👏یک بار شارژ کن ، دوبار شارژشو‌ این طرح اختصاصی ریتزوبت برای کاربرای فارسی زبان خودش رو از دست نده 
-‏
-‏🔵اولین پلتفرم جهانی و اسپانسر لیگ هلند محیط امن و حرفه ای برای عاشقان شرط بندی فوتبال 
-‏
-‏⚡️ واریز آنی با کریپتو
-‏⚡️ تسویه‌حساب سریع و مطمئن
-‏⚡️ دسترسی آسان و بدون دردسر
-‏⚡️ محیط حرفه‌ای برای شرط‌بندی و کازینو
-‏
-‏🚀 همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
-‏
-‏📲اپلیکیشن موبایل برای اندروید
-‏
-‏🌐 https://RitzoBet.com
-‏
-‏پشتیبان فارسی سایت ریتزوبت 👇🅰g10
-‏⚡️@RitzoBetsupports
-17:54
-1405/10/10
-
-
-
-
-src :@MilitarryWorld
 [فایل]
 ‏📲 اپلیکیشن اندروید سایت ریتزوبت 🔥
 ‏
@@ -3840,15 +3942,6 @@ src :@cataphract1
 
 
 
-src :@naya_foriraq
-[عکس]
-‏الله اكبر
-17:21
-1405/10/10
-
-
-
-
 src :@cataphract1
 [عکس]
 ‏💢 رسانه های داخلی برای نخستین بار اسرائیل را به ترور یک دانشمند و یک مهندس مواد شیمیایی در نزدیکی تهران متهم کردند
@@ -4152,22 +4245,6 @@ src :@Mena_Live
 ‏
 ‏@Mena_Live
 16:49
-1405/10/10
-
-
-
-
-src :@jangaavaran1390
-‏اسرائیل کاتز، وزیر دفاع سابق اسرائیل، با تأکید بر تهدیدات سلاح‌های غیرمتعارف، خواستار حمله فوری اسرائیل به ایران شد. او با اشاره به آمادگی کامل ارتش اسرائیل و هماهنگی با فرماندهی مرکزی آمریکا، اعلام کرد که حمله گسترده به اهداف استراتژیک می‌تواند منجر به سقوط حکومت ایران و نابودی نیروهای نیابتی آن شود. کاتز همچنین حمایت کامل خود از دولت را در صورت اقدام به حمله اعلام کرد.
-16:48
-1405/10/10
-
-
-
-
-src :@jangaavaran1390
-‏سی‌ان‌ان: منبع امنیتی ارشد ایرانی: در صورت حملات جدید آمریکا، ایران جنگ گسترده‌تر و آزاردهنده‌تری در خاورمیانه آغاز می‌کند.
-16:45
 1405/10/10
 
 
@@ -6487,17 +6564,6 @@ src :@Shin_Persian
 
 
 
-src :@bricsnews
-[عکس]
-‏JUST IN: 🇨🇳🇷🇺 Chinese President Xi Jinping says cooperation with Russia has led to significant success and he's ready to stay in close contact with President Putin in 2027.
-‏
-‏@BRICSNews
-06:19
-1405/10/10
-
-
-
-
 src :@mwarmonitor
 ‏🔴🔴 وال‌استریت ژورنال: ترامپ در حال بررسی حملات جدید علیه ایران است؛ اختلاف‌نظر در دولت آمریکا بر سر ازسرگیری عملیات نظامی
 ‏
@@ -6760,40 +6826,6 @@ src :@thewarreporter
 ‏
 ‏@TheWarReporter
 02:39
-1405/10/10
-
-
-
-
-src :@Shin_Persian
-[عکس]
-‏Shin @hey_itsmyturn
-‏
-‏Emergency warning — Riyadh · Saudi Arabia
-‏Source: @SaudiDCD
-‏
-‏[Via FromIran]
-‏https://fromiran.sh1n.org/incidents/1sXphk1wUqV86_UWw6eeiacs
-‏
-‏ترجمه خودکار فارسی
-‏
-‏هشدار اضطراری — ریاض · عربستان سعودی
-‏منبع: @SaudiDCD
-‏
-‏[از طریق FromIran]
-‏https://fromiran.sh1n.org/incidents/1sXphk1wUqV86_UWw6eeiacs
-‏
-‏𝕏  ·  @shin_persian
-02:33
-1405/10/10
-
-
-
-
-src :@Shin_Persian
-[عکس]
-‏↩️ Quoted tweet: Pegah  @pegita_gh  SynthID detecting a watermark only means the file likely passed through a SynthID-enabled tool from Google or its partners (OpenAI, NVIDIA, etc.).   It does not prove the image was fully generated from scratch.   Google…
-02:30
 1405/10/10
 
 
