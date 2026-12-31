@@ -1,3 +1,22 @@
+src :@GeoPWatch
+[عکس]
+‏🇮🇱🇺🇸❌🇮🇷 - Out of all visible U.S. flights in the region, only 1 is flying towards Iran, a KC-46A Pegasus Stratotanker from Ben Gurion Tel Aviv, Israel.
+‏
+‏All the rest are Tankers and Cargo flights leaving the region and 1 C-40 Clipper high priority flight.
+19:47
+1405/10/10
+
+
+
+
+src :@thewarreporter
+‏🇮🇱🇮🇷 — The Israeli Security Cabinet is scheduled to meet tomorrow, reportedly to discuss Iran.  @TheWarReporter
+19:45
+1405/10/10
+
+
+
+
 src :@mamlekate
 ‏📞امروز بهشت رضا مشهد هر ۱۰ متر ماشین و مامور یگان گذاشته بودن ماشینا که وارد میشدن بعضیا بازرسی میکردن. یه جوری مامور تو جاده و اطراف بهشت رضا بود انگار کل یگان خراسان اومده بودن اونجا
 ‏
@@ -9,8 +28,12 @@ src :@mamlekate
 
 
 src :@naya_foriraq
-‏🇵🇰🇦🇫‏الجيش الباكستاني: مقتل 18 جنديا خلال القتال العنيف في منطقة نوشكي الحدودية.
+‏🇵🇰🇦🇫‏الجيش الباكستاني: 
+‏مقتل 18 جنديا خلال القتال العنيف في منطقة نوشكي الحدودية.
 ‏
+‏‏تم القضاء على 23 مسلحا خلال العمليات في منطقة نوشكي على حدود أفغانستان.
+‏
+‏مقتل 5 جنود خلال تبادل كثيف لإطلاق النار في منطقة وزيرستان الجنوبية.
 ‏https://t.me/naya_foriraq
 19:40
 1405/10/10
@@ -363,6 +386,8 @@ src :@RASTAKHIZ_PERSIAN
 
 src :@WAR_ROOM_NEWS
 ‏تا ساعتی دیگر شورای امنیت ملی اسرائیل به ریاست نخست‌وزیر گادی ایزنکوت، در شرایط تنش فعلی با ایران و نگرانی از ازسرگیری درگیری‌ها در منطقه، تشکیل جلسه خواهد داد
+‏
+‏🆔@WAR_ROOM_NEWS
 19:18
 1405/10/10
 
@@ -3574,21 +3599,6 @@ src :@KayhanLondonChannel
 
 
 
-src :@ClashReport
-[عکس]
-‏A German hacktivist known as Martha Root says she broke into a commercial website selling secretly filmed videos of women, wiped 4.6 terabytes of footage and seized its domain.
-‏
-‏Root said the unnamed site hosted about 75,000 videos and 115,000 photos recorded without consent in bathrooms, changing rooms, bedrooms and holiday apartments. 
-‏
-‏She said she got in through basic security flaws, then replaced the archive with videos of herself sitting on a toilet in a Pink Power Ranger costume. 
-‏
-‏READ MORE
-15:00
-1405/10/10
-
-
-
-
 src :@guard_warriors
 [عکس]
 ‏✪ عکس یک نمونه اولیه جدید از تانک M1E3 که توسط شرکت General Dynamics Land Systems به ارتش ایالات متحده برای آزمایش تحویل داده شده است.
@@ -4939,19 +4949,6 @@ src :@Minas_Tirith2024
 
 
 
-src :@Farsi_Iranwire
-[عکس]
-‏روزنامه واشنگتن‌پست گزارش داد که بررسی تصاویر ماهواره‌ای و تحلیل کارشناسان، نشانه‌هایی از پیشرفت ساخت‌وساز در مجموعه زیرزمینی «کوه کلنگ» در جنوب نطنز را نشان می‌دهد. این روزنامه پیش‌تر گزارش داده بود که فعالیت‌های عمرانی در این مجموعه در ماه‌های پس از حملات آمریکا و اسراییل‌ به تاسیسات هسته‌ای ایران در خرداد ۱۴۰۴ افزایش یافته است.
-‏
-‏بیشتر بخوانید: https://iranwire.com/fa/news-1/162225
-‏
-‏​​ @Farsi_Iranwire
-11:22
-1405/10/10
-
-
-
-
 src :@tabzlive
 [عکس]
 ‏🇺🇦🇸🇩❌🇸🇩 — Ukrainian special forces supported Sudan’s UAE-backed Rapid Support Forces during the 2025 siege and capture of El Fasher, despite the group’s known record of massacres and genocide, WSJ reports.
@@ -5318,14 +5315,6 @@ src :@Parvazdaroj
 ‏
 ‏@Parvazdaroj | Mmd
 10:03
-1405/10/10
-
-
-
-
-src :@GeoPWatch
-‏🇺🇸🇮🇱❌🇮🇷 – The New York Times has released a deep dive into the Iranian leadership following the U.S.-Israeli strikes that killed Ayatollah Ali Khamenei.  The Iranian leadership had prepared more than two dozen contingency plans in the weeks before the February…
-09:34
 1405/10/10
 
 
@@ -6523,14 +6512,6 @@ src :@Artemis_Force
 
 
 
-src :@P_raetorio
-‏فیلم منتشر شده در فضای مجازی از عملیات نجات خلبانان آمریکایی طی جنگ ۴۰ روزه و فرود هواپیماهای آمریکایی در وسط مملکت  در فیلم هواپیماهای سی۱۳۰ گرفتار شده بر روی زمین دیده می‌شوند و یک هواپیمای c۲۹۵ که فرود می‌آید و به نظر می‌رسد خدمه را نجات داده و در نهایت…
-00:13
-1405/10/10
-
-
-
-
 src :@mamlekate
 [عکس]
 ‏📞سلام وقتتون بخیر امروز ۱۴۰۵/۱۰/۰۹ من صبحی از اهواز حرکت کردم به سمت کرمانشاه ، داخل شهر ایلام و کرمانشاه سه بار تفتیش کردن ماشین رو
@@ -7062,13 +7043,4 @@ src :@RASTAKHIZ_PERSIAN
 src :@Parvazdaroj
 ‏Parvaz dar oj pinned Deleted message
 19:48
-1405/10/09
-
-
-
-
-src :@Minas_Tirith2024
-‏یحیی سریع اعلام کرد یک فروند پهپاد بیرقدار تی‌بی ۲ ارتش سعودی را بر فراز صعده سرنگون کردند
-‏https://t.me/army21ye/4320
-19:45
 1405/10/09
