@@ -1,3 +1,105 @@
+src :@rnintel
+‏🇺🇸🇮🇷 - US attacks so far:  - 2 near Bandar Abbas. - 2 on Qeshm Island. - At least one near Sirik.
+02:56
+1405/10/11
+
+
+
+
+src :@wfwitness
+‏⚡️🇺🇸🇮🇷 Just a lil note on tonight’s US strikes in southern Iran. The US has been regularly striking this area for months now. This is nothing unusual and doesn’t indicate that a major attack is imminent. It’s routine.
+‏
+‏@wfwitness
+02:56
+1405/10/11
+
+
+
+
+src :@Middle_East_Spectator
+‏—❗️🇺🇸/🇮🇷 NEW: The U.S. carried out limited airstrikes against Bandar Abbas, Qeshm, and Sirik, southern Iran
+‏
+‏Some initial reports say an airbase north of Esfahan has also been targeted, but this remains unconfirmed.
+‏
+‏@Middle_East_Spectator
+02:55
+1405/10/11
+
+
+
+
+src :@GeoPWatch
+‏🇺🇸❌🇮🇷 - So far there have been 5 confirmed U.S. airstrikes on Iran in the past 30 minutes. 
+‏
+‏2 in Bandar Abbas, 2 in Qeshm and 1 in Sirik.
+‏
+‏@GeoPWatch
+02:55
+1405/10/11
+
+
+
+
+src :@MilitarryWorld
+‏🔴هم اکنون صدای انفجار در سیریک 
+‏
+‏@MilitarryWorld | Parsa
+02:55
+1405/10/11
+
+
+
+
+src :@rnintel
+‏🇺🇸🇮🇷 - One airstrike near Bandar Abbas, two on Qeshm Island.  No further US strikes on Iran since.
+02:54
+1405/10/11
+
+
+
+
+src :@MilitarryWorld
+‏🔴گالئی تس، رسانه رسمی ارتش اسرائیل، گزارش می‌دهد که حملات به ایران، عملیات روتین هستند که توسط ایالات متحده علیه ایران انجام می‌شوند.
+‏
+‏@MilitarryWorld | Parsa
+02:54
+1405/10/11
+
+
+
+
+src :@GeoPWatch
+‏🇺🇸❌🇮🇷 - Locals report a U.S. Airstrike on Sirik, Hormozgan Province, Iran.  @GeoPWatch
+02:54
+1405/10/11
+
+
+
+
+src :@tabzlive
+‏🇺🇸❌🇮🇷 — U.S. strikes against the 9th Tactical AB, Bandar-e Abbas, Iran.
+02:53
+1405/10/11
+
+
+
+
+src :@OSINTWarfare
+‏🇺🇸❌🇮🇷 — Unconfirmed reports that two U.S. airstrikes targeted the Islamic Republic of Iran Air Force’s (IRIAF) 9th Tactical Air Base in Bandar Abbas.
+02:53
+1405/10/11
+
+
+
+
+src :@rnintel
+‏🇺🇸🇮🇷⚡️- Galei Tzahal, the IDF's official outlet, reports that the ongoing strikes in Iran are routine operations carried out against Iran by the United States.
+02:53
+1405/10/11
+
+
+
+
 src :@OSINTWarfare
 ‏🇺🇸❌🇮🇷 — Sirik was also targeted in U.S. airstrikes.
 02:52
@@ -521,9 +623,9 @@ src :@tabzlive
 
 
 src :@VahidOnline
-‏پیام‌های دریافتی:
-‏بندرعباس
+‏#بندرعباس
 ‏
+‏پیام‌های دریافتی:
 ‏سلام بندرعباسو فکر میکنم زد حونه وحشتناک و شدید لرزید با یک انفجار بسیار بلند
 ‏2:23
 ‏
@@ -541,8 +643,7 @@ src :@VahidOnline
 ‏اینترنت حدودا دو ساعته به شدت ضعیفه بزور وصل شدیم 
 ‏چند دقه پیشم صدای انفجار
 ‏
-‏
-‏پیام‌هایی که بعد از انتشار این پست دریافت کردم:
+‏🔘پیام‌هایی که بعد از انتشار این پست دریافت کردم:
 ‏
 ‏بندر صدای انفجار شدید اومد خونه لرزید
 ‏
@@ -1579,18 +1680,6 @@ src :@cataphract1
 
 
 
-src :@GeoPWatch
-‏🇮🇱🇺🇸❌🇮🇷 - Netenyahu claims to have convinced Trump to strike Iran and to topple the regime. 
-‏
-‏In addition, Netenyahu said that if Trump has made the decision he is certain Israel will join. He also added that strikes may already have been approved but he hasn’t been briefed.
-‏
-‏@GeoPWatch
-00:19
-1405/10/11
-
-
-
-
 src :@Alibk3
 [عکس]
 ‏تشويش على إشارات نظام تحديد المواقع GPS المستخدمة في الملاحة الجوية للطائرات، في محيط قطر والإمارات.
@@ -1852,25 +1941,6 @@ src :@mohem_mat
 ‏
 ‏@mohem_mat
 23:49
-1405/10/10
-
-
-
-
-src :@GeoPWatch
-[عکس]
-‏🌍 THE SITUATION ROOM
-‏
-‏Breaking news. Global developments. Unfiltered perspectives.
-‏
-‏Get ahead of the headlines with a collection of independent news channels bringing you the stories that matter, as they happen.
-‏
-‏Don't just follow the news. Stay ahead of it.
-‏
-‏👇 Join The Situation Room now.
-‏
-‏@GeoPWatch
-23:48
 1405/10/10
 
 
@@ -2526,19 +2596,6 @@ src :@OSINTWarfare
 
 
 
-src :@MilitarryWorld
-[عکس]
-‏🔴صفحه رسمی کاخ سفید:
-‏
-‏«ارتش ایالات متحده قدرتمندترین، شجاع‌ترین و بهترین ارتش در سراسر جهان است. رئیس جمهور ترامپ برای برتری ارتش آمریکا تلاش کرده است، همانطور که هیچ رئیس جمهور دیگری در تاریخ این کار را نکرده است.» پیت هگست این مطلب را منتشر کرد.
-‏
-‏@MilitarryWorld | Parsa
-22:31
-1405/10/10
-
-
-
-
 src :@RASTAKHIZ_PERSIAN
 [عکس]
 ‏🔶تشدید تدابیر دفاعی ایران در اطراف تاسیسات زیرزمینی نطنز.
@@ -2766,20 +2823,6 @@ src :@mohem_mat
 ‏حاج آقا مجتبی یک جراحت و کوفتگی مختصری پیدا کردند که آن هم برطرف شد
 ‏
 ‏@entekhabsite
-22:18
-1405/10/10
-
-
-
-
-src :@MilitarryWorld
-‏🔴شبکه ۱۴ اسرائیل:
-‏
-‏ترامپ در جریان جلسه‌ای به مشاوران خود اعلام کرده است که خواهان پیشروی تا پایان کار در برابر ایران است.
-‏
-‏با این حال، ترامپ هنوز درباره ماهیت و ابعاد حمله تصمیم نهایی نگرفته است. بر اساس این گزارش، اختلاف‌نظرها در دولت آمریکا بیشتر بر سر زمان اجرای حمله است، نه اصل انجام آن.
-‏
-‏@MilitarryWorld | Parsa
 22:18
 1405/10/10
 
@@ -3451,14 +3494,6 @@ src :@VahidOnline
 
 
 
-src :@rnintel
-‏🇺🇸🇮🇷 - Reports of aerial tankers being evacuated from Qatar or anywhere else on the Gulf coast are false.
-21:28
-1405/10/10
-
-
-
-
 src :@tglobaleye
 [عکس]
 ‏🇮🇱 🇵🇸 🇵🇸 — Current situation in Gaza.
@@ -3751,14 +3786,6 @@ src :@rus_cosmos
 ‏
 ‏هما؛ فراتر از یک اتحادیه
 21:06
-1405/10/10
-
-
-
-
-src :@rnintel
-‏🇸🇦🇾🇪⚡- BREAKING: Saudi Arabia says the Ansarullah have laid mines in the Bab al-Mandeb Strait.
-21:04
 1405/10/10
 
 
@@ -6945,15 +6972,4 @@ src :@Mena_Live
 ‏
 ‏@Mena_Live
 02:58
-1405/10/10
-
-
-
-
-src :@Mena_Live
-[عکس]
-‏Houthi-led forces continue a slow, but continuous advance into the Yemeni city of Taiz.
-‏
-‏@Mena_Live
-02:55
 1405/10/10
