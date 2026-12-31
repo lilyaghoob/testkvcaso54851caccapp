@@ -30,15 +30,6 @@ src :@tabzlive
 
 
 
-src :@Alibk3
-[عکس]
-‏نائب ترامب فانس يغادر ولاية فلوريدا بعد اجتماعه مع ترامب وروبيو وبيت ووزراء في الحكومة لمناقشة قضايا تتعلق بإيران، يبدو أن الاجتماع كان قصيرًا.
-03:17
-1405/10/10
-
-
-
-
 src :@Indypersian
 ‏⭕️اسرائیل‌هیوم: تصمیم‌گیری درباره عملیات نظامی در ایران ممکن است تا ۱۳ دی انجام شود
 ‏
@@ -6299,13 +6290,4 @@ src :@bricsnews
 ‏
 ‏@BRICSNews
 04:32
-1405/10/09
-
-
-
-
-src :@Middle_East_Spectator
-[عکس]
-‏Rerum Novarum Admins in a decade or two when we're looking at the MES file and admin team:
-03:35
 1405/10/09
