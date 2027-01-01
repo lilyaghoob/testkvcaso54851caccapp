@@ -2015,15 +2015,6 @@ src :@wfwitness
 
 
 
-src :@rnintel
-[عکس]
-‏🇺🇸⚡️- xAI’s unreleased Grok 5 reportedly comes in third on the GDPx benchmark, which scores AI models on many different professional domains like cybersecurity, chip design, biology, and recursive self-improvement.
-01:38
-1405/10/11
-
-
-
-
 src :@IranintlTV
 [فایل]
 ‏🎧نسخه صوتی برنامه با کامبیز حسینی | سالگرد اعتراضات دی‌ماه در «برنامه»؛ امشب، ۱۰ دی
