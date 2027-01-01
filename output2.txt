@@ -2290,14 +2290,6 @@ src :@GeoPWatch
 
 
 
-src :@tabzlive
-‏🇮🇷⚡️ — An explosion was heard in Isin, directly north of Bandar Abbas, Iran.
-02:36
-1405/10/11
-
-
-
-
 src :@wfwitness
 ‏⚡️🇮🇷 Unconfirmed explosions were heard in Bandar Abbas and Qeshm, southern Iran.  @wfwitness  💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
 02:33
@@ -2309,14 +2301,6 @@ src :@wfwitness
 src :@OSINTWarfare
 ‏🇮🇷⚡️ — Explosions were heard in Bandar Abbas and on Qeshm Island.
 02:33
-1405/10/11
-
-
-
-
-src :@tabzlive
-‏🇮🇷⚡️ — An explosion was heard in Isin, directly north of Bandar Abbas, Iran.
-02:32
 1405/10/11
 
 
@@ -2446,14 +2430,6 @@ src :@Shin_Persian
 src :@Navy_Iranian
 ‏ظاهرا آمریکا مواضعی در بندرعباس و قشم را مورد حمله قرار داده است.
 ‏⚓️ @Navy_Iranian | #Tomcat
-02:31
-1405/10/11
-
-
-
-
-src :@tabzlive
-‏🇮🇷⚡️ — An explosion was heard in eastern Qeshm City, Qeshm Island, Iran.
 02:31
 1405/10/11
 
@@ -6942,30 +6918,4 @@ src :@defence_news
 ‏
 ‏@RASTAKHIZ_PERSIAN
 10:15
-1405/10/10
-
-
-
-
-src :@Artemis_Force
-[عکس]
-‏کره جنوبی برای اولین بار تانک‌های K2 را برای تفنگداران دریایی خریداری می‌کند.
-‏
-‏شرکت هیوندای روتم قراردادی به ارزش 372.87 میلیارد وون (حدود 280 میلیون دلار) با آژانس تدارکات دفاعی کره جنوبی منعقد کرد تا به صورت مرحله ی تانک‌های K2 را برای نیروی تفنگداران دریایی تولید کند. 
-‏
-‏تحویل این تجهیزات باید تا پایان سال 2030 به اتمام برسد. تعداد دقیق تانک‌های موجود در این قرارداد اعلام نشده است. این تانک‌های جدید، جایگزین تانک‌های قدیمی‌تر خانواده K1 خواهند شد و برای تقویت یگان‌های زرهی که وظایف دفاعی از جزایر و انجام عملیات‌های دریایی را بر عهده دارند، طراحی شده‌اند
-‏
-‏@artemis_force
-10:04
-1405/10/10
-
-
-
-
-src :@Parvazdaroj
-[عکس]
-‏به گفته نیروی دریایی اوکراین در روز گذشته، یک جنگنده-بمب‌افکن روسی از نوع سوخوی Su-34 توسط موشک کروز R-360 نپتون نابود شده است.
-‏
-‏@Parvazdaroj | Mmd
-10:03
 1405/10/10
