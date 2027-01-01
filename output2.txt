@@ -1,3 +1,41 @@
+src :@Alibk3
+[ویدئو]
+‏مشاهد جديدة لاستهداف سفينة في مضيق هرمز.
+20:12
+1405/10/11
+
+
+
+
+src :@P_raetorio
+[عکس]
+‏ویدیو منتشر شده از لحظه انهدام اواکس E-3 سنتری ارتش آمریکا توسط پهپاد شاهد 136 در پایگاه هوایی شاهزاده سلطان طی جنگ 39 روزه  @P_raetorio
+20:10
+1405/10/11
+
+
+
+
+src :@samueltarikh
+‏⭕️هم اکنون بیش از 10 هواپیمای سوخت رسان آمریکایی به همراه جت های جنگی آمریکایی از خاک آمریکا به سمت خاورمیانه حرکت کردند.
+20:08
+1405/10/11
+
+
+
+
+src :@WAR_ROOM_NEWS
+[عکس]
+‏🔶الی جهنم و بعس المصیر 🔥💥.
+‏
+‏
+‏🆔@WAR_ROOM_NEWS
+20:06
+1405/10/11
+
+
+
+
 src :@Indypersian
 [عکس]
 ‏♦️هم‌زمان با افزایش گزارش‌های کاربران از کندی و قطعی‌های مکرر اینترنت، ستار هاشمی، وزیر ارتباطات و فناوری اطلاعات، بدتر شدن کیفیت شبکه در دو تا سه ماه گذشته را تأیید کرد؛ اظهاراتی که نگرانی‌ها درباره احتمال قطع دوباره اینترنت در ایران را افزایش داده است.
@@ -2580,18 +2618,6 @@ src :@naya_foriraq
 
 
 
-src :@MilitarryWorld
-‏🔴عاصم منیر: 
-‏
-‏آماده تلاش برای کاهش تنش ها هستیم 
-‏
-‏@MilitarryWorld | Parsa
-16:03
-1405/10/11
-
-
-
-
 src :@tglobaleye
 ‏#NEWS | 🇮🇷 — Iran’s Supreme Leader Mojtaba Khamenei has recovered from minor injuries sustained in the missile strike that killed his wife, Zahra Haddad-Adel, his father-in-law Gholamali Haddad-Adel said on Thursday.  “The missile came through the window of…
 16:02
@@ -2702,14 +2728,6 @@ src :@OSINTWarfare
 ‏
 ‏Well, new year, same genocidal resolution.
 15:53
-1405/10/11
-
-
-
-
-src :@WAR_ROOM_NEWS
-‏طبق گزارشات حوثیها با پهپاد به ریاض حمله کردند
-15:51
 1405/10/11
 
 
@@ -5157,15 +5175,6 @@ src :@Shin_Persian
 
 
 
-src :@Alibk3
-[عکس]
-‏البحرية البريطانية تعلن تعرض ناقلة نفطية لاستهداف قرب السواحل العمانية.
-03:39
-1405/10/11
-
-
-
-
 src :@tabzlive
 ‏🇮🇷⚡️ — Hormozgan Province Governor's Office denies reports of strikes against Bandar Abbas, Qeshm Island, and Sirik.
 03:38
@@ -5670,17 +5679,6 @@ src :@samueltarikh
 
 
 
-src :@samueltarikh
-[عکس]
-‏🔴توییت دیوید کیس مشاور نزدیک به نتانیاهو:
-‏
-‏بگذارید صادق باشم امشب اصلا دلم نمیخواست در اصفهان باشم
-00:45
-1405/10/11
-
-
-
-
 src :@tglobaleye
 [عکس]
 ‏🇺🇸❌🇮🇷❗️— According to Israeli media, President Trump told advisers he wants to topple the Iranian regime, declaring, “I want to go all in.”
@@ -5697,14 +5695,6 @@ src :@bricsnews
 ‏
 ‏@BRICSNews
 00:30
-1405/10/11
-
-
-
-
-src :@P_raetorio
-‏#مهم من در طول ماه‌های اخیر ترامپ را برای سرنگونی رژیم ایران متقاعد کرده‌ام! ادامه  @P_raetorio
-00:08
 1405/10/11
 
 
