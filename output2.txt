@@ -1,3 +1,14 @@
+src :@ClashReport
+[عکس]
+‏California’s Supreme Court rejected Governor Gavin Newsom’s bid to clear the state’s death row, leaving 380 of 547 inmates sentenced to death. 
+‏
+‏The court voted 3–2 in favor of commutations, falling short of the four votes constitutionally required.
+09:08
+1405/10/11
+
+
+
+
 src :@naya_foriraq
 ‏🇨🇳🇺🇸الصين: سنتخذ إجراءات مضادة لقرار إدارة ترمب بحظر بيع السيارات الصينية في الولايات المتحدة.
 ‏
@@ -1167,20 +1178,6 @@ src :@Shin_Persian
 src :@OSINTWarfare
 ‏🇺🇸❌🇮🇷 — Unconfirmed reports that two U.S. airstrikes targeted the Islamic Republic of Iran Air Force’s (IRIAF) 9th Tactical Air Base in Bandar Abbas.
 03:29
-1405/10/11
-
-
-
-
-src :@Indypersian
-[عکس]
-‏♦️بر اساس تصاویر زنده وب‌سایت «فلای رادار ۲۴»، آسمان ایران بامداد جمعه ۱۱ دی‌ماه، هم‌زمان با آغاز سال ۲۰۲۷ میلادی، خالی از پروازهای مسافربری دیده می‌شود.
-‏این تصاویر که ساعت ۳:۱۳ بامداد به وقت تهران ثبت شده‌اند، نشان می‌دهند در حالی که هیچ هواپیمایی بر فراز ایران دیده نمی‌شود، ترافیک هوایی سنگینی در آسمان کشورهای همسایه و بر فراز خلیج فارس جریان دارد.
-‏همزمان، در پی گزارش‌های محلی از شنیده شدن صدای انفجار در بندرعباس حوالی ساعت ۲:۲۰ بامداد، روابط عمومی استانداری هرمزگان در اطلاعیه‌ای که خبرگزاری تسنیم منتشر کرد، هدف قرار گرفتن فرودگاه بندرعباس را تکذیب کرد.
-‏تا زمان تنظیم این خبر، بسته‌شدن کامل حریم هوایی ایران رسما تایید نشده است.
-‏
-‏@indypersian
-03:28
 1405/10/11
 
 
@@ -2632,19 +2629,6 @@ src :@samueltarikh
 
 
 
-src :@ClashReport
-[عکس]
-‏Trump:
-‏
-‏I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the United Nations, effective immediately. 
-‏
-‏He will not only advocate for Peace and Stability across the Globe, but will ensure that America is given credit for bringing PEACE THROUGH STRENGTH!
-00:45
-1405/10/11
-
-
-
-
 src :@samueltarikh
 [عکس]
 ‏🔴توییت دیوید کیس مشاور نزدیک به نتانیاهو:
@@ -3325,16 +3309,6 @@ src :@didarnews1
 ‏didarnews.ir
 ‏@didarnews1| @didarnewsir
 23:10
-1405/10/10
-
-
-
-
-src :@MilitarryWorld
-‏🔴کان‌نیوز: سوخت‌رسان‌های آمریکایی از قطر و بحرین به مناطقی دورتر از ایران منتقل شدند
-‏
-‏@MilitarryWorld | Parsa
-23:09
 1405/10/10
 
 
@@ -6626,27 +6600,6 @@ src :@mamlekate
 ‏
 ‏@mamlekate
 14:24
-1405/10/10
-
-
-
-
-src :@didarnews1
-‏🔴امروز ۱۰ دی قیمت ها چقدر است؟
-‏
-‏🔹سکه امامی ۲۵۶ میلیون و ۸۰۰ هزار تومان
-‏
-‏🔹هر گرم طلای ۱۸ عیار ۲۵ میلیون و ۳۵۹  تومان
-‏
-‏🔹خودروی دنا پلاس سه میلیارد و ۵۱۵ میلیون  تومان
-‏
-‏🔹 خودروی کوئیک ۱ میلیارد ۹۶۰ میلیون تومان
-‏
-‏
-‏#دیدار_نیوز
-‏didarnews.ir
-‏@didarnews1| @didarnewsir
-14:21
 1405/10/10
 
 
