@@ -1,3 +1,74 @@
+src :@Alibk3
+‏للتواصل مع بوت القناة بعد الإصلاحات:
+‏
+‏@Ali_bk_3bot
+‏نستقبل التوثيقات، أي استفسار، أخبار عامة، مواد خبرية.
+‏
+‏جهت ارتباط با ربات جدید کانال پس از انجام اصلاحات:
+‏
+‏@Ali_bk_3bot
+‏
+‏دریافت درخواست‌های تأیید هویت، پاسخگویی به هرگونه پرسش، اخبار عمومی و مطالب خبری.
+‏﻿
+14:36
+1405/10/11
+
+
+
+
+src :@RASTAKHIZ_PERSIAN
+[عکس]
+‏🔶 آزمایش سطح مقطع راداری تمام جنگنده‌های F-35 پیش از تحویل به مشتری
+‏
+‏🔹 هر فروند F-35 پیش از تحویل، در تأسیسات اختصاصی Acceptance Test Facility (ATF) شرکت لاکهید مارتین در فورت‌ورث، تحت آزمایش امضای راداری قرار می‌گیرد. هواپیما روی پایه‌های متصل به یک سکوی چرخان با لرزش بسیار کم قرار می‌گیرد و از زوایای مختلف در معرض امواج راداری قرار داده می‌شود.
+‏
+‏🔹 داده‌های دریافتی در اتاق کنترل تحلیل می‌شوند تا مشخص شود سطح مقطع راداری و کیفیت پوشش‌های پنهان‌کار هواپیما با استانداردهای تعیین‌شده مطابقت دارد یا خیر. نتیجه آزمایش به‌صورت تأیید یا رد نهایی ثبت می‌شود.
+‏
+‏🔹 این روش جایگزین بخش مهمی از آزمایش‌های پروازی پرهزینه برای ارزیابی امضای راداری شده است. ظرفیت طراحی‌شده تأسیسات نیز امکان انجام آزمایش و پردازش داده‌های هر هواپیما را در کمتر از یک روز کاری فراهم می‌کند.
+‏
+‏#استیلث 
+‏#رادار 
+‏#سطح_مقطع_راداری
+‏#لاکهید_مارتین 
+‏
+‏
+‏@RASTAKHIZ_PERSIAN
+14:35
+1405/10/11
+
+
+
+
+src :@OSINTWarfare
+[عکس]
+‏🇺🇦⚡️ — Official footage released by the Ukrainian Air Force Command on January 1, 2027, confirms the first operational appearance of British MBDA AIM-132 ASRAAM short-range air-to-air missiles mounted on a Ukrainian F-16AM fighter alongside AIM-9L/M Sidewinders.
+‏
+‏Previously supplied by the United Kingdom for surface-to-air use on improvised Supacat-based Raven mobile air defense systems, the integration of the AIM-132 onto Ukraine’s F-16 fleet expands its air-to-air interceptor stockpile amid sustained demand for U.S.-made AIM-9 and AIM-120 missiles.
+‏
+‏Featuring a 10 kg blast-fragmentation warhead, an imaging infrared (IIR) seeker with high off-boresight capability, speeds exceeding Mach 3, and an air-launched range of over 25 km, the missile significantly enhances the F-16’s ability to intercept Russian cruise missiles and long-range drones during mass aerial attacks.
+14:33
+1405/10/11
+
+
+
+
+src :@WAR_ROOM_NEWS
+‏نت یجوری داغون اصلا کار نمیکنه😵‍💫
+14:33
+1405/10/11
+
+
+
+
+src :@WAR_ROOM_NEWS
+[عکس]
+‏🔶1,000 کشته حماس در جنگ با ارتش اسرائیل از 7 اکتبر تا به الان.   🆔@WAR_ROOM_NEWS
+14:32
+1405/10/11
+
+
+
+
 src :@jangaavaran1390
 [عکس]
 ‏سامانه قدیمی هاوک اوکراین ۳۱۸ هدف هوایی روسیه را سرنگون کرد
@@ -1304,21 +1375,6 @@ src :@MilitarryWorld
 ‏
 ‏@MilitarryWorld | Parsa
 12:48
-1405/10/11
-
-
-
-
-src :@wfwitness
-[عکس]
-‏⚡️🇮🇶🇮🇷 Iraq’s Popular Mobilization Forces have announced a mass gathering on January 2, marking the seventh anniversary of the killing of Qasem Soleimani and Abu Mahdi al-Muhandis in a US airstrike in 2020.
-‏
-‏The gathering is scheduled to take place near Baghdad International Airport following evening prayers.
-‏
-‏@wfwitness
-‏
-‏💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom +18
-12:47
 1405/10/11
 
 
@@ -4039,14 +4095,6 @@ src :@intelslava
 
 
 
-src :@OSINTWarfare
-‏🇮🇷⚡️ — Explosions were heard in Bandar Abbas and on Qeshm Island.
-02:33
-1405/10/11
-
-
-
-
 src :@VahidOnline
 ‏#بندرعباس
 ‏
@@ -4364,31 +4412,10 @@ src :@Middle_East_Spectator
 
 
 
-src :@WAR_ROOM_NEWS
-‏🔶احتمالا یک ماهی چند روز مذاکرات داشته باشیم تا شروع جنگ سوم.
-‏
-‏
-‏🆔@WAR_ROOM_NEWS
-00:56
-1405/10/11
-
-
-
-
 src :@Middle_East_Spectator
 [عکس]
 ‏(And then he woke up)
 00:55
-1405/10/11
-
-
-
-
-src :@WAR_ROOM_NEWS
-‏وزیر دفاع اوکراین، یوگنی خمارا، در تشریح مهم‌ترین دستاوردهای این کشور در سال ۲۰۲۶ اعلام کرد که نیروهای اوکراینی در جریان چهار عملیات بزرگ، بیش از ۱۲۰۰ کیلومتر مربع از مناطق تحت کنترل روسیه را آزاد کرده‌اند، ۴۰۱ هزار نیروی روسی با استفاده از پهپادها هدف قرار گرفته‌اند و نزدیک به ۲۵۰۰ نوع جدید تسلیحات و تجهیزات نظامی در اختیار ارتش قرار گرفته است. از دیگر دستاوردهای اوکراین در سال گذشته می‌توان به انهدام ۲۰ پرتابگر موشک‌های اسکندر و سامانه‌های پدافندی اس۴۰۰ روسیه، انجام بیش از ۲۰۳ هزار مأموریت توسط سامانه‌های رباتیک زمینی، تولید بیش از ۹۱ درصد تسلیحات و تجهیزات جدید توسط شرکت‌های داخلی اوکراین، نخستین استفاده‌های موفق از موشک‌های بالستیک ساخت داخل و افزایش ۲.۳ برابری قراردادهای تأمین پهپاد اشاره کرد
-‏
-‏🆔@WAR_ROOM_NEWS
-00:53
 1405/10/11
 
 
@@ -4500,15 +4527,6 @@ src :@Alibk3
 ‏English News? Follow our backup:
 ‏https://t.me/Ali_bk_8
 00:30
-1405/10/11
-
-
-
-
-src :@Alibk3
-[عکس]
-‏تشويش على إشارات نظام تحديد المواقع GPS المستخدمة في الملاحة الجوية للطائرات، في محيط قطر والإمارات.
-00:18
 1405/10/11
 
 
