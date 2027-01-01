@@ -2322,16 +2322,6 @@ src :@cataphract1
 
 
 
-src :@IranintlTV
-[فایل]
-‏🎧نسخه صوتی فریدون: آیا محمدباقر قالیباف، دلسی رودریگز ایران است؟
-‏@iranintlTV
-01:40
-1405/10/11
-
-
-
-
 src :@intelslava
 ‏🇺🇦⚡️ — A closer look at Ukraine’s FP-7 tactical ballistic missile, developed by Fire Point.
 01:40
