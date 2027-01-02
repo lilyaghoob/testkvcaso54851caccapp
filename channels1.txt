@@ -25,7 +25,6 @@ Artemis_Force
 Exciton_missile_program
 mohem_mat
 MilitarryWorld
-Fighter_Radar
 OmidIranAzad
 Library_Telegram
 mwarmonitor
